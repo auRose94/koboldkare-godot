@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://drachf8jj6ppc"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+
+[resource]
+resource_name = "Material_002"
+shader = ExtResource("1_shader")
+shader_parameter/_Smoothness = 0.73717225

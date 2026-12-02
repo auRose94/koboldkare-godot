@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://o2gvj31t6h"]
+
+[ext_resource type="Texture2D" uid="uid://c8ex6xc7c5yt7" path="res://textures/d545b0dfe0f817e1f0b9e07f80586cfe8da67c1c.png" id="1_6x7ja"]
+[ext_resource type="Texture2D" uid="uid://cld5hujmyvxx3" path="res://textures/ae8f91771a51fd8336e2e5227671ece8d00c11f1.png" id="2_856hs"]
+[ext_resource type="Texture2D" uid="uid://bh22wo665732s" path="res://textures/676135961f1c2ea4778ab9f03738562e75d3b9da.png" id="3_e51ph"]
+
+[resource]
+resource_name = "M_Platform"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_6x7ja")
+metallic_texture = ExtResource("2_856hs")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_856hs")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_e51ph")
+metadata/extras = {
+"unityMaterial": "M_Platform",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

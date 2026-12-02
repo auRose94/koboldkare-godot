@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cdxxspfkbi64b"]
+
+[resource]
+resource_name = "DarkExteriorPaint"
+cull_mode = 2
+albedo_color = Color(0.46702176, 0.40373626, 0.55976266, 1)
+metallic = 0.14
+roughness = 0.68
+metadata/extras = {
+"unityMaterial": "DarkExteriorPaint",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

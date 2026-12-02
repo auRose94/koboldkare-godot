@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools_test_girth.gd" id="1"]
+
+[node name="ToolsTestGirth" type="Node"]
+script = ExtResource("1")

@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (24)",
+      "sourceObjectInstanceId": 912628,
+      "sourceMeshInstanceId": 907968,
+      "sourceMeshName": "pb_Mesh-149608",
+      "sourceMeshVertexCount": 226,
+      "sourceBoundsCenter": {
+        "x": 29.99441,
+        "y": 36.99437,
+        "z": 36.56642
+      },
+      "sourceBoundsSize": {
+        "x": 6.088364,
+        "y": 0.9517136,
+        "z": 6.57412
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (24)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-149608",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "bar_wood2",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.740388,
+          0.7599055,
+          0.8867924,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 226,
+      "type": "VEC3",
+      "min": [
+        -0.9170511,
+        -0.4814835,
+        2.55952
+      ],
+      "max": [
+        5.171314,
+        0.4702301,
+        9.133639
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 226,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 226,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 226,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 226,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 420,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2712,
+      "byteLength": 2712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5424,
+      "byteLength": 1808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7232,
+      "byteLength": 1808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9040,
+      "byteLength": 3616,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12656,
+      "byteLength": 840,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ndscene_PolyShape__24__pb_Mesh-149608.bin",
+      "byteLength": 13496
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/bar_wood2_dec21.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

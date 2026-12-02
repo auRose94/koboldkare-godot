@@ -1,0 +1,50 @@
+{
+ "bundle_dir": "/mnt/gaming/SteamLibrary/steamapps/common/KoboldKare/KoboldKare_Data/StreamingAssets/aa/StandaloneWindows64",
+ "project_root": "/mnt/matrix/Work/kodot-kare/Output",
+ "locales": [
+  "ar",
+  "bg",
+  "cs",
+  "da",
+  "de",
+  "el",
+  "en",
+  "es",
+  "fi",
+  "fr",
+  "hu",
+  "it",
+  "ja",
+  "ko",
+  "nl",
+  "no",
+  "pl",
+  "pt",
+  "rm",
+  "ro",
+  "ru",
+  "th",
+  "uk",
+  "vi",
+  "zh_Hans"
+ ],
+ "tables": [
+  {
+   "table": "InputTexturesTable",
+   "rows": 145,
+   "locales": 25,
+   "csv": "/mnt/matrix/Work/kodot-kare/Output/resources/localization/InputTexturesTable.csv",
+   "guid_table": true,
+   "paths_csv": "/mnt/matrix/Work/kodot-kare/Output/resources/localization/InputTexturesTable_paths.csv",
+   "paths_resolved": 3600,
+   "paths_unresolved": 25
+  },
+  {
+   "table": "StringDatabase",
+   "rows": 344,
+   "locales": 25,
+   "csv": "/mnt/matrix/Work/kodot-kare/Output/resources/localization/StringDatabase.csv",
+   "guid_table": false
+  }
+ ]
+}

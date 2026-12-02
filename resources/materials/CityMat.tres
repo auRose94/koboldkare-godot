@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cw3moesdp3l2f"]
+
+[ext_resource type="Texture2D" uid="uid://bly7406cysbjm" path="res://models/maps/mainmap/mainmap_city_(1)_Cube_1.png" id="1_ajvmi"]
+[ext_resource type="Texture2D" uid="uid://cenfbtevtnre" path="res://models/maps/mainmap/mainmap_city_(1)_Cube_0.png" id="2_jrgga"]
+
+[resource]
+resource_name = "CityMat"
+cull_mode = 2
+albedo_texture = ExtResource("1_ajvmi")
+roughness = 0.75
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("2_jrgga")
+metadata/extras = {
+"unityMaterial": "CityMat",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

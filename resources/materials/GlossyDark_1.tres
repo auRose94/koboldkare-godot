@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c8xq0funwq5ey"]
+
+[resource]
+resource_name = "GlossyDark_1"
+cull_mode = 2
+albedo_color = Color(0.4824024, 0.4824024, 0.4824024, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "GlossyDark 1",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

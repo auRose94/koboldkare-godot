@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Melon" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(2.4750, 0.0000, -0.0000, 0.0000, 2.4750, -0.0000, -0.0000, -0.0000, 2.4750, 0.0000, 0.0900, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Melon" type="Node3D" parent="."]
+transform = Transform3D(0.7430, 0.0000, -0.0000, 0.0000, 0.7430, -0.0000, -0.0000, -0.0000, 0.7430, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="Melon"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Center" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2890, -0.0000)
+[node name="ItemParticles" type="Node3D" parent="Center"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)

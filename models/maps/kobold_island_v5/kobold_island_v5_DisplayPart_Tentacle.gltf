@@ -1,0 +1,174 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "1AllMyMain/1GamePrefabs/ShopStuffs/equipment1 (1)/Purchasable (50)/Display/DisplayPart",
+      "sourceObjectInstanceId": -44354,
+      "sourceMeshInstanceId": 311700,
+      "sourceMeshName": "Tentacle",
+      "sourceMeshVertexCount": 1819,
+      "sourceBoundsCenter": {
+        "x": -155.3453,
+        "y": -27.7988,
+        "z": 107.5469
+      },
+      "sourceBoundsSize": {
+        "x": 0.9156242,
+        "y": 0.1191714,
+        "z": 0.17073
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Tentacle",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Tentacle(Clone)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC3",
+      "min": [
+        -6.425102,
+        -3.877521,
+        -45.77962
+      ],
+      "max": [
+        6.425102,
+        5.078821,
+        44.87231
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 9036,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 21828,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21828,
+      "byteLength": 21828,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43656,
+      "byteLength": 14552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 58208,
+      "byteLength": 29104,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 87312,
+      "byteLength": 18072,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kobold_island_v5_DisplayPart_Tentacle.bin",
+      "byteLength": 105384
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/MrFriendly_MRFriendlyMat_Normal_dec288.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

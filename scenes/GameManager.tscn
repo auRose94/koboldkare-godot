@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bmllbejr18jwc"]
+
+[ext_resource type="Script" uid="uid://cfeygeg84wssj" path="res://KoboldKare/Scripts/GameManager.gd" id="1_jg7te"]
+[ext_resource type="Script" uid="uid://diry06fn82awu" path="res://KoboldKare/Scripts/PaintDecal.gd" id="2_mx40s"]
+[ext_resource type="Script" uid="uid://bvsyv1fjtj7rc" path="res://KoboldKare/Scripts/BaseInput.gd" id="3_2uts2"]
+[ext_resource type="Script" uid="uid://c1f2yj5xvoxmj" path="res://addons/com.naelstrof.modding/ModManager.gd" id="4_2chjq"]
+[ext_resource type="Script" uid="uid://b2aalvxplh3dy" path="res://KoboldKare/Scripts/PhysicsSoundDatabase.gd" id="5_1jauj"]
+[ext_resource type="Script" uid="uid://dqa526c5uy6ok" path="res://KoboldKare/Scripts/SettingsManager.gd" id="6_biy4i"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/PopupHandler.gd" id="7_popup"]
+
+[node name="GameManager" type="Node" unique_id=1793325474]
+script = ExtResource("1_jg7te")
+
+[node name="PaintDecal" type="Node" parent="." unique_id=1401454997]
+script = ExtResource("2_mx40s")
+
+[node name="BaseInput" type="Node" parent="." unique_id=390538261]
+script = ExtResource("3_2uts2")
+
+[node name="ModManager" type="Node" parent="." unique_id=628808496]
+script = ExtResource("4_2chjq")
+
+[node name="PhysicsSoundDatabase" type="Node" parent="." unique_id=1650328951]
+script = ExtResource("5_1jauj")
+
+[node name="SettingsManager" type="Node" parent="." unique_id=883705694]
+script = ExtResource("6_biy4i")
+
+[node name="PopupHandler" type="Node" parent="."]
+script = ExtResource("7_popup")

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "GameEventGeneric"
+unity_guid = "43176479902e51245821816cad9e9a90"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "43176479902e51245821816cad9e9a90", "m_Name": "Midnight", "m_EditorClassIdentifier": {}}

@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="KitchenTablePrefab" type="Node3D"]
+
+[node name="KitchenTablePrefab" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.5850, 0.5395, -6.2920)
+[node name="KitchenTable" type="Node3D" parent="KitchenTablePrefab"]
+transform = Transform3D(0.7000, -0.0000, -0.0000, 0.0000, -0.0000, -0.7000, 0.0000, 0.7000, -0.0000, 0.0000, 0.0000, -0.0000)

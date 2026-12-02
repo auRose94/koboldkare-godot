@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableFloat"
+unity_guid = "3c6639fa319c43d40b21108d15f3d3e7"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "3c6639fa319c43d40b21108d15f3d3e7", "m_Name": "Money", "m_EditorClassIdentifier": {}, "startingValue": 40000, "startingMax": 100000000, "startingMin": 0, "OnExhaust": {"m_PersistentCalls": {"m_Calls": []}}, "OnFull": {"m_PersistentCalls": {"m_Calls": []}}, "OnChanged": {"m_PersistentCalls": {"m_Calls": []}}}

@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="TopHatDisplay" type="Node3D"]
+
+[node name="TopHatDisplay" type="Node3D" parent="."]
+transform = Transform3D(7.5399, -0.0000, -0.0000, 0.0000, -0.0000, -7.5399, 0.0000, 7.5399, -0.0000, 0.0000, 0.0000, -0.0000)

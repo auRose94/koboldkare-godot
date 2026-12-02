@@ -1,0 +1,14 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="MelonSeedDisplay" type="Node3D"]
+
+[node name="MelonSeedDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.1780, -0.0000)
+[node name="SeedbagCollider" type="Node3D" parent="MelonSeedDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SeedBag" type="Node3D" parent="MelonSeedDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SeedBagLabel" type="Node3D" parent="MelonSeedDisplay/SeedBag"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Quad" type="Node3D" parent="MelonSeedDisplay/SeedBag/SeedBagLabel"]
+transform = Transform3D(-0.1027, -0.0000, 0.0000, -0.0000, -0.0000, -0.1027, 0.0000, -0.1027, 0.0000, 0.0315, -0.1198, -0.1030)

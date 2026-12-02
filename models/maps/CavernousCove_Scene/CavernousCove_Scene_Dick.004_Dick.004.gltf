@@ -1,0 +1,246 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BeachScene/CaveArea/RoomMain/Interior/CaveInflators/CaveInflator2/CaveInflator2/Dick.004",
+      "sourceObjectInstanceId": 433796,
+      "sourceMeshInstanceId": 424356,
+      "sourceMeshName": "Dick.004",
+      "sourceMeshVertexCount": 1055,
+      "sourceBoundsCenter": {
+        "x": 8.700695,
+        "y": 2.57769,
+        "z": 38.12164
+      },
+      "sourceBoundsSize": {
+        "x": 0.1687914,
+        "y": 0.4964641,
+        "z": 0.1694813
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.9999999,
+        0,
+        0,
+        0.9999999,
+        0,
+        0,
+        4.500151e-06,
+        0.0003128051,
+        0.0009188465,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.000438489,
+        8.185449e-12,
+        1
+      ]
+    },
+    {
+      "name": "Dick.004",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dick.004",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pipes",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC3",
+      "min": [
+        -0.0008438476,
+        -0.0005385927,
+        -0.00453525
+      ],
+      "max": [
+        0.0008440657,
+        0.00115622,
+        0.0004293879
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 3276,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12660,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12660,
+      "byteLength": 12660,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25320,
+      "byteLength": 8440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33760,
+      "byteLength": 16880,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50640,
+      "byteLength": 8440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 59080,
+      "byteLength": 16880,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75960,
+      "byteLength": 6552,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 82512,
+      "byteLength": 128,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CavernousCove_Scene_Dick.004_Dick.004.bin",
+      "byteLength": 82640
+    }
+  ],
+  "skins": [
+    {
+      "name": "Dick.004_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1
+      ]
+    }
+  ]
+}

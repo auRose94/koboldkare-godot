@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cnepn67cfce7m"]
+
+[resource]
+resource_name = "Material"
+cull_mode = 2
+roughness = 0.8779412
+metadata/extras = {
+"unityMaterial": "Material",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

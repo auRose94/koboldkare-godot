@@ -1,0 +1,142 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "DCPompoms/PompomDisplay/DCPompoms_FBX/PomPom",
+      "sourceObjectInstanceId": 81898,
+      "sourceMeshInstanceId": -11736,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2000,
+      "sourceBoundsCenter": {
+        "x": 0.2180978,
+        "y": 0.1131582,
+        "z": -0.002204018
+      },
+      "sourceBoundsSize": {
+        "x": 0.6568016,
+        "y": 0.5673881,
+        "z": 0.5544435
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PomPom-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DCPompoms",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2000,
+      "type": "VEC3",
+      "min": [
+        -0.2762675,
+        -0.2746738,
+        -0.1762806
+      ],
+      "max": [
+        0.2792367,
+        0.2794257,
+        0.1794673
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2000,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 3000,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 24000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24000,
+      "byteLength": 24000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48000,
+      "byteLength": 6000,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "DCPompoms_PomPom_PomPom.bin",
+      "byteLength": 54000
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/WhyTheFuck_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

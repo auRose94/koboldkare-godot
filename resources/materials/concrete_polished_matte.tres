@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ccn2q1xxn8i0p"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/968b7890611b209e78272261b466434814717b1d.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/8fed1ffb7731d21dd9cd8c9eeaa6e418bba4a723.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/b5afed9d9b59c8025dc4cc281b015c1811883459.png" id="6_tex"]
+
+[resource]
+resource_name = "concrete_polished_matte"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(20.0, 20.0, 0.0, 0.0)

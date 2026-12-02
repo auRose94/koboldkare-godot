@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/dick.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/bb8e4b5538f2077e44d93d85d5f6f596383b848a.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/006892b741624e199f6785ee725d688aa1a736b0.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/916929bb4e951ce0ac283da8837ea8d1397e7742.png" id="5_tex"]
+
+[resource]
+resource_name = "KoboldEquine"
+shader = ExtResource("1_shader")
+shader_parameter/_StartClip = 0.0
+shader_parameter/_EndClip = 0.0
+shader_parameter/_SquashStretchCorrection = 1.0
+shader_parameter/_DistanceToHole = 0.0
+shader_parameter/_DickWorldLength = 1.0
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_BumpMap = ExtResource("5_tex")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.0, 0.5019608, 0.5019608, 0.5019608)
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

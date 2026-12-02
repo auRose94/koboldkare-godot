@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsfhwfo8re4km"]
+
+[resource]
+resource_name = "WindowMat"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "WindowMat",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

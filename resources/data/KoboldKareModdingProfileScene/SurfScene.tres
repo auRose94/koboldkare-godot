@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "KoboldKareModdingProfileScene"
+unity_guid = "046dc7a332e6a3b5cb1a736685bad44a"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "046dc7a332e6a3b5cb1a736685bad44a", "m_Name": "SurfScene", "m_EditorClassIdentifier": {}, "workshopItem": {"publishedFileId": 0, "visibility": 0, "tags": 0, "loadPriority": 0, "previewSprite": "11fede73838261045a2f474dc15caa14", "language": 0, "title": "SurfMap", "description": {}, "changeNotes": {}}, "modScene": {"playableCharacters": [], "cosmeticItems": [], "fruits": [], "equipmentStoreItems": [], "dicks": [], "seeds": [], "plants": [], "reagents": [], "reagentReactions": [], "equipment": [], "scene": "d25494ab6e18a73438f35a3819eb44ed", "sceneIcon": "11fede73838261045a2f474dc15caa14", "sceneTitle": "SurfMap", "sceneDescription": "An example map that demonstrates some surf mechanics!"}}

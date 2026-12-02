@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cba11g2nl52nb"]
+
+[ext_resource type="Texture2D" uid="uid://u4w8nl628lo1" path="res://textures/fac3e272e6c37d5030a3f33e46d1582dee51997d.png" id="1_2sevj"]
+[ext_resource type="Texture2D" uid="uid://cv8ajo7oe3fsn" path="res://textures/f750652b406e6d37f4d51aa71d6bb1cbbecfffcb.png" id="2_e4kf5"]
+[ext_resource type="Texture2D" uid="uid://f1s1n0byanat" path="res://textures/68158b3e6cf74f1e69a3043f1523434989611b96.png" id="3_13pcw"]
+
+[resource]
+resource_name = "M_Box"
+cull_mode = 2
+albedo_texture = ExtResource("1_2sevj")
+metallic_texture = ExtResource("2_e4kf5")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_e4kf5")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_13pcw")
+metadata/extras = {
+"unityMaterial": "M_Box",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

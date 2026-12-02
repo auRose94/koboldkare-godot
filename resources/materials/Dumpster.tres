@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://logcpev3mi3a"]
+
+[resource]
+resource_name = "Dumpster"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Dumpster",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

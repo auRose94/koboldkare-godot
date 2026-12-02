@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(0.5, 0.432568, 1.00323)
+
+[node name="DragonMailboxPrefab" type="Node3D"]
+
+[node name="DragonMailboxPrefab" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 8.4040, -0.1850, -4.0730)
+[node name="BoxCollider" type="StaticBody3D" parent="DragonMailboxPrefab"]
+[node name="CollisionShape3D" parent="DragonMailboxPrefab/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="MailboxUsable" type="Node3D" parent="DragonMailboxPrefab"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "b18ffd3cf4befb145a5144db418e68d1"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5156077494352982405}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "b18ffd3cf4befb145a5144db418e68d1", "m_Name": {}, "m_EditorClassIdentifier": {}, "useSprite": "e063c52d29e94a849b5a707a2a372857", "mailWaiting": "af2f1788c0f211f4b8f3335d2f38bae0", "animator": {"fileID": 6417883250250668102}, "spaceBeam": {"fileID": 0}}
+[node name="MailboxUsable" type="Node3D" parent="DragonMailboxPrefab"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "b18ffd3cf4befb145a5144db418e68d1"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5156077494352982405}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"{fileID": "7137764762132149891}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}

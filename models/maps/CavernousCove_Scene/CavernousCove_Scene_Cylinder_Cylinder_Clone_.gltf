@@ -1,0 +1,256 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BeachScene/CaveArea/RoomMain/Interior/MilkingStations/MilkingMachineStation6/RoofMilker/Armature/Cylinder",
+      "sourceObjectInstanceId": 433078,
+      "sourceMeshInstanceId": -25548,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 269,
+      "sourceBoundsCenter": {
+        "x": 18.94881,
+        "y": 5.20065,
+        "z": 36.80439
+      },
+      "sourceBoundsSize": {
+        "x": 0.9805519,
+        "y": 0.8111002,
+        "z": 1.012342
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        3
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        1.371537,
+        0,
+        0,
+        0,
+        0,
+        7.613561e-15,
+        -1.371537,
+        0,
+        0,
+        1,
+        5.710171e-15,
+        0,
+        1.7985e-05,
+        -1.819616e-17,
+        0.003277929,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Entrance",
+      "matrix": [
+        -0.626561,
+        0.7789436,
+        -0.02585285,
+        0,
+        0.005182311,
+        -0.01237456,
+        -1.000233,
+        0,
+        -0.7792234,
+        -0.626663,
+        0.00745625,
+        0,
+        -4.846278e-05,
+        0.008822544,
+        -0.003991133,
+        1
+      ]
+    },
+    {
+      "name": "Overpenetrate",
+      "matrix": [
+        -0.626561,
+        0.7789436,
+        -0.02585285,
+        0,
+        0.005182311,
+        -0.01237456,
+        -1.000233,
+        0,
+        -0.7792234,
+        -0.626663,
+        0.00745625,
+        0,
+        -4.843095e-05,
+        0.008822579,
+        -0.01255614,
+        1
+      ]
+    },
+    {
+      "name": "Cylinder",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_2": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Silicone.001 (Instance)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 269,
+      "type": "VEC3",
+      "min": [
+        -0.1576395,
+        1.401605,
+        -0.8182132
+      ],
+      "max": [
+        0.150709,
+        2.153971,
+        -0.509944
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 269,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 269,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 269,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 269,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1362,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 3,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3228,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3228,
+      "byteLength": 3228,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6456,
+      "byteLength": 2152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8608,
+      "byteLength": 2152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10760,
+      "byteLength": 4304,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15064,
+      "byteLength": 2724,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17788,
+      "byteLength": 192,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CavernousCove_Scene_Cylinder_Cylinder_Clone_.bin",
+      "byteLength": 17980
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 6,
+      "joints": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

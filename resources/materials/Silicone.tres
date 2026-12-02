@@ -1,0 +1,38 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://drekkn0mttjwp"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/kobold.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/9d5dda188d5fce507d169ffbe6070e0a66de100b.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="6_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="7_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="8_tex"]
+
+[resource]
+resource_name = "Silicone"
+shader = ExtResource("1_shader")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.39, 0.5, 0.1, 0.5)
+shader_parameter/_BaseColorMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_NormalMap = ExtResource("5_tex")
+shader_parameter/_DetailNormalMap = ExtResource("6_tex")
+shader_parameter/_DetailMaskMap = ExtResource("7_tex")
+shader_parameter/_ThicknessMap = ExtResource("8_tex")
+shader_parameter/_Head = 1.0
+shader_parameter/_SubsurfaceColor = Vector4(0.0, 0.30056763, 1.0, 1.0)
+shader_parameter/_BoobLerp = 1.0
+shader_parameter/_DetailTiling = 3.0
+shader_parameter/_DetailAlpha = 1.0
+shader_parameter/_CompressibleDistance = 0.25
+shader_parameter/_DetailNormalScale = 1.0
+shader_parameter/_Smoothness = 3.0
+shader_parameter/_TransmissionShadow = 1.0
+shader_parameter/_TransStrength = 1.0
+shader_parameter/_TransNormal = 1.0
+shader_parameter/_TransScattering = 2.0
+shader_parameter/_TransDirect = 1.0
+shader_parameter/_TransAmbient = 0.2
+shader_parameter/_TransShadow = 1.0
+shader_parameter/_BaseColorMap_ST = Vector4(2.0, 2.0, 0.0, 0.0)

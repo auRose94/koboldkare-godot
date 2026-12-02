@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jdg2fa01i5a8"]
+
+[resource]
+resource_name = "Material_025"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.1358131, 0.13999343, 0.13814344, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Material.025",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

@@ -1,0 +1,384 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Blahaj/Blahaj_lowpoly/Low_poly_blahaj1",
+      "sourceObjectInstanceId": 59158,
+      "sourceMeshInstanceId": -10548,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1423,
+      "sourceBoundsCenter": {
+        "x": -0.002944749,
+        "y": 0.1737198,
+        "z": -0.1245655
+      },
+      "sourceBoundsSize": {
+        "x": 0.4973353,
+        "y": 0.7206343,
+        "z": 1.22356
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        8
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Spine",
+      "matrix": [
+        0.9999999,
+        0.0002284749,
+        -8.787791e-06,
+        0,
+        -5.456968e-12,
+        -0.03843437,
+        -0.9992611,
+        0,
+        -0.000228644,
+        0.9992617,
+        -0.0384344,
+        0,
+        -2.273737e-13,
+        0.01098966,
+        0.3048336,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Spine.1",
+      "matrix": [
+        1,
+        3.020697e-12,
+        -1.708575e-10,
+        0,
+        -3.62945e-12,
+        1,
+        -6.871624e-09,
+        0,
+        1.88413e-10,
+        6.871633e-09,
+        1,
+        0,
+        3.318258e-13,
+        0.1437314,
+        -5.044677e-09,
+        1
+      ],
+      "children": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Spine.2",
+      "matrix": [
+        1,
+        -2.442693e-05,
+        -1.308642e-06,
+        0,
+        2.442694e-05,
+        0.9942768,
+        0.1068339,
+        0,
+        -1.308423e-06,
+        -0.106834,
+        0.9942768,
+        0,
+        -2.294204e-14,
+        0.1437312,
+        -1.793924e-09,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Spine.3",
+      "matrix": [
+        1,
+        8.41449e-12,
+        5.637024e-12,
+        0,
+        -7.131262e-12,
+        1,
+        -4.425704e-09,
+        0,
+        1.380342e-11,
+        -3.744995e-09,
+        1,
+        0,
+        5.929011e-13,
+        0.1443039,
+        1.506304e-08,
+        1
+      ]
+    },
+    {
+      "name": "DorsalFin",
+      "matrix": [
+        1,
+        -0.0001931297,
+        -0.0003510316,
+        0,
+        0.0001931304,
+        -0.5352779,
+        0.844676,
+        0,
+        -0.0003510317,
+        -0.8446766,
+        -0.5352773,
+        0,
+        2.870694e-05,
+        0.1537525,
+        0.125553,
+        1
+      ]
+    },
+    {
+      "name": "Fin.L",
+      "matrix": [
+        -0.9748704,
+        0.2222587,
+        -0.01512595,
+        0,
+        -0.1715778,
+        -0.7924114,
+        -0.5853596,
+        0,
+        -0.1420874,
+        -0.5680552,
+        0.8106329,
+        0,
+        -0.1196794,
+        0.1991002,
+        -0.06025821,
+        1
+      ]
+    },
+    {
+      "name": "Tail",
+      "matrix": [
+        1,
+        -1.008933e-10,
+        -0.0002286444,
+        0,
+        5.095962e-05,
+        -0.9748465,
+        0.2228773,
+        0,
+        -0.0002228937,
+        -0.2228777,
+        -0.9748469,
+        0,
+        1.953959e-06,
+        -0.1875415,
+        0.008545866,
+        1
+      ]
+    },
+    {
+      "name": "Fin.R",
+      "matrix": [
+        -0.9748635,
+        -0.222259,
+        0.01557203,
+        0,
+        0.1713103,
+        -0.7924111,
+        -0.5854375,
+        0,
+        0.1424584,
+        -0.5680545,
+        0.8105674,
+        0,
+        0.1196518,
+        0.1991002,
+        -0.06031292,
+        1
+      ]
+    },
+    {
+      "name": "Low_poly_blahaj1",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Shark",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5527864,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1423,
+      "type": "VEC3",
+      "min": [
+        -0.2113193,
+        -0.1835608,
+        -0.4560235
+      ],
+      "max": [
+        0.2066541,
+        0.3216731,
+        0.689553
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1423,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1423,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1423,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 6810,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 8,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 17076,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17076,
+      "byteLength": 17076,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34152,
+      "byteLength": 11384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 45536,
+      "byteLength": 22768,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68304,
+      "byteLength": 13620,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 81924,
+      "byteLength": 512,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Blahaj_Low_poly_blahaj1_Low_poly_blahaj1.bin",
+      "byteLength": 82436
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Blahaj_lowpoly_blahaj_BaseColor.tga_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 5,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

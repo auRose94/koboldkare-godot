@@ -1,0 +1,266 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (2)",
+      "sourceObjectInstanceId": 641810,
+      "sourceMeshInstanceId": 640680,
+      "sourceMeshName": "pb_Mesh-247926",
+      "sourceMeshVertexCount": 155,
+      "sourceBoundsCenter": {
+        "x": -207.9148,
+        "y": 478.729,
+        "z": 291.194
+      },
+      "sourceBoundsSize": {
+        "x": 33.94757,
+        "y": 15.57135,
+        "z": 25.27197
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (2)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-247926",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "CasinoPigIron",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4528301,
+          0.4528301,
+          0.4528301,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "CasinoPigIron",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4528301,
+          0.4528301,
+          0.4528301,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 155,
+      "type": "VEC3",
+      "min": [
+        -26.16203,
+        -2.703385,
+        -1.035922e-05
+      ],
+      "max": [
+        6.076866,
+        12.08425,
+        24
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 155,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 155,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 155,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 155,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 294,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1860,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1860,
+      "byteLength": 1860,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3720,
+      "byteLength": 1240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4960,
+      "byteLength": 1240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6200,
+      "byteLength": 2480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8680,
+      "byteLength": 588,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9268,
+      "byteLength": 12,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "stationxe_PolyShape__2__pb_Mesh-247926.bin",
+      "byteLength": 9280
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TexturesCom_Metal_IronPitted_512_normal_dec14.png"
+    },
+    {
+      "uri": "textures/TexturesCom_Metal_IronPitted_512_roughness_dec13.png"
+    },
+    {
+      "uri": "textures/TexturesCom_Metal_IronPitted_512_normal_dec14.png"
+    },
+    {
+      "uri": "textures/TexturesCom_Metal_IronPitted_512_roughness_dec13.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

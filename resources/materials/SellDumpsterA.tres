@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cx08ri17mkc17"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/3f36c954b0fb3e5579de9eebe9568a9778e7ad84.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/51cac04504c1db86d2a0d89b6fe0a75e1f05faeb.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/1a86c37321a086b2c3842ec66415d5f43e79170a.png" id="6_tex"]
+
+[resource]
+resource_name = "SellDumpsterA"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

@@ -1,0 +1,131 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/maps/AC/AC_Hand_Hand.gltf" id="1"]
+
+[node name="koboldhand" type="Node3D"]
+[node name="koboldhand" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="koboldhand"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="koboldhand/Armature"]
+transform = Transform3D(0.9995, -0.0320, -0.0011, 0.0320, 0.9972, 0.0679, -0.0011, -0.0679, 0.9977, 0.0000, 0.9250, 0.0920)
+[node name="Butt" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9990, -0.0230, -0.0373, -0.0358, -0.9213, -0.3896, -0.0254, 0.3905, -0.9212, -0.0020, -0.0700, 0.0740)
+[node name="Spine" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9985, 0.0539, -0.0012, -0.0539, 0.9976, -0.0440, -0.0012, 0.0440, 0.9990, 0.0000, 0.1490, -0.0000)
+[node name="Chest" type="Node3D" parent="koboldhand/Armature/Hips/Spine"]
+transform = Transform3D(0.9998, -0.0198, 0.0037, 0.0201, 0.9857, -0.1673, -0.0003, 0.1673, 0.9859, 0.0000, 0.2050, -0.0000)
+[node name="BaseBreast.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest"]
+transform = Transform3D(0.9991, -0.0370, 0.0207, -0.0298, -0.2641, 0.9637, -0.0302, -0.9634, -0.2649, -0.0710, 0.0790, 0.0270)
+[node name="Breast.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/BaseBreast.L"]
+transform = Transform3D(0.9372, -0.3488, 0.0001, 0.3390, 0.9107, -0.2360, 0.0822, 0.2212, 0.9717, 0.0000, 0.1710, -0.0000)
+[node name="BreastTop.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/BaseBreast.L/Breast.L"]
+transform = Transform3D(0.7724, 0.0636, 0.6317, 0.4925, -0.6867, -0.5324, 0.4007, 0.7225, -0.5615, 0.0000, 0.0780, -0.0000)
+[node name="BaseBreast.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest"]
+transform = Transform3D(0.9990, 0.0374, -0.0235, 0.0326, -0.2641, 0.9652, 0.0299, -0.9650, -0.2650, 0.0720, 0.0800, 0.0270)
+[node name="Breast.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/BaseBreast.R"]
+transform = Transform3D(0.9372, 0.3488, -0.0001, -0.3390, 0.9107, -0.2360, -0.0822, 0.2212, 0.9717, 0.0000, 0.1710, -0.0000)
+[node name="BreastTop.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/BaseBreast.R/Breast.R"]
+transform = Transform3D(0.7724, -0.0636, -0.6317, -0.4925, -0.6867, -0.5324, -0.4007, 0.7225, -0.5615, 0.0000, 0.0780, -0.0000)
+[node name="Neck" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest"]
+transform = Transform3D(1.0000, -0.0020, -0.0002, 0.0020, 0.9731, 0.2304, -0.0002, -0.2304, 0.9731, 0.0000, 0.2240, -0.0000)
+[node name="Head" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.9688, 0.2480, -0.0000, -0.2480, 0.9688, 0.0000, 0.0940, -0.0000)
+[node name="Ear.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(0.9596, 0.0013, -0.2814, -0.2694, 0.2941, -0.9167, 0.0815, 0.9555, 0.2825, -0.0640, 0.1290, 0.0100)
+[node name="Ear.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(0.9599, 0.0003, 0.2803, 0.2678, 0.2944, -0.9169, -0.0827, 0.9552, 0.2825, 0.0640, 0.1290, 0.0100)
+[node name="Eye.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(1.0000, -0.0010, -0.0059, -0.0010, 0.9488, -0.3158, 0.0059, 0.3158, 0.9488, -0.0340, 0.1250, -0.0690)
+[node name="Eye.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(1.0000, 0.0010, 0.0059, 0.0010, 0.9488, -0.3158, -0.0059, 0.3158, 0.9488, 0.0340, 0.1250, -0.0690)
+[node name="Jaw" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(1.0000, -0.0000, -0.0057, 0.0057, 0.0059, 0.9997, 0.0000, -0.9997, 0.0059, 0.0000, 0.0460, -0.0350)
+[node name="LeftEye" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(1.0000, -0.0010, -0.0059, -0.0010, 0.9488, -0.3158, 0.0059, 0.3158, 0.9488, -0.0340, 0.1250, -0.0690)
+[node name="RightEye" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Neck/Head"]
+transform = Transform3D(1.0000, 0.0010, 0.0059, 0.0010, 0.9488, -0.3158, -0.0059, 0.3158, 0.9488, 0.0340, 0.1250, -0.0690)
+[node name="Shoulder.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest"]
+transform = Transform3D(-0.0021, -0.9992, -0.0002, 0.9888, -0.0021, 0.1438, -0.1438, 0.0002, 0.9896, -0.0460, 0.1530, 0.0120)
+[node name="Arm.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L"]
+transform = Transform3D(0.9985, -0.0055, 0.0538, 0.0025, 0.9985, 0.0541, -0.0541, -0.0538, 0.9971, -0.0050, 0.1060, -0.0020)
+[node name="ForeArm.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L"]
+transform = Transform3D(-0.9964, 0.0307, 0.0535, 0.0292, 0.9992, -0.0288, -0.0544, -0.0272, -0.9965, 0.0000, 0.2880, -0.0000)
+[node name="Hand.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L"]
+transform = Transform3D(0.9989, 0.0460, 0.0013, -0.0460, 0.9974, 0.0559, 0.0013, -0.0559, 0.9984, 0.0000, 0.2750, -0.0000)
+[node name="HandIndex1.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L"]
+transform = Transform3D(0.7002, 0.7117, 0.0594, -0.7082, 0.7027, -0.0703, -0.0918, 0.0072, 0.9958, -0.0170, 0.1290, 0.0350)
+[node name="HandIndex2.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L/HandIndex1.L"]
+transform = Transform3D(0.9935, -0.0962, 0.0613, 0.0954, 0.9953, 0.0150, -0.0625, -0.0090, 0.9980, 0.0000, 0.0460, -0.0000)
+[node name="HandMiddle1.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L"]
+transform = Transform3D(0.6358, 0.7483, -0.1882, -0.7253, 0.6628, 0.1851, 0.2633, 0.0189, 0.9645, -0.0190, 0.1290, -0.0000)
+[node name="HandMiddle2.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L/HandMiddle1.L"]
+transform = Transform3D(0.9919, -0.0148, 0.1259, 0.0171, 0.9997, -0.0170, -0.1256, 0.0190, 0.9919, 0.0000, 0.0490, -0.0000)
+[node name="HandPinky1.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L"]
+transform = Transform3D(0.7579, 0.6166, -0.2135, -0.5491, 0.7794, 0.3018, 0.3525, -0.1115, 0.9292, 0.0110, 0.1040, -0.0580)
+[node name="HandPinky2.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L/HandPinky1.L"]
+transform = Transform3D(0.9674, 0.2518, -0.0278, -0.2522, 0.9676, -0.0126, 0.0238, 0.0192, 0.9995, 0.0000, 0.0310, -0.0000)
+[node name="HandRing1.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L"]
+transform = Transform3D(0.6993, 0.6540, -0.2894, -0.5871, 0.7560, 0.2900, 0.4083, -0.0331, 0.9123, -0.0090, 0.1170, -0.0320)
+[node name="HandRing2.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L/HandRing1.L"]
+transform = Transform3D(0.9430, 0.3205, 0.0900, -0.3289, 0.9388, 0.1023, -0.0517, -0.1260, 0.9907, 0.0000, 0.0460, -0.0000)
+[node name="HandThumb1.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L"]
+transform = Transform3D(-0.0971, 0.1447, -0.9845, -0.6809, 0.7118, 0.1719, 0.7257, 0.6872, 0.0294, 0.0230, 0.0350, 0.0290)
+[node name="HandThumb2.L" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.L/Arm.L/ForeArm.L/Hand.L/HandThumb1.L"]
+transform = Transform3D(-0.0209, -0.5565, -0.8297, -0.0553, 0.8300, -0.5548, 0.9975, 0.0339, -0.0480, 0.0000, 0.0710, -0.0000)
+[node name="Shoulder.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest"]
+transform = Transform3D(0.0036, 0.9992, -0.0002, -0.9888, 0.0036, 0.1438, 0.1438, -0.0002, 0.9896, 0.0460, 0.1530, 0.0120)
+[node name="Arm.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R"]
+transform = Transform3D(0.9985, 0.0055, -0.0538, -0.0025, 0.9985, 0.0541, 0.0541, -0.0538, 0.9971, 0.0050, 0.1060, -0.0020)
+[node name="ForeArm.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R"]
+transform = Transform3D(-0.9964, -0.0307, -0.0535, -0.0292, 0.9992, -0.0288, 0.0544, -0.0272, -0.9965, 0.0000, 0.2880, -0.0000)
+[node name="Hand.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R"]
+transform = Transform3D(0.9989, -0.0460, -0.0013, 0.0460, 0.9974, 0.0559, -0.0013, -0.0559, 0.9984, 0.0000, 0.2750, -0.0000)
+[node name="HandIndex1.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R"]
+transform = Transform3D(0.7002, -0.7117, -0.0594, 0.7082, 0.7027, -0.0703, 0.0918, 0.0072, 0.9958, 0.0170, 0.1290, 0.0350)
+[node name="HandIndex2.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R/HandIndex1.R"]
+transform = Transform3D(0.9935, 0.0962, -0.0613, -0.0954, 0.9953, 0.0150, 0.0625, -0.0090, 0.9980, 0.0000, 0.0460, -0.0000)
+[node name="HandMiddle1.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R"]
+transform = Transform3D(0.6358, -0.7483, 0.1882, 0.7253, 0.6628, 0.1851, -0.2633, 0.0189, 0.9645, 0.0190, 0.1290, -0.0000)
+[node name="HandMiddle2.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R/HandMiddle1.R"]
+transform = Transform3D(0.9919, 0.0148, -0.1259, -0.0171, 0.9997, -0.0170, 0.1256, 0.0190, 0.9919, 0.0000, 0.0490, -0.0000)
+[node name="HandPinky1.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R"]
+transform = Transform3D(0.7579, -0.6166, 0.2135, 0.5491, 0.7794, 0.3018, -0.3525, -0.1115, 0.9292, -0.0110, 0.1040, -0.0580)
+[node name="HandPinky2.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R/HandPinky1.R"]
+transform = Transform3D(0.9674, -0.2518, 0.0278, 0.2522, 0.9676, -0.0126, -0.0238, 0.0192, 0.9995, 0.0000, 0.0310, -0.0000)
+[node name="HandRing1.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R"]
+transform = Transform3D(0.6993, -0.6540, 0.2894, 0.5871, 0.7560, 0.2900, -0.4083, -0.0331, 0.9123, 0.0090, 0.1170, -0.0320)
+[node name="HandRing2.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R/HandRing1.R"]
+transform = Transform3D(0.9430, -0.3205, -0.0900, 0.3289, 0.9388, 0.1023, 0.0517, -0.1260, 0.9907, 0.0000, 0.0460, -0.0000)
+[node name="HandThumb1.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R"]
+transform = Transform3D(-0.0971, -0.1447, 0.9845, 0.6809, 0.7118, 0.1719, -0.7257, 0.6872, 0.0294, -0.0230, 0.0350, 0.0290)
+[node name="HandThumb2.R" type="Node3D" parent="koboldhand/Armature/Hips/Spine/Chest/Shoulder.R/Arm.R/ForeArm.R/Hand.R/HandThumb1.R"]
+transform = Transform3D(-0.0209, 0.5565, 0.8297, 0.0553, 0.8300, -0.5548, -0.9975, 0.0339, -0.0480, 0.0000, 0.0710, -0.0000)
+[node name="Stomach" type="Node3D" parent="koboldhand/Armature/Hips/Spine"]
+transform = Transform3D(0.9996, -0.0018, -0.0297, 0.0297, 0.0254, 0.9993, -0.0010, -0.9998, 0.0254, 0.0050, 0.0100, -0.1330)
+[node name="Tail" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9994, -0.0207, -0.0281, -0.0347, -0.4965, -0.8665, 0.0039, 0.8670, -0.4970, 0.0000, 0.0310, 0.1490)
+[node name="Tail.1" type="Node3D" parent="koboldhand/Armature/Hips/Tail"]
+transform = Transform3D(0.9998, -0.0181, 0.0008, 0.0175, 0.9518, -0.3063, 0.0048, 0.3063, 0.9519, 0.0000, 0.1990, -0.0000)
+[node name="Tail.2" type="Node3D" parent="koboldhand/Armature/Hips/Tail/Tail.1"]
+transform = Transform3D(0.9984, 0.0561, -0.0030, -0.0551, 0.9672, -0.2481, -0.0110, 0.2479, 0.9687, 0.0000, 0.2540, -0.0000)
+[node name="Tail.3" type="Node3D" parent="koboldhand/Armature/Hips/Tail/Tail.1/Tail.2"]
+transform = Transform3D(0.9989, -0.0460, -0.0014, 0.0460, 0.9971, 0.0599, -0.0014, -0.0599, 0.9982, 0.0000, 0.2860, -0.0000)
+[node name="Tail.4" type="Node3D" parent="koboldhand/Armature/Hips/Tail/Tail.1/Tail.2/Tail.3"]
+transform = Transform3D(-0.9985, 0.0068, -0.0342, 0.0092, 0.9975, -0.0698, 0.0337, -0.0701, -0.9960, 0.0000, 0.3060, -0.0000)
+[node name="UpLeg.L" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9997, -0.0258, 0.0037, -0.0261, -0.9920, 0.1337, 0.0003, -0.1338, -0.9923, -0.1350, -0.0420, -0.0100)
+[node name="Leg.L" type="Node3D" parent="koboldhand/Armature/Hips/UpLeg.L"]
+transform = Transform3D(0.9994, -0.0340, 0.0010, 0.0339, 0.9979, 0.0560, -0.0030, -0.0559, 0.9984, 0.0000, 0.3480, -0.0000)
+[node name="Foot.L" type="Node3D" parent="koboldhand/Armature/Hips/UpLeg.L/Leg.L"]
+transform = Transform3D(0.9960, -0.0494, -0.0748, -0.0748, 0.0030, -0.9961, 0.0494, 0.9977, -0.0007, 0.0000, 0.4940, -0.0000)
+[node name="UpLeg.R" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9992, -0.0398, 0.0047, -0.0401, -0.9920, 0.1337, -0.0007, -0.1338, -0.9928, 0.1320, -0.0500, -0.0100)
+[node name="Leg.R" type="Node3D" parent="koboldhand/Armature/Hips/UpLeg.R"]
+transform = Transform3D(0.9994, 0.0340, -0.0010, -0.0339, 0.9979, 0.0560, 0.0030, -0.0559, 0.9984, 0.0000, 0.3480, -0.0000)
+[node name="Foot.R" type="Node3D" parent="koboldhand/Armature/Hips/UpLeg.R/Leg.R"]
+transform = Transform3D(0.9960, 0.0494, 0.0748, 0.0748, 0.0030, -0.9961, -0.0494, 0.9977, -0.0007, 0.0000, 0.4940, -0.0000)
+[node name="Vag" type="Node3D" parent="koboldhand/Armature/Hips"]
+transform = Transform3D(0.9876, -0.0314, -0.1536, -0.0083, -0.9882, 0.1487, -0.1565, -0.1456, -0.9763, -0.0020, -0.0740, -0.0540)
+[node name="Hand" type="Node3D" parent="koboldhand"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="Hand_mesh" parent="koboldhand/Hand" instance=ExtResource("1")]

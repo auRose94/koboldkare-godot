@@ -1,0 +1,39 @@
+[gd_scene format=3 load_steps=6]
+[sub_resource type="ConcavePolygonShape3D" id="sh1"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh2"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh3"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh4"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh5"]
+data = PackedVector3Array()
+
+[node name="Transformer01" type="Node3D"]
+
+[node name="Transformer01" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="Transformer01"]
+[node name="CollisionShape3D" parent="Transformer01/MeshCollider"]
+ shape = SubResource("sh1")
+[node name="ConcreteFoundation__3_" type="Node3D" parent="Transformer01"]
+transform = Transform3D(0.4325, 0.0000, -0.0000, 0.0000, 0.3048, -0.0000, -0.0000, -0.0000, 0.7670, -2.6250, -5.1143, 0.1263)
+[node name="MeshCollider" type="StaticBody3D" parent="Transformer01/ConcreteFoundation__3_"]
+[node name="CollisionShape3D" parent="Transformer01/ConcreteFoundation__3_/MeshCollider"]
+ shape = SubResource("sh2")
+[node name="ConcreteFoundation__5_" type="Node3D" parent="Transformer01"]
+transform = Transform3D(0.5858, 0.0000, -0.0000, 0.0000, 0.5885, -0.0000, -0.0000, -0.0000, 0.2120, 0.2057, 1.0507, -0.5776)
+[node name="MeshCollider" type="StaticBody3D" parent="Transformer01/ConcreteFoundation__5_"]
+[node name="CollisionShape3D" parent="Transformer01/ConcreteFoundation__5_/MeshCollider"]
+ shape = SubResource("sh3")
+[node name="Substation" type="Node3D" parent="Transformer01"]
+transform = Transform3D(-0.0108, -1.1556, 0.0000, 1.6788, -0.0074, -0.0000, 0.0000, 0.0000, 0.7702, -0.1731, 1.0239, -0.6893)
+[node name="MeshCollider" type="StaticBody3D" parent="Transformer01/Substation"]
+[node name="CollisionShape3D" parent="Transformer01/Substation/MeshCollider"]
+ shape = SubResource("sh4")
+[node name="ConcreteFoundation__4_" type="Node3D" parent="Transformer01"]
+transform = Transform3D(0.4234, 0.0000, -0.0000, 0.0000, 0.2198, -0.0000, -0.0000, -0.0000, 0.3846, -2.6154, -7.0209, 0.3096)
+[node name="MeshCollider" type="StaticBody3D" parent="Transformer01/ConcreteFoundation__4_"]
+[node name="CollisionShape3D" parent="Transformer01/ConcreteFoundation__4_/MeshCollider"]
+ shape = SubResource("sh5")

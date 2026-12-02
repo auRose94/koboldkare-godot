@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c736jodik31ks"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/01c8fc5a666c820a4e9b1cc91b98bd9935e795a3.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/43137a0bd219c42db560b35d9b60f9a55dbe559e.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/00f880bd880f86c35bb9c130728690974e041a24.png" id="6_tex"]
+
+[resource]
+resource_name = "BarrelOil"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

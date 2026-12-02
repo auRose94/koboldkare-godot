@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://i4kxupf65cec"]
+
+[ext_resource type="Script" uid="uid://cstbaef8ommwo" path="res://KoboldKare/Scripts/GrinderManager.gd" id="1"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1"]
+radius = 0.6
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2"]
+
+[node name="GrinderManager" type="Area3D" unique_id=1299557101]
+script = ExtResource("1")
+grind_sound = NodePath("GrindSound")
+animator = NodePath("Animator")
+deny = NodePath("DenySound")
+grinder_collider = NodePath("GrinderCollider")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1811262553]
+shape = SubResource("SphereShape3D_1")
+
+[node name="GrinderCollider" type="Area3D" parent="." unique_id=861516402]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GrinderCollider" unique_id=331500948]
+shape = SubResource("SphereShape3D_2")
+
+[node name="GrindSound" type="AudioStreamPlayer3D" parent="." unique_id=820069620]
+
+[node name="DenySound" type="AudioStreamPlayer3D" parent="." unique_id=1815778992]
+
+[node name="Animator" type="AnimationPlayer" parent="." unique_id=1933805091]

@@ -1,0 +1,17 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="MushroomSpawner" type="Node3D"]
+
+[node name="MushroomSpawner__8_" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="GenericSpawner" type="Node3D" parent="MushroomSpawner__8_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:GenericSpawner"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -332010756348941657}, "m_Name": "", "possibleSpawns": [{"gameObject": {"m_FileID": 6, "m_PathID": -1177364965069846648}, "optionalDatabase": {"m_FileID": 0, "m_PathID": 0}}], "spawnOnLoad": 0, "minRespawnTime": 360, "maxRespawnTime": 600, "_unityClass": "GenericSpawner"}
+[node name="GenericSpawner" type="Node3D" parent="MushroomSpawner__8_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:GenericSpawner"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5545257795924256171}, "m_Name": "", "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [], "sceneViewId": 17, "InstantiationId": 0, "isRuntimeInstantiated": 0, "_unityClass": "PhotonView"}

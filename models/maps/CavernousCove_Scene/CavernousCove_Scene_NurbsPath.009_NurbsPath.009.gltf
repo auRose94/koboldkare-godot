@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BeachScene/CaveArea/RoomMain/Interior/CaveInflators/CaveInflator4/CaveInflator4/NurbsPath.009",
+      "sourceObjectInstanceId": 433136,
+      "sourceMeshInstanceId": 423888,
+      "sourceMeshName": "NurbsPath.009",
+      "sourceMeshVertexCount": 457,
+      "sourceBoundsCenter": {
+        "x": 21.1151,
+        "y": 4.516303,
+        "z": 43.49049
+      },
+      "sourceBoundsSize": {
+        "x": 0.1893185,
+        "y": 0.7721022,
+        "z": 2.900297
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "NurbsPath.009-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "NurbsPath.009",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pipe",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 457,
+      "type": "VEC3",
+      "min": [
+        -6.550256e-05,
+        -0.02891465,
+        -0.007619711
+      ],
+      "max": [
+        0.001827683,
+        8.832521e-05,
+        0.0001013068
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 457,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 457,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 457,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2340,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5484,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5484,
+      "byteLength": 5484,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10968,
+      "byteLength": 3656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14624,
+      "byteLength": 7312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21936,
+      "byteLength": 4680,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CavernousCove_Scene_NurbsPath.009_NurbsPath.009.bin",
+      "byteLength": 26616
+    }
+  ]
+}

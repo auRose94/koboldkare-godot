@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="PlayerController" type="Node3D"]
+[node name="Camera" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.5030, -0.1570)
+[node name="User" type="Node3D" parent="Camera"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0150, 1.0790, -1.6800)

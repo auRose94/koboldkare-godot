@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="TinySplash" type="Node3D"]
+
+[node name="TinySplash" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Particle_System" type="Node3D" parent="TinySplash"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)

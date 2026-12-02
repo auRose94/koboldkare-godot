@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/condom.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/a25b38bdeee02271eb4d89103de7818238e2a7fb.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/4ea993ef63a8d2127aabac86f125b54ab3c03499.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/67f22895c82bdebcbec9817132f3c0dea7987702.png" id="4_tex"]
+
+[resource]
+resource_name = "Condom"
+shader = ExtResource("1_shader")
+shader_parameter/_Color = Vector4(0.76471215, 0.42733178, 0.9339623, 1.0)
+shader_parameter/_Bias = 0.0
+shader_parameter/_Scale = 1.0
+shader_parameter/_Power = 2.21
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_NormalMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_NormalMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

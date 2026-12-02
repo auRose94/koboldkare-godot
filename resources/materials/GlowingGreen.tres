@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b7nqq33nqhy1x"]
+
+[resource]
+resource_name = "GlowingGreen"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.3177795, 0.66223466, 0.43629467, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "GlowingGreen",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

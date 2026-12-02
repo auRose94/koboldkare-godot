@@ -1,0 +1,20 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="TroughDisplay" type="Node3D"]
+
+[node name="TroughDisplay" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 0.0000, -1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TroughWater" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, -0.2474, -0.0002)
+[node name="GenericFluidDisplay" type="Node3D" parent="TroughDisplay/TroughWater"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "61db655c0a4fe504a829f0aba20d72cf"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2211269669868980228}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "61db655c0a4fe504a829f0aba20d72cf", "m_Name": {}, "m_EditorClassIdentifier": {}, "container": {"fileID": 0}, "targetRenderer": {"fileID": 6175660981071175563}, "targetTransform": {"fileID": 3498155157168816173}, "scaleDirection": Vector3(0.1, 0.1, 1)}
+[node name="TroughLOD1" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Trough" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TroughCollider" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)

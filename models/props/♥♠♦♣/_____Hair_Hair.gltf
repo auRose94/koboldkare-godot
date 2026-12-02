@@ -1,0 +1,181 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "♥♠♦♣/Areki/Hair",
+      "sourceObjectInstanceId": 309868,
+      "sourceMeshInstanceId": -11266,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1009,
+      "sourceBoundsCenter": {
+        "x": 0.01297051,
+        "y": 0.5113322,
+        "z": 0.03047866
+      },
+      "sourceBoundsSize": {
+        "x": 0.9229434,
+        "y": 0.970879,
+        "z": 0.7753029
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hair-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DetailsMat",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC3",
+      "min": [
+        -0.2293237,
+        -0.2330104,
+        -1.714474
+      ],
+      "max": [
+        0.2143182,
+        0.2750501,
+        -1.288443
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 5472,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12108,
+      "byteLength": 12108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24216,
+      "byteLength": 8072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32288,
+      "byteLength": 8072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 40360,
+      "byteLength": 16144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 56504,
+      "byteLength": 10944,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "_____Hair_Hair.bin",
+      "byteLength": 67448
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TX_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

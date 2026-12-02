@@ -1,0 +1,152 @@
+[gd_scene format=3]
+[node name="A_large_Forest_UI" type="Node3D"]
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="Water" type="Node3D" parent="."]
+transform = Transform3D(-0.8935, -0.0436, -0.4493, -0.0381, 0.9990, -0.0214, 0.4498, -0.0020, -0.8943, -2.8400, 2.4020, -11.8310)
+[node name="GroundBeef" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -5.0000, 2.4000, -10.6500)
+[node name="eggplant" type="Node3D" parent="."]
+transform = Transform3D(-0.8896, -0.0436, -0.4527, -0.0380, 0.9990, -0.0215, 0.4532, -0.0019, -0.8904, -7.3500, 2.2800, -9.4000)
+[node name="pineapple" type="Node3D" parent="."]
+transform = Transform3D(-0.8664, -0.0442, -0.4962, -0.0370, 0.9990, -0.0243, 0.4968, -0.0027, -0.8672, -9.3530, 2.1970, -8.1530)
+[node name="GrowthSerum" type="Node3D" parent="."]
+transform = Transform3D(-0.8741, -0.0442, -0.4876, -0.0371, 0.9990, -0.0241, 0.4882, -0.0030, -0.8749, -11.3900, 2.1100, -7.2400)
+[node name="Yogurt" type="Node3D" parent="."]
+transform = Transform3D(-0.8819, -0.0441, -0.4711, -0.0373, 0.9990, -0.0238, 0.4717, -0.0034, -0.8827, -13.4900, 2.0200, -5.8500)
+[node name="Mushroom" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -15.4000, 1.9400, -4.7600)
+[node name="IncompleteGrowthB" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -17.3200, 2.2600, -3.5000)
+[node name="Melon" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -19.3000, 2.4600, -2.0500)
+[node name="Cake" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -21.3600, 2.4900, -1.0600)
+[node name="ButtonHint" type="Node3D" parent="."]
+transform = Transform3D(-0.0006, 0.0000, -0.0040, 0.0040, 0.0000, -0.0006, -0.0000, -0.0040, 0.0000, -0.5180, 0.7410, -0.1440)
+[node name="Text__TMP_" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonImage" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonHint" type="Node3D" parent="."]
+transform = Transform3D(-0.0006, 0.0000, -0.0040, 0.0040, 0.0000, -0.0006, -0.0000, -0.0040, 0.0000, -0.5180, 0.7410, -0.1440)
+[node name="Text__TMP_" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonImage" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Canvas" type="Node3D" parent="."]
+transform = Transform3D(-0.0010, -0.0000, -0.0000, 0.0000, 0.0010, 0.0000, -0.0000, -0.0000, -0.0010, 0.0000, 0.5240, -0.0590)
+[node name="Panel" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Scroll_View" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Viewport" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -490.0000, 410.4100, -0.0000)
+[node name="Content" type="Node3D" parent="Canvas/Panel/Scroll_View/Viewport"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0010, -0.0000)
+[node name="Scrollbar_Horizontal" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -490.0000, -410.4100, -0.0000)
+[node name="Sliding_Area" type="Node3D" parent="Canvas/Panel/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 481.5000, 10.0000, -0.0000)
+[node name="Scrollbar_Vertical" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 490.0000, 410.4100, -0.0000)
+[node name="Sliding_Area" type="Node3D" parent="Canvas/Panel/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -10.0000, -401.9100, -0.0000)
+[node name="NothingFound" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Image" type="Node3D" parent="Canvas/Panel/NothingFound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 103.0000, -0.0000)
+[node name="Text__TMP_" type="Node3D" parent="Canvas/Panel/NothingFound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -234.0000, -0.0000)
+[node name="IdleScreen" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Image" type="Node3D" parent="Canvas/Panel/IdleScreen"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 122.0000, -0.0000)
+[node name="Text__TMP_" type="Node3D" parent="Canvas/Panel/IdleScreen"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -202.0000, -0.0000)
+[node name="Canvas" type="Node3D" parent="."]
+transform = Transform3D(-0.0010, -0.0000, -0.0000, 0.0000, 0.0010, 0.0000, -0.0000, -0.0000, -0.0010, 0.0000, 0.5240, -0.0590)
+[node name="Panel" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Scroll_View" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Viewport" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -490.0000, 410.4100, -0.0000)
+[node name="Content" type="Node3D" parent="Canvas/Panel/Scroll_View/Viewport"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0010, -0.0000)
+[node name="Scrollbar_Horizontal" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -490.0000, -410.4100, -0.0000)
+[node name="Sliding_Area" type="Node3D" parent="Canvas/Panel/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 481.5000, 10.0000, -0.0000)
+[node name="Scrollbar_Vertical" type="Node3D" parent="Canvas/Panel/Scroll_View"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 490.0000, 410.4100, -0.0000)
+[node name="Sliding_Area" type="Node3D" parent="Canvas/Panel/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -10.0000, -401.9100, -0.0000)
+[node name="NothingFound" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Image" type="Node3D" parent="Canvas/Panel/NothingFound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 103.0000, -0.0000)
+[node name="Text__TMP_" type="Node3D" parent="Canvas/Panel/NothingFound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -234.0000, -0.0000)
+[node name="IdleScreen" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Image" type="Node3D" parent="Canvas/Panel/IdleScreen"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 122.0000, -0.0000)
+[node name="Text__TMP_" type="Node3D" parent="Canvas/Panel/IdleScreen"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -202.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="Water" type="Node3D" parent="."]
+transform = Transform3D(-0.8935, -0.0436, -0.4493, -0.0381, 0.9990, -0.0214, 0.4498, -0.0020, -0.8943, -2.8400, 2.4020, -11.8310)
+[node name="GroundBeef" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -5.0000, 2.4000, -10.6500)
+[node name="eggplant" type="Node3D" parent="."]
+transform = Transform3D(-0.8896, -0.0436, -0.4527, -0.0380, 0.9990, -0.0215, 0.4532, -0.0019, -0.8904, -7.3500, 2.2800, -9.4000)
+[node name="pineapple" type="Node3D" parent="."]
+transform = Transform3D(-0.8664, -0.0442, -0.4962, -0.0370, 0.9990, -0.0243, 0.4968, -0.0027, -0.8672, -9.3530, 2.1970, -8.1530)
+[node name="GrowthSerum" type="Node3D" parent="."]
+transform = Transform3D(-0.8741, -0.0442, -0.4876, -0.0371, 0.9990, -0.0241, 0.4882, -0.0030, -0.8749, -11.3900, 2.1100, -7.2400)
+[node name="Yogurt" type="Node3D" parent="."]
+transform = Transform3D(-0.8819, -0.0441, -0.4711, -0.0373, 0.9990, -0.0238, 0.4717, -0.0034, -0.8827, -13.4900, 2.0200, -5.8500)
+[node name="Mushroom" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -15.4000, 1.9400, -4.7600)
+[node name="IncompleteGrowthB" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -17.3200, 2.2600, -3.5000)
+[node name="Melon" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -19.3000, 2.4600, -2.0500)
+[node name="Cake" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -21.3600, 2.4900, -1.0600)
+[node name="Water" type="Node3D" parent="."]
+transform = Transform3D(-0.8935, -0.0436, -0.4493, -0.0381, 0.9990, -0.0214, 0.4498, -0.0020, -0.8943, -2.8400, 2.4020, -11.8310)
+[node name="GroundBeef" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -5.0000, 2.4000, -10.6500)
+[node name="eggplant" type="Node3D" parent="."]
+transform = Transform3D(-0.8896, -0.0436, -0.4527, -0.0380, 0.9990, -0.0215, 0.4532, -0.0019, -0.8904, -7.3500, 2.2800, -9.4000)
+[node name="pineapple" type="Node3D" parent="."]
+transform = Transform3D(-0.8664, -0.0442, -0.4962, -0.0370, 0.9990, -0.0243, 0.4968, -0.0027, -0.8672, -9.3530, 2.1970, -8.1530)
+[node name="GrowthSerum" type="Node3D" parent="."]
+transform = Transform3D(-0.8741, -0.0442, -0.4876, -0.0371, 0.9990, -0.0241, 0.4882, -0.0030, -0.8749, -11.3900, 2.1100, -7.2400)
+[node name="Yogurt" type="Node3D" parent="."]
+transform = Transform3D(-0.8819, -0.0441, -0.4711, -0.0373, 0.9990, -0.0238, 0.4717, -0.0034, -0.8827, -13.4900, 2.0200, -5.8500)
+[node name="Mushroom" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -15.4000, 1.9400, -4.7600)
+[node name="IncompleteGrowthB" type="Node3D" parent="."]
+transform = Transform3D(-0.8858, -0.0441, -0.4638, -0.0374, 0.9990, -0.0236, 0.4644, -0.0036, -0.8866, -17.3200, 2.2600, -3.5000)
+[node name="Melon" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -19.3000, 2.4600, -2.0500)
+[node name="Cake" type="Node3D" parent="."]
+transform = Transform3D(-0.8706, -0.0033, -0.4952, 0.0110, 0.9996, -0.0261, 0.4950, -0.0281, -0.8702, -21.3600, 2.4900, -1.0600)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)

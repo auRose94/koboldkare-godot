@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/maps/AC/AC_Quad_Quad.gltf" id="1"]
+
+[node name="PineappleSeed" type="Node3D"]
+[node name="PineappleSeedDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.1820, -0.0000)
+[node name="SeedBag" type="Node3D" parent="PineappleSeedDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="SeedBagLabel" type="Node3D" parent="PineappleSeedDisplay/SeedBag"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Quad" type="Node3D" parent="PineappleSeedDisplay/SeedBag/SeedBagLabel"]
+transform = Transform3D(-0.0909, 0.0000, -0.0000, 0.0000, 0.0000, -0.0910, -0.0000, -0.0910, 0.0000, 0.0290, -0.1180, -0.1000)
+[node name="Quad_mesh" parent="PineappleSeedDisplay/SeedBag/SeedBagLabel/Quad" instance=ExtResource("1")]
+[node name="SeedbagCollider" type="Node3D" parent="PineappleSeedDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)

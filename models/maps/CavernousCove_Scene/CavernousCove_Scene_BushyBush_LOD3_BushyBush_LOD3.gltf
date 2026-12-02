@@ -1,0 +1,215 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BeachScene/BeachArea/Mechanics&StreetDecor/Tree/Bushes/BushyBush (1)/BushyBush_LOD3",
+      "sourceObjectInstanceId": 434146,
+      "sourceMeshInstanceId": 424240,
+      "sourceMeshName": "BushyBush_LOD3",
+      "sourceMeshVertexCount": 212,
+      "sourceBoundsCenter": {
+        "x": 19.91343,
+        "y": 3.655261,
+        "z": -70.79846
+      },
+      "sourceBoundsSize": {
+        "x": 4.286118,
+        "y": 2.275951,
+        "z": 4.303753
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "BushyBush_LOD3-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "BushyBush_LOD3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Bark",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.736,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "BushyLeaf",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.355,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 212,
+      "type": "VEC3",
+      "min": [
+        -1.738755,
+        -0.323294,
+        -1.713369
+      ],
+      "max": [
+        1.941009,
+        2.355115,
+        1.889794
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 212,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 212,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 312,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2544,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2544,
+      "byteLength": 2544,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5088,
+      "byteLength": 1696,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6784,
+      "byteLength": 624,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CavernousCove_Scene_BushyBush_LOD3_BushyBush_LOD3.bin",
+      "byteLength": 7408
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Bark_-_baseColor_dec191.png"
+    },
+    {
+      "uri": "textures/Bark_-_normal_dec192.png"
+    },
+    {
+      "uri": "textures/vegetation_tree_branch_10_snowy_dec193.png"
+    },
+    {
+      "uri": "textures/Leave_-_normal_dec194.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

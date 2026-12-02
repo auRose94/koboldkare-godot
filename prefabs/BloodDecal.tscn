@@ -1,0 +1,14 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="BloodDecal" type="Node3D"]
+
+[node name="BloodDecal" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="DecalLifetime" type="Node3D" parent="BloodDecal"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "561cc1bb57d871c4ea34e57726316957"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 6510522924402433683}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "561cc1bb57d871c4ea34e57726316957", "m_Name": {}, "m_EditorClassIdentifier": {}, "lifetime": 30}
+[node name="Decal_Projector" type="Node3D" parent="BloodDecal"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 0.5200)

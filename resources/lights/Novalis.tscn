@@ -1,0 +1,187 @@
+[gd_scene load_steps=31 format=3]
+
+[node name="SceneLights" type="Node3D"]
+[node name="Light_0" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.76, -26.02, -549.36)
+light_energy = 6.50
+spot_range = 27.44
+spot_angle = 115.31
+shadow_enabled = true
+light_color = Color(1, 0.979, 0.873, 1)
+[node name="Light_1" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -163.18, 19.49, -308.65)
+light_energy = 0.40
+omni_range = 8.00
+shadow_enabled = true
+light_color = Color(0.773, 0.903, 1, 1)
+[node name="Light_2" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -176.58, 19.34, -319.11)
+light_energy = 0.05
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.911, 0.797, 1)
+[node name="Light_3" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -172.97, 20.21, -323.81)
+light_energy = 0.40
+omni_range = 8.00
+shadow_enabled = true
+light_color = Color(1, 0.596, 0.596, 1)
+[node name="Light_4" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120.91, 30.44, -266.70)
+light_energy = 0.30
+omni_range = 16.38
+shadow_enabled = true
+light_color = Color(1, 0.969, 0.939, 1)
+[node name="Light_5" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -92.99, 21.35, -353.95)
+light_energy = 0.10
+omni_range = 16.38
+shadow_enabled = true
+light_color = Color(1, 0.969, 0.939, 1)
+[node name="Light_6" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -176.39, 19.27, -311.03)
+light_energy = 0.50
+omni_range = 8.00
+shadow_enabled = true
+light_color = Color(1, 0.617, 0.658, 1)
+[node name="Light_7" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.00, -38.62, -527.11)
+light_energy = 0.20
+spot_range = 19.00
+spot_angle = 97.00
+shadow_enabled = true
+light_color = Color(0.001, 0, 1, 1)
+[node name="Light_8" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.86, -43.79, -518.48)
+light_energy = 0.05
+omni_range = 11.19
+light_color = Color(0.951, 0.816, 1, 1)
+[node name="Light_9" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.52, 26.75, -284.49)
+light_energy = 0.20
+spot_range = 4.00
+spot_angle = 179.00
+shadow_enabled = true
+light_color = Color(1, 0.995, 0.92, 1)
+[node name="Light_10" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -177.16, 19.23, -315.19)
+light_energy = 0.05
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.911, 0.797, 1)
+[node name="Light_11" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.29, -23.00, -504.85)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_12" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.57, 26.75, -287.47)
+light_energy = 0.20
+spot_range = 4.00
+spot_angle = 179.00
+shadow_enabled = true
+light_color = Color(1, 0.995, 0.92, 1)
+[node name="Light_13" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -177.68, 19.42, -319.32)
+light_energy = 0.05
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.911, 0.797, 1)
+[node name="Light_14" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.06, -31.30, -504.80)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_15" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.14, -22.70, -534.47)
+light_energy = 30.77
+omni_range = 200.00
+shadow_enabled = true
+light_color = Color(1, 1, 1, 1)
+[node name="Light_16" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.16, -43.53, -534.23)
+light_energy = 0.19
+omni_range = 80.00
+shadow_enabled = true
+light_color = Color(0.906, 0.811, 0, 1)
+[node name="Light_17" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -177.23, 19.42, -313.86)
+light_energy = 0.05
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.911, 0.797, 1)
+[node name="Light_18" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -176.36, 19.23, -319.25)
+light_energy = 0.05
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.911, 0.797, 1)
+[node name="Light_19" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.86, -43.53, -543.07)
+light_energy = 0.19
+omni_range = 80.00
+shadow_enabled = true
+light_color = Color(0.906, 0.811, 0, 1)
+[node name="Light_20" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.23, -43.17, -503.99)
+light_energy = 0.27
+spot_range = 12.00
+spot_angle = 175.13
+shadow_enabled = true
+light_color = Color(1, 0.757, 0.665, 1)
+[node name="Light_21" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.76, -42.97, -518.51)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_22" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -172.53, 19.84, -307.27)
+light_energy = 0.50
+omni_range = 5.74
+light_color = Color(1, 0.969, 0.939, 1)
+[node name="Light_23" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.81, -43.19, -505.34)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_24" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -172.56, 19.71, -311.94)
+light_energy = 0.50
+omni_range = 8.00
+shadow_enabled = true
+light_color = Color(0.525, 0.703, 1, 1)
+[node name="Light_25" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -169.31, 20.70, -324.79)
+light_energy = 0.75
+omni_range = 10.00
+shadow_enabled = true
+light_color = Color(1, 0.969, 0.939, 1)
+[node name="Light_26" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.70, -39.66, -504.93)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_27" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -96.67, 21.35, -349.06)
+light_energy = 0.10
+omni_range = 16.38
+shadow_enabled = true
+light_color = Color(1, 0.969, 0.939, 1)
+[node name="Light_28" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.91, -42.74, -489.17)
+light_energy = 0.80
+omni_range = 32.00
+shadow_enabled = true
+light_color = Color(0.877, 0.801, 0.666, 1)
+[node name="Light_29" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -141.97, 22.52, -329.61)
+light_energy = 0.94
+spot_range = 18.00
+spot_angle = 138.93
+shadow_enabled = true
+light_color = Color(1, 0.991, 0.929, 1)

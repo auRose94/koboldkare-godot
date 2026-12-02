@@ -1,0 +1,295 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Car2 - Fuel/BreedingMount Variant (1)/Cylinder",
+      "sourceObjectInstanceId": 579590,
+      "sourceMeshInstanceId": -55474,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2093,
+      "sourceBoundsCenter": {
+        "x": 106.5364,
+        "y": 2.532355,
+        "z": 57.462
+      },
+      "sourceBoundsSize": {
+        "x": 1.116362,
+        "y": 1.247353,
+        "z": 1.050354
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        3
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6.123234e-17,
+        -1,
+        0,
+        0,
+        1,
+        6.123234e-17,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Entrance",
+      "matrix": [
+        -0.6265611,
+        0.7789436,
+        -0.02585284,
+        0,
+        0.02585298,
+        -0.01238056,
+        -0.9995894,
+        0,
+        -0.7789435,
+        -0.626972,
+        -0.01238084,
+        0,
+        -0.004840099,
+        0.882256,
+        -0.3991133,
+        1
+      ]
+    },
+    {
+      "name": "Overpenetrate",
+      "matrix": [
+        -0.6265611,
+        0.7789436,
+        -0.02585284,
+        0,
+        0.02585298,
+        -0.01238056,
+        -0.9995894,
+        0,
+        -0.7789435,
+        -0.626972,
+        -0.01238084,
+        0,
+        -0.004840181,
+        0.8822559,
+        -1.255615,
+        1
+      ]
+    },
+    {
+      "name": "Cylinder",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_2": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_2": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "TransparentBlue (Instance)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1882352,
+          0.3803921,
+          0.6156863,
+          0.5019608
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Chrome (Instance)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.509434,
+          0.509434,
+          0.509434,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2093,
+      "type": "VEC3",
+      "min": [
+        -0.5251754,
+        -1.483696,
+        -1.087288
+      ],
+      "max": [
+        0.5251781,
+        -0.3431917,
+        0.01880479
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2093,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2093,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2093,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2093,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1362,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 2616,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 3,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 25116,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25116,
+      "byteLength": 25116,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50232,
+      "byteLength": 16744,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 66976,
+      "byteLength": 16744,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 83720,
+      "byteLength": 33488,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 117208,
+      "byteLength": 2724,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 119932,
+      "byteLength": 5232,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 125164,
+      "byteLength": 192,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "KoboldTrain_Cylinder_Cylinder_Clone_.bin",
+      "byteLength": 125356
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

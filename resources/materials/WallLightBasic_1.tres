@@ -1,0 +1,30 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://evqpp1f064k2"]
+
+[ext_resource type="Texture2D" uid="uid://crlfyn4jphljc" path="res://textures/2b43e5e8c82f1a4cdc270569a06ad4d838801666.png" id="1_uatgi"]
+[ext_resource type="Texture2D" uid="uid://7wuwqlqdrajv" path="res://textures/136ab1bde51866baec0615cb0d1ddfaad6cd99e2.png" id="2_jt7vl"]
+[ext_resource type="Texture2D" uid="uid://wvc2s86f1774" path="res://textures/673823cfbde4faf151c7f6e3644dc0a009dc4d24.png" id="3_a1qdu"]
+[ext_resource type="Texture2D" uid="uid://pfdciha7l262" path="res://textures/ba47de39bcf12741c57a31054def8cd839965e05.png" id="4_7fx1w"]
+
+[resource]
+resource_name = "WallLightBasic_1"
+cull_mode = 2
+albedo_texture = ExtResource("1_uatgi")
+metallic_texture = ExtResource("3_a1qdu")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("3_a1qdu")
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("2_jt7vl")
+normal_enabled = true
+normal_texture = ExtResource("4_7fx1w")
+metadata/extras = {
+"unityMaterial": "WallLightBasic 1",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

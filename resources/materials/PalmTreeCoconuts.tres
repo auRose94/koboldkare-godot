@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c6nfpcgkp1bwb"]
+
+[resource]
+resource_name = "PalmTreeCoconuts"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.8227665, 0.5714867, 0, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "PalmTreeCoconuts",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

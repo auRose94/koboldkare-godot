@@ -1,0 +1,25 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="CarpetStation__1_" type="Node3D"]
+
+[node name="CarpetStation__1_" type="Node3D" parent="."]
+transform = Transform3D(0.0585, 0.0000, -0.9983, -0.0000, 1.0000, -0.0000, 0.9983, 0.0000, 0.0585, -130.5040, 55.3030, 914.5050)
+[node name="PhotonView" type="Node3D" parent="CarpetStation__1_"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="CarpetStation__1_"]
+[node name="CollisionShape3D" parent="CarpetStation__1_/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="PhotonView" type="Node3D" parent="CarpetStation__1_"]
+ script = ExtResource("1")
+[node name="CarpetAnimationStation2" type="Node3D" parent="CarpetStation__1_"]
+transform = Transform3D(-0.9460, 0.0000, 0.3241, 0.0000, 1.0000, -0.0000, -0.3241, -0.0000, -0.9460, 0.1030, -0.3420, -0.1630)
+[node name="AnimationStation" type="Node3D" parent="CarpetStation__1_/CarpetAnimationStation2"]
+ script = ExtResource("2")
+[node name="CarpetAnimationStation" type="Node3D" parent="CarpetStation__1_"]
+transform = Transform3D(-0.9659, 0.2588, -0.0000, 0.0000, -0.0000, -1.0000, -0.2588, -0.9659, 0.0000, -0.0280, -0.1450, 0.4420)
+[node name="AnimationStation" type="Node3D" parent="CarpetStation__1_/CarpetAnimationStation"]
+ script = ExtResource("2")

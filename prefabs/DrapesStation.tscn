@@ -1,0 +1,25 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="DrapesStation" type="Node3D"]
+
+[node name="DrapesStation" type="Node3D" parent="."]
+transform = Transform3D(0.5527, -0.0000, 1.3173, 0.0000, 1.4286, 0.0000, -1.3173, -0.0000, 0.5527, -135.5560, 55.4160, 915.7220)
+[node name="PhotonView" type="Node3D" parent="DrapesStation"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="DrapesStation"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="DrapesStation"]
+[node name="CollisionShape3D" parent="DrapesStation/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="DrapesStation2" type="Node3D" parent="DrapesStation"]
+transform = Transform3D(2.0000, 0.0000, -0.0000, -0.0000, 2.0000, -0.0000, 0.0000, 0.0000, 2.0000, 0.2200, -0.4050, 0.3990)
+[node name="AnimationStation" type="Node3D" parent="DrapesStation/DrapesStation2"]
+ script = ExtResource("2")
+[node name="DrapesStation" type="Node3D" parent="DrapesStation"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.2830, 0.4930, -0.2230)
+[node name="AnimationStation" type="Node3D" parent="DrapesStation/DrapesStation"]
+ script = ExtResource("2")

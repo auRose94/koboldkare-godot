@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagentReaction"
+unity_guid = "32869a6bcc471024096a008764badf8f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "32869a6bcc471024096a008764badf8f", "m_Name": "MushBallShrinkJuice", "m_EditorClassIdentifier": {}, "reactions": [], "reactants": [{"reactant": "0df9b29ce4962d140b59d12b5c018a67", "coefficient": 1}, {"reactant": "8e137a91cb1f729438830cebcb658e9c", "coefficient": 1}], "products": [{"reactant": "64a37d7d0b348ab4bbbd80288dc330d6", "coefficient": 2}], "references": {"version": 2, "RefIds": []}}

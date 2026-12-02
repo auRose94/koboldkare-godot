@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "AudioPack"
+unity_guid = "2d6f9b7d146f27a4198eefc8b2871596"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2d6f9b7d146f27a4198eefc8b2871596", "m_Name": "CreepSounds", "m_EditorClassIdentifier": {}, "clips": ["00f0bef9bc3b81149afa79f2ceb5e7e0", "760eaff3d8ab6e148b994906ac447405", "ff144aa1641548246b274479381ada43", "56bd7980cd00bdb468c37a8bf5a6ce0e"], "volume": 1.2, "group": "bc155dfdccec1be4780029a8bd542de5", "pitchRange": 0.2}

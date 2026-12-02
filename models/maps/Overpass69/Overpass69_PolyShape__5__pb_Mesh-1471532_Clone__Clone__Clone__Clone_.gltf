@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (12)/GameObject/PolyShape (5)",
+      "sourceObjectInstanceId": 331640,
+      "sourceMeshInstanceId": 322738,
+      "sourceMeshName": "pb_Mesh-1471532(Clone)(Clone)(Clone)(Clone)",
+      "sourceMeshVertexCount": 655,
+      "sourceBoundsCenter": {
+        "x": -327.5735,
+        "y": 4.41866,
+        "z": 113.7616
+      },
+      "sourceBoundsSize": {
+        "x": 52.32681,
+        "y": 7.017321,
+        "z": 69.84691
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (5)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-1471532(Clone)(Clone)(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "trowled_concrete 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 655,
+      "type": "VEC3",
+      "min": [
+        -20.73181,
+        -0.09000015,
+        -56.10688
+      ],
+      "max": [
+        26.3797,
+        6.92732,
+        13.74001
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 655,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 655,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 655,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 655,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1572,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7860,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7860,
+      "byteLength": 7860,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15720,
+      "byteLength": 5240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20960,
+      "byteLength": 5240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26200,
+      "byteLength": 10480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36680,
+      "byteLength": 3144,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__5__pb_Mesh-1471532_Clone__Clone__Clone__Clone_.bin",
+      "byteLength": 39824
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Troweled_Concrete_Roughcast_-_diffuse_dec102.png"
+    },
+    {
+      "uri": "textures/Troweled_Concrete_Roughcast_-_normal_dec103.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

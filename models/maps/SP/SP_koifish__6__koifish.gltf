@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "koifish (6)",
+      "sourceObjectInstanceId": 334248,
+      "sourceMeshInstanceId": -9000,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 580,
+      "sourceBoundsCenter": {
+        "x": -80.06461,
+        "y": 0.9829554,
+        "z": 359.8731
+      },
+      "sourceBoundsSize": {
+        "x": 0.545875,
+        "y": 0.2156587,
+        "z": 0.4707439
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "koifish (6)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Basecolor_0",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 580,
+      "type": "VEC3",
+      "min": [
+        -3.092389,
+        -1.695324,
+        -1.714018
+      ],
+      "max": [
+        3.133852,
+        0.8794385,
+        1.178681
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 580,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 580,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 580,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 0,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 6960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6960,
+      "byteLength": 6960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13920,
+      "byteLength": 4640,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18560,
+      "byteLength": 9280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27840,
+      "byteLength": 0,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_koifish__6__koifish.bin",
+      "byteLength": 27840
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Basecolor_0_dec84.png"
+    },
+    {
+      "uri": "textures/koifishnormal__1__dec85.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

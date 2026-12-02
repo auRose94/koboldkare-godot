@@ -1,0 +1,43 @@
+[gd_scene format=3 load_steps=7]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/FluidOutputNew.tscn" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh2"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh3"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh4"]
+size = Vector3(1, 1, 1)
+
+[node name="BreedingMount_Variant" type="Node3D"]
+
+[node name="Entrance" type="Node3D" parent="."]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0048, 0.8823, -0.3991)
+[node name="Exit" type="Node3D" parent="."]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0060, 0.8819, -3.9396)
+[node name="Cube__3_" type="Node3D" parent="."]
+transform = Transform3D(0.0142, -0.0826, -0.3325, 0.0832, 0.0243, -0.2477, 0.0318, -0.0269, 0.7961, -0.2660, -1.2000, -0.3670)
+[node name="BoxCollider" type="StaticBody3D" parent="Cube__3_"]
+[node name="CollisionShape3D" parent="Cube__3_/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="Cube__1_" type="Node3D" parent="."]
+transform = Transform3D(0.0902, 0.0000, -0.0000, 0.0000, 0.0843, 0.2885, -0.0000, -0.0321, 0.7572, 0.0000, -0.6630, -0.4000)
+[node name="BoxCollider" type="StaticBody3D" parent="Cube__1_"]
+[node name="CollisionShape3D" parent="Cube__1_/BoxCollider"]
+ shape = SubResource("sh2")
+[node name="AnimationStation" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AnimationStation" type="Node3D" parent="AnimationStation"]
+ script = ExtResource("1")
+[node name="Cube" type="Node3D" parent="."]
+transform = Transform3D(0.1936, 0.0000, -0.0000, 0.0000, 0.1936, -0.0000, -0.0000, -0.0000, 0.4170, -0.0090, -1.0230, -0.5840)
+[node name="BoxCollider" type="StaticBody3D" parent="Cube"]
+[node name="CollisionShape3D" parent="Cube/BoxCollider"]
+ shape = SubResource("sh3")
+[node name="Cube__2_" type="Node3D" parent="."]
+transform = Transform3D(0.0289, -0.0785, 0.3373, 0.0839, 0.0192, -0.2705, 0.0164, 0.0402, 0.7866, 0.2520, -1.1880, -0.4050)
+[node name="BoxCollider" type="StaticBody3D" parent="Cube__2_"]
+[node name="CollisionShape3D" parent="Cube__2_/BoxCollider"]
+ shape = SubResource("sh4")
+[node name="FluidOutputNew" parent="." instance=ExtResource("2")]

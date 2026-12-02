@@ -1,0 +1,240 @@
+[gd_scene format=3]
+[node name="MainMap_mod_UI" type="Node3D"]
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(0.0971, 0.0103, -0.1280, -0.0000, 0.1605, 0.0130, 0.1285, -0.0078, 0.0968, 0.0920, 2.0580, -0.3940)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="Canvas" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0015, 0.0014, 0.0000, -0.0014, 0.0015, 0.0020, -0.0000, -0.0000, 0.3490, 0.2650, -0.1120)
+[node name="Panel" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 128.0000, 0.0330)
+[node name="Text" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -12.0000, -0.0000)
+[node name="Register" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -12.0000, 0.0010)
+[node name="Canvas" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0015, 0.0014, 0.0000, -0.0014, 0.0015, 0.0020, -0.0000, -0.0000, 0.3490, 0.2650, -0.1120)
+[node name="Panel" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 128.0000, 0.0330)
+[node name="Text" type="Node3D" parent="Canvas/Panel"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -12.0000, -0.0000)
+[node name="Register" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -12.0000, 0.0010)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(0.0852, 0.0080, -0.1364, 0.0001, 0.1607, 0.0095, 0.1366, -0.0051, 0.0850, 0.7770, 2.0580, -0.3940)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(-0.1428, 0.0037, -0.0741, 0.0000, 0.1608, 0.0080, 0.0741, 0.0070, -0.1426, 1.9540, 2.0580, -0.3940)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="ContractsCanvas" type="Node3D" parent="."]
+transform = Transform3D(0.0000, 0.0000, -0.0100, 0.0000, 0.0100, -0.0000, 0.0100, -0.0000, 0.0000, 0.0810, -0.1780, 4.1040)
+[node name="StarRequirementDisplay" type="Node3D" parent="ContractsCanvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -474.5000, 29.6500, -0.0000)
+[node name="Number" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="Image" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="StarRequirementDisplay__1_" type="Node3D" parent="ContractsCanvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -112.5110, 29.6500, -0.0000)
+[node name="Number" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="Image" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="StarRequirementDisplay__2_" type="Node3D" parent="ContractsCanvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 355.6440, 29.6500, -0.0000)
+[node name="Number" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="Image" type="Node3D" parent="ContractsCanvas/StarRequirementDisplay__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(-0.0669, 0.0066, -0.1464, -0.0001, 0.1608, 0.0072, 0.1466, 0.0031, -0.0668, 0.0520, 2.4120, 0.0380)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(-0.0717, -0.0201, 0.1427, -0.0001, 0.1594, 0.0224, -0.1441, 0.0099, -0.0710, 0.0000, 2.1860, -0.0000)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="ButtonHint" type="Node3D" parent="."]
+transform = Transform3D(-0.0006, 0.0000, -0.0040, 0.0040, 0.0000, -0.0006, -0.0000, -0.0040, 0.0000, -0.5180, 0.7410, -0.1440)
+[node name="Text__TMP_" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonImage" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonHint" type="Node3D" parent="."]
+transform = Transform3D(-0.0006, 0.0000, -0.0040, 0.0040, 0.0000, -0.0006, -0.0000, -0.0040, 0.0000, -0.5180, 0.7410, -0.1440)
+[node name="Text__TMP_" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ButtonImage" type="Node3D" parent="ButtonHint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="TentContractsCanvas" type="Node3D" parent="."]
+transform = Transform3D(-0.0408, 0.0013, 0.0029, 0.0013, 0.0410, -0.0009, -0.0029, -0.0008, -0.0409, 0.1720, 9.1290, -1.1380)
+[node name="StarRequirementDisplay" type="Node3D" parent="TentContractsCanvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -53.6500, 29.6500, -0.0000)
+[node name="Number" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="Image" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="BuyBodySwapMachine" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay"]
+transform = Transform3D(49.9991, 0.0000, -0.3000, -0.0000, 50.0000, -0.0000, 0.3000, 0.0000, 49.9991, 1.4000, 18.0200, -1.2000)
+[node name="Quad__1_" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine"]
+transform = Transform3D(0.7370, 0.0000, -0.0000, 0.0000, 0.7370, -0.0000, -0.0000, -0.0000, 0.7370, 0.2380, -0.1290, 0.0990)
+[node name="MoneyFloater" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine"]
+transform = Transform3D(-1.3208, -0.1999, -1.0987, -0.0009, 1.7042, -0.3088, 1.1167, -0.2353, -1.2996, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine/MoneyFloater"]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="StarRequirementDisplay__1_" type="Node3D" parent="TentContractsCanvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 52.5000, 29.6500, -0.0000)
+[node name="Number" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="Image" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -74.5500, -0.0000)
+[node name="BuyDeliveryNetwork" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_"]
+transform = Transform3D(49.9991, 0.0000, -0.3000, -0.0000, 50.0000, -0.0000, 0.3000, 0.0000, 49.9991, -2.1000, -12.7960, -2.4000)
+[node name="Quad__1_" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork"]
+transform = Transform3D(0.7370, 0.0000, -0.0000, 0.0000, 0.7370, -0.0000, -0.0000, -0.0000, 0.7370, 0.2380, -0.1290, 0.0990)
+[node name="MoneyFloater" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork"]
+transform = Transform3D(-1.3213, -0.2011, -1.0986, 0.0003, 1.7036, -0.3120, 1.1168, -0.2386, -1.2996, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork/MoneyFloater"]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="SpeechText" type="Node3D" parent="."]
+transform = Transform3D(-0.0051, 0.0997, -0.9629, -0.0450, 0.9618, 0.0998, 0.9670, 0.0452, -0.0005, -0.0600, 14.9300, -0.3900)
+[node name="SpeechBubbleBackground" type="Node3D" parent="SpeechText"]
+transform = Transform3D(19.9110, 0.0000, -0.0000, 0.0000, 4.9070, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.1900)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.3100, -0.0000, -0.0000, 0.0000, 0.3100, 0.0000, -0.0000, -0.0000, -0.3100, -1.0240, 2.0270, -0.3850)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.3100, -0.0000, -0.0000, 0.0000, 0.3100, 0.0000, -0.0000, -0.0000, -0.3100, -1.0240, 2.0270, -0.3850)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.3100, -0.0000, -0.0000, 0.0000, 0.3100, 0.0000, -0.0000, -0.0000, -0.3100, -1.0240, 2.0270, -0.3850)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.1920, -0.0000, -0.0000, 0.0000, 0.3100, 0.0000, -0.0000, -0.0000, -0.3100, -1.0260, 2.0270, -0.3850)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.1050, -0.0000, -0.0000, 0.0000, 0.1050, 0.0000, -0.0000, -0.0000, -0.1050, -1.0240, 1.6750, -0.7750)
+[node name="StarNum" type="Node3D" parent="."]
+transform = Transform3D(-0.3100, -0.0000, -0.0000, 0.0000, 0.3100, 0.0000, -0.0000, -0.0000, -0.3100, -1.0240, 2.0270, -0.3850)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)
+[node name="PriceText" type="Node3D" parent="."]
+transform = Transform3D(-0.0300, -0.0000, -0.0000, 0.0000, 0.0300, 0.0000, -0.0000, -0.0000, -2.9640, 0.0000, 0.0000, -0.0000)

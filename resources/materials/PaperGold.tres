@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1goabhyuwqos"]
+
+[resource]
+resource_name = "PaperGold"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9573283, 0.8142728, 0.530638, 1)
+metallic = 0.42
+roughness = 0.74
+metadata/extras = {
+"unityMaterial": "PaperGold",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

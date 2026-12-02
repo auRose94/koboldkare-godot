@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b02yo6ic115pb"]
+
+[resource]
+resource_name = "Lit"
+cull_mode = 2
+metallic = 1.0

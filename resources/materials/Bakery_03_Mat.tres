@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c0oyh5xtlpnyc"]
+
+[ext_resource type="Texture2D" uid="uid://jll6k6eu5k1w" path="res://textures/137f341901a67c8a93e291506c624c599f92decf.png" id="1_6jmpn"]
+
+[resource]
+resource_name = "Bakery_03_Mat"
+cull_mode = 2
+albedo_texture = ExtResource("1_6jmpn")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Bakery_03_Mat",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

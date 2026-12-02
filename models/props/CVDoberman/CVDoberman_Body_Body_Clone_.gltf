@@ -1,0 +1,248 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CVDoberman/CVDoberman/Body",
+      "sourceObjectInstanceId": 64204,
+      "sourceMeshInstanceId": -11702,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 27833,
+      "sourceBoundsCenter": {
+        "x": 1.452118e-05,
+        "y": 0.02146941,
+        "z": 0.1475656
+      },
+      "sourceBoundsSize": {
+        "x": 1.813276,
+        "y": 2.221594,
+        "z": 1.224724
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DobermanBody",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "DobermanEyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC3",
+      "min": [
+        -0.8863744,
+        -0.3860261,
+        -2.120176
+      ],
+      "max": [
+        0.8863739,
+        0.2146586,
+        0.001245297
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 27833,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 108156,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 7680,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 333996,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 333996,
+      "byteLength": 333996,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 667992,
+      "byteLength": 222664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 890656,
+      "byteLength": 222664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1113320,
+      "byteLength": 222664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1335984,
+      "byteLength": 445328,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1781312,
+      "byteLength": 216312,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1997624,
+      "byteLength": 15360,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CVDoberman_Body_Body_Clone_.bin",
+      "byteLength": 2012984
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/DobermanUpScale_dec1.png"
+    },
+    {
+      "uri": "textures/Doberman_low_DobermanBody_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/KoboldEye_OpenGLNormal_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

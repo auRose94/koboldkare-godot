@@ -1,0 +1,447 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "MRF/MrFriendly/Armature/Hips/Spine/Chest/Neck/Head/Root/AttachR/Tentacle/Tentacle/Tentacle",
+      "sourceObjectInstanceId": 311842,
+      "sourceMeshInstanceId": 311700,
+      "sourceMeshName": "Tentacle",
+      "sourceMeshVertexCount": 1819,
+      "sourceBoundsCenter": {
+        "x": 0.6159258,
+        "y": 0.01390248,
+        "z": -0.01051469
+      },
+      "sourceBoundsSize": {
+        "x": 0.9279206,
+        "y": 0.1817317,
+        "z": 0.1795346
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        9
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Tentacle_Base",
+      "matrix": [
+        9.566383e-19,
+        -0.01562309,
+        0.9998778,
+        0,
+        7.47328e-21,
+        0.9998779,
+        0.01562309,
+        0,
+        -1,
+        -7.47328e-21,
+        9.566383e-19,
+        0,
+        -1.198453e-23,
+        0.1972948,
+        44.79469,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Tentacle",
+      "matrix": [
+        0.9982679,
+        -0.05883108,
+        -3.602365e-18,
+        0,
+        0.05883108,
+        0.998268,
+        -1.060574e-19,
+        0,
+        3.602365e-18,
+        -1.060573e-19,
+        1,
+        0,
+        -9.860923,
+        -2.991507e-06,
+        -9.433356e-18,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Tentacle1",
+      "matrix": [
+        0.992465,
+        0.1225295,
+        1.583982e-18,
+        0,
+        -0.1225295,
+        0.9924648,
+        -3.182808e-19,
+        0,
+        -1.611045e-18,
+        1.21798e-19,
+        1,
+        0,
+        -10.3506,
+        4.275457e-06,
+        -4.716673e-17,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Tentacle2",
+      "matrix": [
+        0.9994565,
+        -0.03296001,
+        2.018219e-18,
+        0,
+        0.03296002,
+        0.9994566,
+        3.326929e-20,
+        0,
+        -2.018219e-18,
+        3.32693e-20,
+        1,
+        0,
+        -9.562785,
+        -8.726988e-06,
+        -2.830003e-17,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Tentacle3",
+      "matrix": [
+        0.9998817,
+        -0.0153828,
+        -2.724826e-15,
+        0,
+        0.0153828,
+        0.9998817,
+        7.245145e-21,
+        0,
+        2.724503e-15,
+        -4.192269e-17,
+        1,
+        0,
+        -10.01497,
+        5.832768e-06,
+        -9.435035e-18,
+        1
+      ],
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "Tentacle4",
+      "matrix": [
+        0.9998778,
+        0.01562309,
+        2.724478e-15,
+        0,
+        -0.01562309,
+        0.9998779,
+        -4.257745e-17,
+        0,
+        -2.724811e-15,
+        7.473281e-21,
+        1,
+        0,
+        -10.01378,
+        -1.966953e-06,
+        -2.729524e-14,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "Tentacle5",
+      "matrix": [
+        0.9995264,
+        -0.03076923,
+        2.875919e-20,
+        0,
+        0.03076923,
+        0.9995265,
+        1.493799e-20,
+        0,
+        -2.920515e-20,
+        -1.404602e-20,
+        1,
+        0,
+        -9.860935,
+        -3.088536e-06,
+        -9.433344e-18,
+        1
+      ],
+      "children": [
+        7
+      ]
+    },
+    {
+      "name": "Tentacle6",
+      "matrix": [
+        0.9910836,
+        0.1332429,
+        -6.31813e-18,
+        0,
+        -0.1332429,
+        0.9910834,
+        3.127053e-19,
+        0,
+        6.303461e-18,
+        5.319288e-19,
+        1,
+        0,
+        -10.16901,
+        9.710996e-06,
+        -9.433318e-18,
+        1
+      ],
+      "children": [
+        8
+      ]
+    },
+    {
+      "name": "Tentacle_Tip",
+      "matrix": [
+        6.149367e-17,
+        4.553145e-16,
+        -1,
+        0,
+        0.1182129,
+        0.9929883,
+        4.293444e-19,
+        0,
+        0.9929883,
+        -0.1182129,
+        1.777081e-14,
+        0,
+        -19.5484,
+        6.813091e-07,
+        -7.889329e-13,
+        1
+      ]
+    },
+    {
+      "name": "Tentacle",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Tentacle",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Tentacle",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC3",
+      "min": [
+        -6.425102,
+        -3.877521,
+        -45.77962
+      ],
+      "max": [
+        6.425102,
+        5.078821,
+        44.87231
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1819,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1819,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 9036,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 9,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 21828,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21828,
+      "byteLength": 21828,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43656,
+      "byteLength": 14552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 58208,
+      "byteLength": 29104,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 87312,
+      "byteLength": 14552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 101864,
+      "byteLength": 29104,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 130968,
+      "byteLength": 18072,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 149040,
+      "byteLength": 576,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MRF_Tentacle_Tentacle.bin",
+      "byteLength": 149616
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/MrFriendly_MRFriendlyMat_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/MrFriendly_MRFriendlyMat_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "Tentacle_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

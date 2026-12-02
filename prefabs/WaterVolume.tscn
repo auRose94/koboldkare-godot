@@ -1,0 +1,29 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="WaterVolume" type="Node3D"]
+
+[node name="WaterVolume" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -157.9000, 11.4000, 817.0000)
+[node name="GenericFluidVolume" type="Node3D" parent="WaterVolume"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4451852234672056431}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "ef3f45b3ca4b0cd408f314264ac39cfe", "m_Name": {}, "m_EditorClassIdentifier": {}, "fillRate": 40, "fluidScaler": {"fileID": 0}, "fluidRenderers": [], "decalDipMaterial": "d25c2296f8334404f976c6dfba3823e7", "decalClearMaterial": "16a7c4ebc0be0a04c98fd3619f321aff", "fluidHitboxes": [{"{fileID": "4451852234131868826}"}], "volumeContainer": {"fileID": 9043737661149748041}, "drainStart": {"m_PersistentCalls": {"m_Calls": []}}, "drainEnd": {"m_PersistentCalls": {"m_Calls": []}}}
+[node name="GenericFluidVolume" type="Node3D" parent="WaterVolume"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4451852234672056431}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"{fileID": "9043737661149748041}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="GenericFluidVolume" type="Node3D" parent="WaterVolume"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4451852234672056431}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "1d1ffbe90fd241248a4d4f8beb243775", "m_Name": {}, "m_EditorClassIdentifier": {}, "startingMaxVolume": 3.40282e+38, "type": 1, "OnChange": {"m_PersistentCalls": {"m_Calls": []}}, "OnFilled": {"m_PersistentCalls": {"m_Calls": []}}, "OnEmpty": {"m_PersistentCalls": {"m_Calls": []}}, "startingReagents": [{"reagent": "f8e23aff621a5594a84b2a269e9bb894", "volume": 3.40282e+38}]}
+[node name="SquareCollider" type="Node3D" parent="WaterVolume"]
+transform = Transform3D(57.2507, -0.0000, 108.8641, 0.0000, 70.0000, 0.0000, -40.2786, -0.0000, 154.7359, 0.0000, -28.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="WaterVolume/SquareCollider"]
+[node name="CollisionShape3D" parent="WaterVolume/SquareCollider/BoxCollider"]
+ shape = SubResource("sh1")

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d3bry12b7blq7"]
+
+[resource]
+resource_name = "MatBlackDoubleside"
+cull_mode = 2
+metallic = 1.0

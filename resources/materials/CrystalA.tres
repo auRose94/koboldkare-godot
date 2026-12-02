@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dlsamv18a4jav"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/rock.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/e22a25e6db77d58250175d1f9b46e078a9a407a0.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/0144cb8e31a9e87546c8c21ed25f915d4c681492.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/eefb86e18d93f4d23e07ee50cbb16390bacbcbcc.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/7d1c509cdf4952230d50eaab1d4b9a094f733d2c.png" id="6_tex"]
+
+[resource]
+resource_name = "CrystalA"
+shader = ExtResource("1_shader")
+shader_parameter/_Data = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_RockTiling = 0.02
+shader_parameter/_BaseColorMapRock = ExtResource("4_tex")
+shader_parameter/_Normal = ExtResource("5_tex")
+shader_parameter/_MetallicGloss = ExtResource("6_tex")
+shader_parameter/_EdgeStrength = 1.0
+shader_parameter/_SmoothPower = 0.5
+shader_parameter/_BaseColor = Vector4(1.0, 0.0, 0.0, 1.0)
+shader_parameter/_Emissive = 20.0
+shader_parameter/_Data_ST = Vector4(1.0, 1.0, 0.0, 0.0)

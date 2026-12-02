@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://drus6mhrxmt4u"]
+
+[ext_resource type="Texture2D" uid="uid://bcs1yppnnmnku" path="res://textures/be791d0ccf06c297f38a6a24d3c56198f90626e0.png" id="1_514n6"]
+
+[resource]
+resource_name = "Tree"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_514n6")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Tree",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,26 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="MobileHarvestBucket" type="Node3D"]
+
+[node name="MobileHarvestBucket" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, -137.4600, 17.2722, -274.8400)
+[node name="GenericGrabbable" type="Node3D" parent="MobileHarvestBucket"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7289057724466676942}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "1ff2077553cbfbc45a23c26746bb92dd", "m_Name": {}, "m_EditorClassIdentifier": {}, "rendererMaterialPairs": [{"renderer": {"fileID": 9090255339433551131}, "pickedUpMaterial": {"fileID": 0}, "defaultMaterial": "26ce26e2560290e48a6630b577f515d8"}], "renderers": [{"{fileID": "9090255339433551131}"}], "center": {"fileID": 7956804791434681972}}
+[node name="GenericGrabbable" type="Node3D" parent="MobileHarvestBucket"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7289057724466676942}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"{fileID": "7609700174258783371}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="GenericGrabbable" type="Node3D" parent="MobileHarvestBucket"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7289057724466676942}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "5b29fbdda1620fa47982e9b15067bd06", "m_Name": {}, "m_EditorClassIdentifier": {}}
+[node name="HarvestBinDoorR" type="Node3D" parent="MobileHarvestBucket"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.6818, 0.0000, -1.3064)
+[node name="HarvestBinDoorL" type="Node3D" parent="MobileHarvestBucket"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.6818, 0.0000, -1.3064)

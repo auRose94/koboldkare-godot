@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://da35wvm034s6b"]
+
+[ext_resource type="Texture2D" uid="uid://5f3tba7ukb44" path="res://textures/e33405f7e66fb2df21e0b4941f54cf86305aa1c2.png" id="1_4aeh2"]
+
+[resource]
+resource_name = "icons8-watermelon-100"
+transparency = 2
+alpha_scissor_threshold = 0.7
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_4aeh2")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "icons8-watermelon-100",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

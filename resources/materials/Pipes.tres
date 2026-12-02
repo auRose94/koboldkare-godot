@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dear2gqi6n5m2"]
+
+[resource]
+resource_name = "Pipes"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Pipes",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

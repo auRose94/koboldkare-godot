@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://bv418exp4q5ae"]
+
+[ext_resource type="Texture2D" uid="uid://v4sa7gningo5" path="res://ui/textures/Background.69fe8680a9.png" id="tex_1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_yjsq8"]
+font_size = 64
+font_color = Color(1, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_nuvsi"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dl7oa"]
+font_size = 20
+
+[sub_resource type="SystemFont" id="SystemFont_dl7oa"]
+font_names = PackedStringArray("Noto Sans")
+
+[sub_resource type="LabelSettings" id="LabelSettings_xoq81"]
+font = SubResource("SystemFont_dl7oa")
+font_size = 42
+font_color = Color(0.47058824, 0, 0, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_yjsq8"]
+font_names = PackedStringArray("Noto Sans")
+
+[sub_resource type="LabelSettings" id="LabelSettings_3odfc"]
+font = SubResource("SystemFont_yjsq8")
+font_size = 42
+font_color = Color(0, 0.47058824, 0.8627451, 1)
+
+[node name="Canvas___18Check" type="Node" unique_id=448395025]
+
+[node name="Canvas___18Check" type="CanvasLayer" parent="." unique_id=646581475]
+
+[node name="Canvas___18Check" type="Control" parent="Canvas___18Check" unique_id=2136993541]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Panel" type="NinePatchRect" parent="Canvas___18Check/Canvas___18Check" unique_id=1555768377]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 4.0
+offset_bottom = 4.0
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Panel" type="NinePatchRect" parent="Canvas___18Check/Canvas___18Check/Panel" unique_id=1950195897]
+self_modulate = Color(1, 1, 1, 0)
+propagate_maximum_size = true
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -413.5
+offset_right = 413.5
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Warning" type="Label" parent="Canvas___18Check/Canvas___18Check/Panel/Panel" unique_id=1189260640]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_top = 24.0
+offset_right = 250.0
+offset_bottom = 124.0
+grow_horizontal = 2
+text = "WARNING"
+label_settings = SubResource("LabelSettings_yjsq8")
+horizontal_alignment = 1
+
+[node name="LegalJargon" type="Label" parent="Canvas___18Check/Canvas___18Check/Panel/Panel" unique_id=1410506674]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_top = 135.0
+offset_right = 400.0
+offset_bottom = 248.0
+grow_horizontal = 2
+text = "THIS GAME DEPICTS FICTIONAL CHARACTERS PARTICIPATING IN 
+SEXUALLY EXPLICIT BEHAVIOR
+
+BY CLICKING  PLAY  YOU ARE STATING THAT:"
+label_settings = SubResource("LabelSettings_nuvsi")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="LegalJargon__1_" type="Label" parent="Canvas___18Check/Canvas___18Check/Panel/Panel" unique_id=358466272]
+custom_minimum_size = Vector2(740, 180)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -372.0
+offset_top = 256.0
+offset_right = 372.0
+offset_bottom = 439.0
+text = "• UNDER PENALTY OF PERJURY, YOU ARE OVER THE AGE OF 18 YEARS.
+• NUDITY AND EXPLICIT DEPICTIONS OF SEXUAL ACTIVITY DOES NOT OFFEND YOU.
+• YOU ACKNOWLEDGE THAT YOU ARE RESPONSIBLE FOR ENSURING ALL PERSONS VIEWING THE GAME FROM YOUR DEVICE ARE OVER THE AGE OF 18 YEARS."
+label_settings = SubResource("LabelSettings_dl7oa")
+autowrap_mode = 2
+
+[node name="Button___Back" type="Button" parent="Canvas___18Check/Canvas___18Check/Panel/Panel" unique_id=1689216438]
+self_modulate = Color(1, 1, 1, 0)
+propagate_maximum_size = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -216.5
+offset_top = -106.0
+offset_right = -49.69995
+offset_bottom = -37.599976
+grow_horizontal = 0
+grow_vertical = 0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___18Check/Canvas___18Check/Panel/Panel/Button___Back" unique_id=697217453]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Canvas___18Check/Canvas___18Check/Panel/Panel/Button___Back" unique_id=616963073]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit"
+label_settings = SubResource("LabelSettings_xoq81")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="Button___Play" type="Button" parent="Canvas___18Check/Canvas___18Check/Panel/Panel" unique_id=1730325848]
+self_modulate = Color(1, 1, 1, 0)
+propagate_maximum_size = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 41.5
+offset_top = -106.0
+offset_right = 208.29999
+offset_bottom = -37.599976
+grow_vertical = 0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___18Check/Canvas___18Check/Panel/Panel/Button___Play" unique_id=604375933]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Canvas___18Check/Canvas___18Check/Panel/Panel/Button___Play" unique_id=446240515]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Play"
+label_settings = SubResource("LabelSettings_3odfc")
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true

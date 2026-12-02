@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Metal", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.1, "surfaceType": 0, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 10, "impactSounds": ["94619f80dd09282429d4923bd1353207", "ea477303edc05924e9ac2b601b8d21ab", "6898ead3978f3f24abde360099bc5ad2", "26310e1685b61dd49949544ac7b81735"], "scrapeSound": "9a532385e5f2c8b4fbd8a76c22fa5862"}, {"impactType": 1, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 10, "impactSounds": ["00c6aca58d785ce41b7e5f77205818cd", "8235cc474e2aa644887d4bd26e664729", "bd68277d513e5474b9c8b3422406cec0", "ef3e8320fd4310747a758671194f5681"], "scrapeSound": "9a532385e5f2c8b4fbd8a76c22fa5862"}, {"impactType": 2, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0, "maxImpactMagnitude": 10, "impactSounds": ["7dc7b36fbb6e9874abb649c95645916e", "d4c8590ab84e52a4d8bb1cb1f41350d4", "36131f0556e7fba428286d390748530f"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["fc700de5cf42bc640b07a31efd03087f"]}

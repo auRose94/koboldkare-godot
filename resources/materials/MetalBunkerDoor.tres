@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://x2fcbu05khen"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/f562f8332cee7eb20bf6f782507787e03e1b7484.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/446496daea5a508641c945637c85dfa97ffd88ed.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/b7415cd22e0f7521fcb9a8c82f0edbe9e654e24b.png" id="6_tex"]
+
+[resource]
+resource_name = "MetalBunkerDoor"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

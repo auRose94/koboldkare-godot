@@ -1,0 +1,209 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (49)/PolyShape (49)",
+      "sourceObjectInstanceId": 909568,
+      "sourceMeshInstanceId": 908762,
+      "sourceMeshName": "pb_Mesh-495854(Clone)",
+      "sourceMeshVertexCount": 201,
+      "sourceBoundsCenter": {
+        "x": -20.178,
+        "y": 47,
+        "z": 31.8
+      },
+      "sourceBoundsSize": {
+        "x": 13.5,
+        "y": 6,
+        "z": 14.4
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (49)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-495854(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Glass 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8144975,
+          0.8066038,
+          1,
+          0.01568628
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.1397059,
+        "emissiveFactor": [
+          5,
+          4.899704,
+          3.513616
+        ]
+      },
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "blackaccent",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1363474,
+          0.1217515,
+          0.1509433,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 201,
+      "type": "VEC3",
+      "min": [
+        -13.3,
+        0,
+        -7
+      ],
+      "max": [
+        0.1999989,
+        6,
+        7.4
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 201,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 201,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 201,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 201,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 246,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 138,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2412,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2412,
+      "byteLength": 2412,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4824,
+      "byteLength": 1608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6432,
+      "byteLength": 1608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8040,
+      "byteLength": 3216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11256,
+      "byteLength": 492,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11748,
+      "byteLength": 276,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ndscene_PolyShape__49__pb_Mesh-495854_Clone_.bin",
+      "byteLength": 12024
+    }
+  ]
+}

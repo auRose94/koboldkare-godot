@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dc0mnlcxl2gnl"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/6d395b1145e1b52b6146095ceb263a8c4684b7f5.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="6_tex"]
+
+[resource]
+resource_name = "Tarpolin"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(0.8290062, 0.6084906, 1.0, 1.0)
+shader_parameter/_Metallic = 0.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

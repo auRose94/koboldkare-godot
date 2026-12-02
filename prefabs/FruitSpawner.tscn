@@ -1,0 +1,17 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="FruitSpawner" type="Node3D"]
+
+[node name="FruitSpawner" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 15.2600, -11.4900, -7.5300)
+[node name="GenericSpawner" type="Node3D" parent="FruitSpawner"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1506640764043149912}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fd16e9ef3f497494fbfddce2082dfa92", "m_Name": {}, "m_EditorClassIdentifier": {}, "possibleSpawns": [{"gameObject": "e137b71360ce8944f98459e999796966", "photonName": "Banana"}, {"gameObject": "3e37074b175176045ac3af82e92f423e", "photonName": "Eggplant"}, {"gameObject": "a751d681912b4084f8f53000b749377f", "photonName": "Melon"}, {"gameObject": "489cb8e780e14014b904c97fd8a09dc7", "photonName": "Pineapple"}], "spawnOnLoad": 1}
+[node name="GenericSpawner" type="Node3D" parent="FruitSpawner"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1506640764043149912}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}

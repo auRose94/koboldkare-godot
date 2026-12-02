@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="PackedScene" path="res://prefabs/Modified_Tree.tscn" id="1"]
+
+[node name="TreeGroup" type="Node3D"]
+
+[node name="TreeGroup" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 225.2900, 0.0000, 494.1900)
+[node name="Modified_Tree__1_" parent="TreeGroup" instance=ExtResource("1")]
+[node name="Modified_Tree__5_" parent="TreeGroup" instance=ExtResource("1")]
+[node name="Modified_Tree__4_" parent="TreeGroup" instance=ExtResource("1")]
+[node name="Modified_Tree__2_" parent="TreeGroup" instance=ExtResource("1")]
+[node name="Modified_Tree" parent="TreeGroup" instance=ExtResource("1")]
+[node name="Modified_Tree__3_" parent="TreeGroup" instance=ExtResource("1")]

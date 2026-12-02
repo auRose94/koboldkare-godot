@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="PackedScene" path="res://prefabs/SliderPrefab.tscn" id="1"]
+
+[node name="CreateCustomGame" type="Node3D"]
+
+[node name="SliderPrefab__1_" parent="." instance=ExtResource("1")]

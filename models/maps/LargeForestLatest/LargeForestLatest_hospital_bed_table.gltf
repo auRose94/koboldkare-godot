@@ -1,0 +1,157 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stations/Smex/Stations/SecondLayer/hospital bed",
+      "sourceObjectInstanceId": 604322,
+      "sourceMeshInstanceId": 600626,
+      "sourceMeshName": "table",
+      "sourceMeshVertexCount": 4202,
+      "sourceBoundsCenter": {
+        "x": 752.0265,
+        "y": 52.31142,
+        "z": 268.2068
+      },
+      "sourceBoundsSize": {
+        "x": 1.76178,
+        "y": 0.739994,
+        "z": 1.99173
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "hospital bed-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "table",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "BlackPlastic",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1320754,
+          0.1320754,
+          0.1320754,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC3",
+      "min": [
+        -1.020842,
+        -0.001852461,
+        -0.3719795
+      ],
+      "max": [
+        1.022338,
+        0.7381386,
+        0.3946236
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 16467,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 50424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50424,
+      "byteLength": 50424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 100848,
+      "byteLength": 33616,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 134464,
+      "byteLength": 67232,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 201696,
+      "byteLength": 32934,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_hospital_bed_table.bin",
+      "byteLength": 234630
+    }
+  ]
+}

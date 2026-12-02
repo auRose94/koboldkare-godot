@@ -1,0 +1,10 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="SunMoon" type="Node3D"]
+
+[node name="SunMoon" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Sun" type="Light" parent="SunMoon"]
+transform = Transform3D(0.9344, -0.1492, 0.3236, -0.2828, 0.2420, 0.9281, -0.2168, -0.9587, 0.1839, -158.2000, 82.5000, -97.4000)
+[node name="Light" type="Light" parent="SunMoon/Sun"]
+ light_color = Color(1, 1, 1, 1)

@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://qnxbs5bvlqk6"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/702f3fddb33f1a1ae99c34d1cfb3204cf002087f.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/5369212ee6c0e94871bc626449aa18f709e58a70.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/291e83e790122868b1d1b550883561e241e0c3f9.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/a8173ab6fb5fe8ead6e5661e743b73c27eb13070.png" id="6_tex"]
+
+[resource]
+resource_name = "HalfTableRoundPBRMat"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 0.5
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

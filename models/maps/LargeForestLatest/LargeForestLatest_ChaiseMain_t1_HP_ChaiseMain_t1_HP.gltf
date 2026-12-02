@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/stations/Smexy/Stations/secondlayer/LoungueChair/Chaise_HP_t1/ChaiseMain_t1_HP",
+      "sourceObjectInstanceId": 604084,
+      "sourceMeshInstanceId": 600732,
+      "sourceMeshName": "ChaiseMain_t1_HP",
+      "sourceMeshVertexCount": 42373,
+      "sourceBoundsCenter": {
+        "x": 136.5552,
+        "y": 59.76637,
+        "z": 237.052
+      },
+      "sourceBoundsSize": {
+        "x": 2.237701,
+        "y": 0.8539162,
+        "z": 1.952515
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "ChaiseMain_t1_HP-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "ChaiseMain_t1_HP",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Wood",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4199903,
+          0.1776025,
+          0.02364161,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7352941
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 42373,
+      "type": "VEC3",
+      "min": [
+        -0.4012172,
+        -0.429393,
+        -1.110989
+      ],
+      "max": [
+        0.4035283,
+        0.4245222,
+        1.106506
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 42373,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 42373,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 42373,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 246144,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 508476,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 508476,
+      "byteLength": 508476,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1016952,
+      "byteLength": 338984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1355936,
+      "byteLength": 677968,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2033904,
+      "byteLength": 492288,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_ChaiseMain_t1_HP_ChaiseMain_t1_HP.bin",
+      "byteLength": 2526192
+    }
+  ]
+}

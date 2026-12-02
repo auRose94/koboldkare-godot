@@ -1,0 +1,228 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Enviroment/Bushes/GroundBush (111)/GroundBush_LOD1",
+      "sourceObjectInstanceId": 324694,
+      "sourceMeshInstanceId": 29342,
+      "sourceMeshName": "GroundBush_LOD1",
+      "sourceMeshVertexCount": 364,
+      "sourceBoundsCenter": {
+        "x": -224.177,
+        "y": 35.61167,
+        "z": 198.9831
+      },
+      "sourceBoundsSize": {
+        "x": 9.335999,
+        "y": 4.905138,
+        "z": 9.722097
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "GroundBush_LOD1-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "GroundBush_LOD1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Bark",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.736,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "BushyLeaf",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.355,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 364,
+      "type": "VEC3",
+      "min": [
+        -1.504761,
+        -0.3095528,
+        -1.468946
+      ],
+      "max": [
+        1.749083,
+        2.419567,
+        1.460352
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 364,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 364,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 90,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 504,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4368,
+      "byteLength": 4368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8736,
+      "byteLength": 2912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11648,
+      "byteLength": 180,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11828,
+      "byteLength": 1008,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "NewMap_GroundBush_LOD1_GroundBush_LOD1.bin",
+      "byteLength": 12836
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Bark_-_baseColor_dec304.png"
+    },
+    {
+      "uri": "textures/Bark_-_normal_dec305.png"
+    },
+    {
+      "uri": "textures/vegetation_tree_branch_10_snowy_dec345.png"
+    },
+    {
+      "uri": "textures/Leave_-_normal_dec307.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dyiu0elc4ha7t"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/water_stream.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/e90c45e36fb655b55e2ee340ca40ff5731b729ae.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/bc2a918ee55642f7796e13ad370c7186e760fb8f.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/d596066f53220d7daec4a5d4d4e547be585fe47d.png" id="6_tex"]
+
+[resource]
+resource_name = "CaveWaterStream"
+shader = ExtResource("1_shader")
+shader_parameter/depth_texture = ExtResource("2_tex")
+shader_parameter/screen_texture = ExtResource("3_tex")
+shader_parameter/_WaterNormal = ExtResource("4_tex")
+shader_parameter/_NormalScale = 0.3
+shader_parameter/_DeepColor = Vector4(0.019607842, 0.075007044, 0.29411727, 0.0)
+shader_parameter/_ShalowColor = Vector4(0.0, 0.58681357, 0.6037736, 0.0)
+shader_parameter/_WaterDepth = 0.99
+shader_parameter/_WaterFalloff = -6.0
+shader_parameter/_WaterSpecular = 0.05
+shader_parameter/_WaterSmoothness = 0.9
+shader_parameter/_Distortion = 0.08
+shader_parameter/_FoamDepth = 0.9
+shader_parameter/_FoamFalloff = -25.8
+shader_parameter/_FoamSpecular = 0.0
+shader_parameter/_FoamSmoothness = 0.2
+shader_parameter/_WaveWobble = 0.1
+shader_parameter/_WobbleSpeed = Vector4(-0.1, 0.15, 0.0, 0.0)
+shader_parameter/_WaterSpeed1 = Vector4(-0.015, 0.2, 0.0, 0.0)
+shader_parameter/_WaterSpeed2 = Vector4(0.12, 0.1, 0.0, 0.0)
+shader_parameter/_WavesMask = ExtResource("5_tex")
+shader_parameter/_WhiteWash = ExtResource("6_tex")
+shader_parameter/_WhiteWashSpeed = Vector4(0.0, 0.22, 0.0, 0.0)
+shader_parameter/_WaterNormal_ST = Vector4(20.0, 7.0, 0.0, 0.0)
+shader_parameter/_WavesMask_ST = Vector4(5.0, 5.0, 0.0, 0.0)
+shader_parameter/_WhiteWash_ST = Vector4(5.0, 5.0, 0.0, 0.0)

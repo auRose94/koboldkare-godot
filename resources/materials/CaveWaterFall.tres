@@ -1,0 +1,37 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bd3moa7eg16fb"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/water_stream.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/e90c45e36fb655b55e2ee340ca40ff5731b729ae.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/bc2a918ee55642f7796e13ad370c7186e760fb8f.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/436dacbfd09220de6bb7dd5a9965f32903b5652b.png" id="6_tex"]
+
+[resource]
+resource_name = "CaveWaterFall"
+shader = ExtResource("1_shader")
+shader_parameter/depth_texture = ExtResource("2_tex")
+shader_parameter/screen_texture = ExtResource("3_tex")
+shader_parameter/_WaterNormal = ExtResource("4_tex")
+shader_parameter/_NormalScale = 0.3
+shader_parameter/_DeepColor = Vector4(0.081167676, 0.093214884, 0.3018868, 0.0)
+shader_parameter/_ShalowColor = Vector4(0.6132076, 0.09545213, 0.19139858, 0.0)
+shader_parameter/_WaterDepth = 2.14
+shader_parameter/_WaterFalloff = -0.1
+shader_parameter/_WaterSpecular = 0.05
+shader_parameter/_WaterSmoothness = 0.9
+shader_parameter/_Distortion = 0.19
+shader_parameter/_FoamDepth = 1.12
+shader_parameter/_FoamFalloff = -25.8
+shader_parameter/_FoamSpecular = 0.29
+shader_parameter/_FoamSmoothness = 0.2
+shader_parameter/_WaveWobble = 0.172
+shader_parameter/_WobbleSpeed = Vector4(-0.1, 0.25, 0.0, 0.0)
+shader_parameter/_WaterSpeed1 = Vector4(-0.03, 2.0, 0.0, 0.0)
+shader_parameter/_WaterSpeed2 = Vector4(0.5, 1.0, 0.0, 0.0)
+shader_parameter/_WavesMask = ExtResource("5_tex")
+shader_parameter/_WhiteWash = ExtResource("6_tex")
+shader_parameter/_WhiteWashSpeed = Vector4(0.0, 1.0, 0.0, 0.0)
+shader_parameter/_WaterNormal_ST = Vector4(8.0, 8.0, 0.0, 0.0)
+shader_parameter/_WavesMask_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_WhiteWash_ST = Vector4(5.0, 5.0, 0.0, 0.0)

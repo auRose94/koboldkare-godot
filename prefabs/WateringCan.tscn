@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://models/props/WateringCan/WateringCan_Cylinder_Cylinder.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://models/characters/Scanner/Scanner_Laser_Cylinder.gltf" id="2"]
+
+[node name="WateringCan" type="Node3D"]
+[node name="WateringCanDisplay" type="Node3D" parent="."]
+transform = Transform3D(0.8000, -0.0000, -0.0000, 0.0000, 0.0002, -0.7998, 0.0000, 0.7998, 0.0002, 0.0000, 0.0020, 0.0660)
+[node name="WateringCan" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="WateringCan_mesh" parent="WateringCanDisplay/WateringCan" instance=ExtResource("1")]
+[node name="WateringCanCollision" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.0700, -0.0000)
+[node name="WateringCanLOD1" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(2.2450, 0.0000, -0.0000, 0.0000, 2.2450, -0.0000, -0.0000, -0.0000, 2.2450, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="GunForward" type="Node3D" parent="."]
+transform = Transform3D(-0.7993, 0.0000, -0.0000, 0.0000, 0.7879, 0.1386, 0.0000, 0.1386, -0.7872, 0.0000, 0.2700, 0.9710)
+[node name="Scaler" type="Node3D" parent="."]
+transform = Transform3D(0.8000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 0.8000, 0.0000, 0.0000, -0.0000)
+[node name="FluidDisplay" type="Node3D" parent="Scaler"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.1920, -0.0040)
+[node name="Cylinder" type="Node3D" parent="Scaler/FluidDisplay"]
+transform = Transform3D(0.5500, 0.0000, -0.0000, 0.0000, 0.2000, -0.0000, -0.0000, -0.0000, 0.5500, 0.0000, 0.2500, -0.0000)
+[node name="Cylinder_mesh" parent="Scaler/FluidDisplay/Cylinder" instance=ExtResource("2")]
+[node name="FluidOutputNew" type="Node3D" parent="."]
+transform = Transform3D(4.7758, 0.0073, -5.6236, 4.7723, -3.9117, 4.0499, -2.9750, -6.2591, -2.5385, 0.0000, 0.2390, 0.8350)
+[node name="Splatter" type="Node3D" parent="FluidOutputNew"]
+transform = Transform3D(0.1360, 0.0000, 0.0000, -0.0000, -0.1142, 0.0738, -0.0000, -0.0738, -0.1142, 0.0000, -0.0050, -0.0440)

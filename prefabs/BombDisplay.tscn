@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="BombDisplay" type="Node3D"]
+
+[node name="BombDisplay" type="Node3D" parent="."]
+transform = Transform3D(0.5000, 0.0000, -0.0000, 0.0000, 0.5000, -0.0000, -0.0000, -0.0000, 0.5000, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="BombDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

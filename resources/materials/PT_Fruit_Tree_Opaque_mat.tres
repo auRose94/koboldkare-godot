@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dg1d7l0bbjs6s"]
+
+[ext_resource type="Texture2D" uid="uid://cr41vc68mddb5" path="res://textures/f52692e8777788b51181e00f9cc167e62ffc5388.png" id="1_usqbt"]
+
+[resource]
+resource_name = "PT_Fruit_Tree_Opaque_mat"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_usqbt")
+metadata/extras = {
+"unityMaterial": "PT_Fruit_Tree_Opaque_mat",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cqi2jpn7esgnc"]
+
+[resource]
+resource_name = "Paper"
+cull_mode = 2
+albedo_color = Color(0.7887327, 0.7837372, 0.7736192, 1)
+roughness = 0.86
+metadata/extras = {
+"unityMaterial": "Paper",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

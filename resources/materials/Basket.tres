@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://k3kegudi8xmg"]
+
+[ext_resource type="Texture2D" uid="uid://fm5qtrditq64" path="res://models/maps/mainmap/mainmap_Basket_(2)_Basket_1.png" id="1_86fj0"]
+[ext_resource type="Texture2D" uid="uid://dmxe177pabtx0" path="res://models/maps/mainmap/mainmap_Basket_(2)_Basket_2.png" id="2_f3spa"]
+[ext_resource type="Texture2D" uid="uid://bsy83vd34wmto" path="res://models/maps/mainmap/mainmap_Basket_(2)_Basket_0.png" id="3_rw11o"]
+
+[resource]
+resource_name = "Basket"
+transparency = 2
+alpha_scissor_threshold = 0.306
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = ExtResource("1_86fj0")
+metallic_texture = ExtResource("2_f3spa")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_f3spa")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_rw11o")
+metadata/extras = {
+"unityMaterial": "Basket",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

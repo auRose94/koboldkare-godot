@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://bjept0vdc5cwx"]
+
+[ext_resource type="Script" uid="uid://djo8oynpldp0c" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[sub_resource type="Environment" id="env_ambient"]
+background_mode = 1
+background_color = Color(0.212, 0.227, 0.259, 1)
+
+[node name="AddressableLoadingScene" type="Node3D" unique_id=494479743]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1110972159]
+environment = SubResource("env_ambient")
+
+[node name="Main_Camera" type="Camera3D" parent="." unique_id=247051167]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.6, 1, 125.4)
+
+[node name="Camera" type="Camera3D" parent="Main_Camera" unique_id=569943877]
+
+[node name="node" type="Node3D" parent="Main_Camera" unique_id=708568836]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "a79441f348de89743a2939f4d699eac1"
+fields = {
+"m_AllowXRRendering": 1,
+"m_Antialiasing": 0,
+"m_AntialiasingQuality": 2,
+"m_CameraType": 0,
+"m_Cameras": [],
+"m_ClearDepth": 1,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_Dithering": 0,
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 264727693
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_RenderPostProcessing": 0,
+"m_RenderShadows": 1,
+"m_RendererIndex": -1,
+"m_RequiresColorTexture": 0,
+"m_RequiresDepthTexture": 0,
+"m_RequiresDepthTextureOption": 2,
+"m_RequiresOpaqueTextureOption": 2,
+"m_Script": "a79441f348de89743a2939f4d699eac1",
+"m_StopNaN": 0,
+"m_Version": 2,
+"m_VolumeFrameworkUpdateModeOption": 2,
+"m_VolumeLayerMask": {
+"m_Bits": 1,
+"serializedVersion": 2
+},
+"m_VolumeTrigger": {
+"fileID": 0
+}
+}
+
+[node name="LoadMainMenuPassthrough" type="Node3D" parent="." unique_id=287739770]
+
+[node name="LoadMainMenu" type="Node3D" parent="LoadMainMenuPassthrough" unique_id=645417372]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "f22b6728dd119ad4d8108f57e2cdbfda"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 838935846
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "f22b6728dd119ad4d8108f57e2cdbfda"
+}

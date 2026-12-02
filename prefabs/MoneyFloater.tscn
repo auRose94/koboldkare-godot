@@ -1,0 +1,12 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="MoneyFloater" type="Node3D"]
+
+[node name="MoneyFloater" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MoneyFloater" type="Node3D" parent="MoneyFloater"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "d4d04ea9b50c55f4b9cf345204060c24"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 9020104848797587915}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "d4d04ea9b50c55f4b9cf345204060c24", "m_Name": {}, "m_EditorClassIdentifier": {}, "textTransform": {"fileID": 2365902294067579289}, "text": {"fileID": 3505010726088194987}}

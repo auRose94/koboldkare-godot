@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "StatusEffect"
+unity_guid = "542cb7713e4b84f438cf220a5cc129c3"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "542cb7713e4b84f438cf220a5cc129c3", "m_Name": "GrabbyGlovesEffect", "m_EditorClassIdentifier": {}, "statDisplayPrefab": "87464727f8f50514f97108e67c2f5a91", "guid": 3, "sprite": "dbb7c23f47de0e149b0fa1d15aaa36ae", "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 38140087290613760, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "localizedDescription": {"m_TableReference": {"m_TableCollectionName": {}}, "m_TableEntryReference": {"m_KeyId": 0, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "statistics": [{"statType": "e296b7bceeb317c49b0581a6cc26f79e", "multiplier": 2, "addAmount": 0}], "stacks": 0, "duration": "Infinity", "references": {"version": 1}}

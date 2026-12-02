@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Ragdoll", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.1, "surfaceType": 1, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0.1, "maxImpactMagnitude": 20, "impactSounds": ["5314a14ba59126f4d900148519695cc8", "c2b510242836db649acb549562fafc62", "2f8d6eca2098d8f4a956de13c7ad8e75", "fdf3fb12f3c2f72428472ac754c2cecb"], "scrapeSound": "285c65a6cc0ee1d4baf0ed903f17965a"}], "associatedMaterials": ["aed15ac3b782c8c4a8403ba6c6039f0e"]}

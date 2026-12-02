@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="TaperedDildoDisplay" type="Node3D"]
+
+[node name="TaperedDildoDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedMeshLod1" type="Node3D" parent="TaperedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="TaperedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedArmature" type="Node3D" parent="TaperedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="TaperedDildoDisplay/TaperedArmature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, 0.0000, -0.0724, 0.9974, 0.0000, -0.9974, -0.0724, 0.0000, 0.0918, -0.0817)
+[node name="Dick" type="Node3D" parent="TaperedDildoDisplay/TaperedArmature/Hips"]
+transform = Transform3D(0.9996, 0.0004, -0.0282, 0.0281, 0.0607, 0.9978, 0.0021, -0.9982, 0.0607, 0.0000, -0.0722, -0.0631)
+[node name="Dick_001" type="Node3D" parent="TaperedDildoDisplay/TaperedArmature/Hips/Dick"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="Dick_002" type="Node3D" parent="TaperedDildoDisplay/TaperedArmature/Hips/Dick/Dick_001"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="Dick_003" type="Node3D" parent="TaperedDildoDisplay/TaperedArmature/Hips/Dick/Dick_001/Dick_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.1072, 0.0000)

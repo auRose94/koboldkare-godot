@@ -1,0 +1,6 @@
+[gd_scene format=3]
+[node name="V6SynthDir_UI" type="Node3D"]
+[node name="Canvas" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Button" type="Node3D" parent="Canvas"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 300.0000, 200.0000, -0.0000)

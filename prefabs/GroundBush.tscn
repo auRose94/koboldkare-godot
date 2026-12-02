@@ -1,0 +1,10 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="PackedScene" path="res://maps/CavernousCove_Scene/CavernousCove_Scene_GroundBush_LOD0_GroundBush_LOD0.gltf" id="1"]
+
+[node name="GroundBush" type="Node3D"]
+
+[node name="GroundBush" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="GroundBush_LOD0" type="Node3D" parent="GroundBush"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="GroundBush_LOD0_mesh" parent="GroundBush/GroundBush_LOD0" instance=ExtResource("1")]

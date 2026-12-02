@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://buacgp0c7divt"]
+
+[ext_resource type="Texture2D" uid="uid://cpdfxto1uatc" path="res://textures/6a1ce68c0f26ac66c5d9dc376a60c53fc1c73e6f.png" id="1_3n1e6"]
+[ext_resource type="Texture2D" uid="uid://bl16t3p1sdg3e" path="res://textures/4d15704cc2b91cc92b293400765c26fa09f2a6b0.png" id="2_r2nyj"]
+[ext_resource type="Texture2D" uid="uid://pg7puamndxxq" path="res://textures/9747ff7d3bcad0cddd2e4b03e1e6536184f6e773.png" id="3_e6nit"]
+
+[resource]
+resource_name = "M_Signs"
+cull_mode = 2
+albedo_texture = ExtResource("1_3n1e6")
+metallic_texture = ExtResource("2_r2nyj")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_r2nyj")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_e6nit")
+metadata/extras = {
+"unityMaterial": "M_Signs",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,18 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/MoneyFloater.tscn" id="2"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 0.25
+
+[node name="Purchasable" type="Node3D"]
+
+[node name="Purchasable" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 34.6630, 3.5690, -446.4850)
+[node name="PhotonView" type="Node3D" parent="Purchasable"]
+ script = ExtResource("1")
+[node name="SphereCollider" type="StaticBody3D" parent="Purchasable"]
+[node name="CollisionShape3D" parent="Purchasable/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="PhotonView" type="Node3D" parent="Purchasable"]
+ script = ExtResource("1")
+[node name="MoneyFloater" parent="Purchasable" instance=ExtResource("2")]

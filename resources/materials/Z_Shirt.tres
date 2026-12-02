@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://5clwh4emvtpb"]
+
+[resource]
+resource_name = "Z_Shirt"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.5
+normal_enabled = true
+metadata/extras = {
+"unityMaterial": "Z_Shirt",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

@@ -1,0 +1,320 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Loverssuite (1)/GameObject (27)/GameObject (28)/PolyShape (39)",
+      "sourceObjectInstanceId": 328846,
+      "sourceMeshInstanceId": 322954,
+      "sourceMeshName": "pb_Mesh-4551012(Clone)(Clone)",
+      "sourceMeshVertexCount": 373,
+      "sourceBoundsCenter": {
+        "x": -301.1589,
+        "y": 6.363191,
+        "z": 115.346
+      },
+      "sourceBoundsSize": {
+        "x": 9.342072,
+        "y": 3.624384,
+        "z": 8.27005
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (39)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-4551012(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 7,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ad8a20bc-8d95-41ad-9197-43d2f6cb16df",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5660378,
+          0.5660378,
+          0.5660378,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "emissiveTexture": {
+          "index": 1
+        },
+        "emissiveFactor": [
+          1,
+          0,
+          0.5916629
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "download 2",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1698112,
+          0.05366673,
+          0.1457813,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "bricks",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 3
+        },
+        "normalTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 373,
+      "type": "VEC3",
+      "min": [
+        0.5500116,
+        -0.04900128,
+        -0.1620684
+      ],
+      "max": [
+        8.820049,
+        3.575382,
+        9.180004
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 373,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 373,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 373,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 373,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 624,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4476,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4476,
+      "byteLength": 4476,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8952,
+      "byteLength": 2984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11936,
+      "byteLength": 2984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14920,
+      "byteLength": 5968,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20888,
+      "byteLength": 1248,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22136,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22208,
+      "byteLength": 144,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__39__pb_Mesh-4551012_Clone__Clone_.bin",
+      "byteLength": 22352
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/starpaper_dec45.png"
+    },
+    {
+      "uri": "textures/ad8a20bc-8d95-41ad-9197-43d2f6cb16df_1_dec46.png"
+    },
+    {
+      "uri": "textures/download_1_dec22.png"
+    },
+    {
+      "uri": "textures/Brick10_dec39.png"
+    },
+    {
+      "uri": "textures/Brick_10_Normals_dec41.png"
+    },
+    {
+      "uri": "textures/metallic_map__1__dec40.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

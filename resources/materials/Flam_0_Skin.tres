@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://r63l85e8h4yc"]
+
+[resource]
+resource_name = "Flam_0_Skin"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Flam_0_Skin",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

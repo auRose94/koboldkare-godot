@@ -1,0 +1,333 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Stuffs/Kobold/KoboldModel/Armature/Hips/DickAttachPoint/TorMPenis(Clone)/TorielPenis/MalePenis",
+      "sourceObjectInstanceId": -73198,
+      "sourceMeshInstanceId": 291494,
+      "sourceMeshName": "MalePenis",
+      "sourceMeshVertexCount": 1976,
+      "sourceBoundsCenter": {
+        "x": 198.9463,
+        "y": 59.77193,
+        "z": 174.078
+      },
+      "sourceBoundsSize": {
+        "x": 0.3887338,
+        "y": 0.524744,
+        "z": 0.6387843
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        4
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        -6.037862e-08,
+        0.01355747,
+        0.9999081,
+        0,
+        4.295742e-08,
+        -0.9999082,
+        0.01355747,
+        0,
+        1,
+        4.377206e-08,
+        5.979069e-08,
+        0,
+        -4.676815e-15,
+        0.00438564,
+        -0.913387,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "penis",
+      "matrix": [
+        1.50587e-06,
+        4.982645e-08,
+        0.9999999,
+        0,
+        -0.005607178,
+        0.999984,
+        -4.138198e-08,
+        0,
+        -0.9999841,
+        -0.00560718,
+        1.506125e-06,
+        0,
+        0.01189674,
+        0.07376899,
+        -6.924604e-09,
+        1
+      ]
+    },
+    {
+      "name": "ballsroot",
+      "matrix": [
+        1.067946e-07,
+        -1.600996e-06,
+        0.9999999,
+        0,
+        0.9999079,
+        0.01355749,
+        -8.507927e-08,
+        0,
+        -0.01355749,
+        0.999908,
+        1.602296e-06,
+        0,
+        0.07937655,
+        0.03677114,
+        -6.653178e-10,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "balls",
+      "matrix": [
+        1,
+        -1.032531e-07,
+        -4.106369e-09,
+        0,
+        1.031439e-07,
+        0.9997789,
+        -0.02102946,
+        0,
+        6.277005e-09,
+        0.02102947,
+        0.9997787,
+        0,
+        3.77096e-09,
+        0.02597694,
+        -4.000164e-08,
+        1
+      ]
+    },
+    {
+      "name": "MalePenis",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "MalePenis",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "penis) (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC3",
+      "min": [
+        -0.1266767,
+        -0.4403203,
+        -0.9728819
+      ],
+      "max": [
+        0.1266767,
+        0.05834899,
+        -0.5643115
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1976,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 1976,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 8196,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 4,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 23712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23712,
+      "byteLength": 23712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 47424,
+      "byteLength": 15808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63232,
+      "byteLength": 15808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 79040,
+      "byteLength": 31616,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110656,
+      "byteLength": 15808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 126464,
+      "byteLength": 31616,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 158080,
+      "byteLength": 16392,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 174472,
+      "byteLength": 256,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_MalePenis_MalePenis.bin",
+      "byteLength": 174728
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Toriel_penis_dec242.png"
+    },
+    {
+      "uri": "textures/Toriel_penis_normals_dec244.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "MalePenis_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

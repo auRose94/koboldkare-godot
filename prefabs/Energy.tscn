@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="Energy" type="Node3D"]
+
+[node name="Energy" type="Node3D" parent="."]
+transform = Transform3D(0.4175, 0.0000, -0.0000, 0.0000, 0.7559, -0.0000, -0.0000, -0.0000, 0.7559, 0.2310, 0.0000, -0.0000)

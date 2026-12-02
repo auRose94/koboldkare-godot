@@ -1,0 +1,170 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "USED/Smokehouse/GameObject/Purchasable (45)/Display/DisplayPart",
+      "sourceObjectInstanceId": -7686,
+      "sourceMeshInstanceId": 11578,
+      "sourceMeshName": "Egg",
+      "sourceMeshVertexCount": 589,
+      "sourceBoundsCenter": {
+        "x": -141.952,
+        "y": -36.94112,
+        "z": 336.8149
+      },
+      "sourceBoundsSize": {
+        "x": 0.3891179,
+        "y": 0.3595483,
+        "z": 0.3891179
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Egg",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Egg(Clone)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.5,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 589,
+      "type": "VEC3",
+      "min": [
+        -0.2910063,
+        -0.2910063,
+        -0.9113143
+      ],
+      "max": [
+        0.2910063,
+        0.2910064,
+        -0.1922177
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 589,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 589,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 589,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 589,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 2304,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7068,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7068,
+      "byteLength": 7068,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14136,
+      "byteLength": 4712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18848,
+      "byteLength": 4712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23560,
+      "byteLength": 9424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32984,
+      "byteLength": 4608,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "NewMap_DisplayPart_Egg.bin",
+      "byteLength": 37592
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "AuntieNyanNyan/AuntieNyanNyan/CatEars",
+      "sourceObjectInstanceId": 45944,
+      "sourceMeshInstanceId": -11348,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 9048,
+      "sourceBoundsCenter": {
+        "x": -2.980232e-08,
+        "y": 2.496947,
+        "z": -0.03348663
+      },
+      "sourceBoundsSize": {
+        "x": 0.3789319,
+        "y": 0.2238805,
+        "z": 0.1479719
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CatEars-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material.002",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC3",
+      "min": [
+        -0.1409215,
+        -0.03523122,
+        -2.57325
+      ],
+      "max": [
+        0.1409215,
+        0.09005457,
+        -2.412386
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 9048,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 40704,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 108576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108576,
+      "byteLength": 108576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 217152,
+      "byteLength": 72384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 289536,
+      "byteLength": 72384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 361920,
+      "byteLength": 72384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 434304,
+      "byteLength": 144768,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 579072,
+      "byteLength": 81408,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "AuntieNyanNyan_CatEars_CatEars_Clone_.bin",
+      "byteLength": 660480
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/CatEars_Base_Color_dec4.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

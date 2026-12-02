@@ -1,0 +1,343 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Stuffs/Kobold/KoboldModel/Armature/Hips/DickAttachPoint/KHDFutaCC(Clone)/HumanoidDickMod/Dick",
+      "sourceObjectInstanceId": -73626,
+      "sourceMeshInstanceId": 180478,
+      "sourceMeshName": "Dick",
+      "sourceMeshVertexCount": 357,
+      "sourceBoundsCenter": {
+        "x": 184.4416,
+        "y": 60.86875,
+        "z": 168.6216
+      },
+      "sourceBoundsSize": {
+        "x": 0.7345123,
+        "y": 0.5131874,
+        "z": 1.297974
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        0.999472,
+        -0.001853744,
+        -0.03242271,
+        0,
+        -0.03247361,
+        -0.06830598,
+        -0.9971353,
+        0,
+        -0.0003662323,
+        0.997662,
+        -0.06833014,
+        0,
+        -1.561743e-10,
+        0.0009183037,
+        -0.009253996,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9994726,
+        -0.03247366,
+        -0.0003661992,
+        0,
+        0.004834796,
+        0.1599366,
+        -0.9871157,
+        0,
+        0.03211384,
+        0.9865932,
+        0.1600093,
+        0,
+        -1.839117e-05,
+        -0.00055365,
+        -0.00109895,
+        1
+      ]
+    },
+    {
+      "name": "BallsRoot",
+      "matrix": [
+        -0.9083464,
+        0.1850671,
+        -0.3750422,
+        0,
+        -0.03014222,
+        -0.9233997,
+        -0.3826539,
+        0,
+        -0.4171304,
+        -0.3362777,
+        0.8443454,
+        0,
+        -3.351641e-05,
+        -0.001020356,
+        -0.0009948016,
+        1
+      ],
+      "children": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Balls.L",
+      "matrix": [
+        -0.9785368,
+        0.04039022,
+        -0.2020749,
+        0,
+        0.05003008,
+        0.9978297,
+        -0.04282456,
+        0,
+        0.1999065,
+        -0.0520153,
+        -0.9784334,
+        0,
+        0.0004257891,
+        0.0009269093,
+        0.0002064237,
+        1
+      ]
+    },
+    {
+      "name": "Balls.R",
+      "matrix": [
+        -0.8055062,
+        -0.0403902,
+        -0.5912098,
+        0,
+        -0.001714821,
+        0.9978295,
+        -0.06583323,
+        0,
+        0.5925851,
+        -0.05201532,
+        -0.8038266,
+        0,
+        -0.0004384815,
+        0.0009269116,
+        -0.0001778787,
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dick",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "PlatedDick (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 357,
+      "type": "VEC3",
+      "min": [
+        -0.0006474971,
+        -0.004660971,
+        -0.009622097
+      ],
+      "max": [
+        0.0006474971,
+        0.001485867,
+        -0.008016733
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 357,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 357,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 357,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 357,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 357,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 1344,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 5,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4284,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4284,
+      "byteLength": 4284,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8568,
+      "byteLength": 2856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11424,
+      "byteLength": 2856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14280,
+      "byteLength": 2856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17136,
+      "byteLength": 5712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22848,
+      "byteLength": 2688,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25536,
+      "byteLength": 320,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_Dick_Dick.bin",
+      "byteLength": 25856
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/PlatedDick_low_PlatedDick_AlbedoTransparency_dec15.png"
+    },
+    {
+      "uri": "textures/PlatedDick_low_PlatedDick_Normal_dec17.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "Dick_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

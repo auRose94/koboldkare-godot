@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stuffs/SecondSlab/HalfTableRoundPrefab/HalfTableRound",
+      "sourceObjectInstanceId": 604572,
+      "sourceMeshInstanceId": 600626,
+      "sourceMeshName": "table",
+      "sourceMeshVertexCount": 4202,
+      "sourceBoundsCenter": {
+        "x": 686.3934,
+        "y": 53.16615,
+        "z": 140.0896
+      },
+      "sourceBoundsSize": {
+        "x": 2.458699,
+        "y": 0.7399914,
+        "z": 3.105778
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "HalfTableRound-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "table",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "parquet_wood",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC3",
+      "min": [
+        -1.020842,
+        -0.001852461,
+        -0.3719795
+      ],
+      "max": [
+        1.022338,
+        0.7381386,
+        0.3946236
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4202,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 16467,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 50424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50424,
+      "byteLength": 50424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 100848,
+      "byteLength": 33616,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 134464,
+      "byteLength": 67232,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 201696,
+      "byteLength": 32934,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_HalfTableRound_table.bin",
+      "byteLength": 234630
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Parquet_Ipe_-_normal_dec23.png"
+    },
+    {
+      "uri": "textures/Parquet_Ipe_-_mask_dec22.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

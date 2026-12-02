@@ -1,0 +1,527 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BCBlackPredator/BellCollarDisplay/BellCollar_FBX/BellCollar",
+      "sourceObjectInstanceId": 54558,
+      "sourceMeshInstanceId": -10194,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1582,
+      "sourceBoundsCenter": {
+        "x": 0.008606881,
+        "y": -0.007399846,
+        "z": 0.02174986
+      },
+      "sourceBoundsSize": {
+        "x": 0.3052136,
+        "y": 0.1024835,
+        "z": 0.3347082
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CollarRoot",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.01480222,
+        0,
+        1
+      ],
+      "children": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Bell.R",
+      "matrix": [
+        -0.1492829,
+        -0.7290303,
+        0.668004,
+        0,
+        0.05891773,
+        -0.6809321,
+        -0.7299725,
+        0,
+        0.9870372,
+        -0.06961513,
+        0.1446043,
+        0,
+        0.008696763,
+        0.02486194,
+        -0.07115099,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Bell.R.001",
+      "matrix": [
+        0.9999999,
+        -4.828374e-07,
+        1.807602e-07,
+        0,
+        4.277938e-07,
+        1,
+        4.336575e-08,
+        0,
+        -2.228982e-07,
+        -4.990605e-08,
+        1,
+        0,
+        4.926712e-09,
+        0.02098399,
+        -5.337196e-09,
+        1
+      ]
+    },
+    {
+      "name": "Bell.L",
+      "matrix": [
+        -0.8547385,
+        0.5031719,
+        -0.1274379,
+        0,
+        -0.3034565,
+        -0.6835976,
+        -0.6637836,
+        0,
+        -0.4211135,
+        -0.5286894,
+        0.7369881,
+        0,
+        -0.00608452,
+        0.02560961,
+        -0.07147886,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Bell.L.001",
+      "matrix": [
+        0.9999999,
+        -1.138761e-08,
+        2.134883e-07,
+        0,
+        -4.721886e-08,
+        0.9999999,
+        -1.705282e-07,
+        0,
+        -2.369133e-07,
+        4.247808e-07,
+        0.9999998,
+        0,
+        -3.28106e-09,
+        0.02098428,
+        2.439107e-08,
+        1
+      ]
+    },
+    {
+      "name": "CollarTag",
+      "matrix": [
+        -0.9998075,
+        0.01452048,
+        -0.01319547,
+        0,
+        -0.01452175,
+        -0.9998945,
+        0,
+        0,
+        -0.01319407,
+        0.0001916213,
+        0.9999129,
+        0,
+        0.0001076958,
+        -0.01666324,
+        -0.07733999,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "CollarTag.001",
+      "matrix": [
+        1,
+        1.025733e-08,
+        -4.023314e-07,
+        0,
+        -1.029436e-08,
+        1,
+        -9.691712e-11,
+        0,
+        4.030908e-07,
+        1.080883e-10,
+        0.9999999,
+        0,
+        -3.084608e-10,
+        0.03600447,
+        -4.803529e-09,
+        1
+      ]
+    },
+    {
+      "name": "BellCollar",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 3
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "LeatherBlack",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Bells",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Metal",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9058824,
+          0.8627451,
+          0.8352941,
+          1
+        ],
+        "metallicFactor": 0.992,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Plate_pred",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.654,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 4
+        },
+        "normalTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1582,
+      "type": "VEC3",
+      "min": [
+        -0.1439999,
+        -0.05864163,
+        -0.1778062
+      ],
+      "max": [
+        0.1612137,
+        0.03022184,
+        0.1456043
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1582,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1582,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1582,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2496,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1440,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 1092,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 1200,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 7,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18984,
+      "byteLength": 18984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37968,
+      "byteLength": 12656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50624,
+      "byteLength": 25312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75936,
+      "byteLength": 4992,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 80928,
+      "byteLength": 2880,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 83808,
+      "byteLength": 2184,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 85992,
+      "byteLength": 2400,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 88392,
+      "byteLength": 448,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "BCBlackPredator_BellCollar_BellCollar.bin",
+      "byteLength": 88840
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/LeatherBaked_dec1.png"
+    },
+    {
+      "uri": "textures/LeatherNormal_dec2.png"
+    },
+    {
+      "uri": "textures/RightBell_dec3.png"
+    },
+    {
+      "uri": "textures/NormalMap_dec4.png"
+    },
+    {
+      "uri": "textures/PLATES_NEW_dec5.png"
+    },
+    {
+      "uri": "textures/PLATES_NEW_NORMAL_dec6.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

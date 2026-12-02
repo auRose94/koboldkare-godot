@@ -1,0 +1,404 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GProto/Gaming_Proto_KKare/Body",
+      "sourceObjectInstanceId": 126098,
+      "sourceMeshInstanceId": -11874,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 76550,
+      "sourceBoundsCenter": {
+        "x": 5.927049e-08,
+        "y": -0.1166956,
+        "z": -0.5039506
+      },
+      "sourceBoundsSize": {
+        "x": 1.729567,
+        "y": 2.05361,
+        "z": 1.716829
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 8,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 9,
+          "material": 5
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_GProto_Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "M_GProto_Mecha",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "M_GProto_Sync",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 4
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "M_GProto_FaceLCD",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "M_GProto_LCD",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 6
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "M_GProto_Face",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 7
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 76550,
+      "type": "VEC3",
+      "min": [
+        -0.8643267,
+        -2.945709e-08,
+        -0.3076241
+      ],
+      "max": [
+        0.8643266,
+        1.992589,
+        1.340329
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 76550,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 76550,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 76550,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5125,
+      "count": 41868,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 165087,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 1980,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 516,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 312,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 756,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 918600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 918600,
+      "byteLength": 918600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1837200,
+      "byteLength": 612400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2449600,
+      "byteLength": 1224800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3674400,
+      "byteLength": 167472,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3841872,
+      "byteLength": 660348,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4502220,
+      "byteLength": 7920,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4510140,
+      "byteLength": 2064,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4512204,
+      "byteLength": 1248,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4513452,
+      "byteLength": 3024,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "GProto_Body_Body.bin",
+      "byteLength": 4516476
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/T_GProto_Body_Color_dec1.png"
+    },
+    {
+      "uri": "textures/T_GProto_Body_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/T_GProto_Mecha_Color_dec4.png"
+    },
+    {
+      "uri": "textures/T_GProto_Mecha_Normal_dec6.png"
+    },
+    {
+      "uri": "textures/T_GProto_Sync_dec7.png"
+    },
+    {
+      "uri": "textures/T_GProto_FaseLCD_2D_View_dec8.png"
+    },
+    {
+      "uri": "textures/T_GProto_LCD_Color_dec10.png"
+    },
+    {
+      "uri": "textures/T_GProto_Sync_dec7.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

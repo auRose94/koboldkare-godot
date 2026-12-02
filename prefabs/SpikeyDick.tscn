@@ -1,0 +1,12 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="SpikeyDick" type="Node3D"]
+
+[node name="SpikeyDick" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="."]
+transform = Transform3D(0.9999, -0.0091, -0.0098, 0.0105, 0.0841, 0.9964, -0.0083, -0.9964, 0.0842, 0.0001, -0.0349, -0.1441)
+[node name="JiggleMiddle" type="Node3D" parent="JiggleRoot"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2190, -0.0000)
+[node name="JiggleTip" type="Node3D" parent="JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2724, -0.0000)

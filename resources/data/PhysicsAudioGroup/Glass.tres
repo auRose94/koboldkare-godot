@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Glass", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.06, "surfaceType": 0, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 20, "impactSounds": ["00a13994e375d0f468b7a70aaebd9a72", "43a04af76b4e22744a9055e220dbbbc0"], "scrapeSound": {"fileID": 0}}, {"impactType": 2, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0, "maxImpactMagnitude": 20, "impactSounds": ["e5f969afaa659d647b159fe9dbecc116", "d026333b958ad464e823a58ed36bb734", "b06ee50630be54642abc7c36a5d4de54", "9339fcaf18c88954dba3f64ceca0d84a", "2e366f9589a0bfc4cb8e763a970c62ed"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["262fed4f1dfbcaf49a775eea20574399"]}

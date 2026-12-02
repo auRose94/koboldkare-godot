@@ -1,0 +1,938 @@
+[gd_scene format=3 uid="uid://bcu7ycw6timjj"]
+
+[ext_resource type="Script" uid="uid://djo8oynpldp0c" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="Script" uid="uid://dcysingctymy7" path="res://KoboldKare/Scripts/PlayerRespawnZone.gd" id="2"]
+[ext_resource type="Script" uid="uid://c3300p7kmtr1e" path="res://KoboldKare/Scripts/Objectives/ObjectiveManager.gd" id="3"]
+[ext_resource type="Script" uid="uid://7utblqlosobx" path="res://KoboldKare/Scripts/GenericSpawner.gd" id="3_a8q2y"]
+
+[ext_resource type="PackedScene" path="res://prefabs/SoilTile.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://prefabs/Grinder2.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://prefabs/CouchStation1.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://prefabs/OviSpot_Variant.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://prefabs/FloorStation.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://prefabs/WaterStreamWaterfall.tscn" id="10"]
+
+[sub_resource type="Environment" id="env_ambient"]
+background_mode = 1
+background_color = Color(0.212, 0.227, 0.259, 1)
+
+[node name="SurfMap" type="Node3D" unique_id=978753133]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=187528781]
+environment = SubResource("env_ambient")
+
+[node name="Reflection_Probe__10_" type="Node3D" parent="." unique_id=744569251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 251.2, -183.2, -172.16)
+
+[node name="Directional_Light" type="Light" parent="." unique_id=989628910]
+transform = Transform3D(0.866, -0.383, 0.3214, 0, 0.6428, 0.766, -0.5, -0.6634, 0.5567, 0, 0, 0)
+
+[node name="Light" type="Light" parent="Directional_Light" unique_id=2088197010]
+light_color = Color(1, 1, 1, 1)
+
+[node name="node" type="Node3D" parent="Directional_Light" unique_id=2087254525]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "474bcb49853aa07438625e644c072ee6"
+fields = {
+"m_AdditionalLightsShadowResolutionTier": 2,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_CustomShadowLayers": 0,
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 173472984
+},
+"m_LightCookieOffset": {
+"x": 0,
+"y": 0
+},
+"m_LightCookieSize": {
+"x": 1,
+"y": 1
+},
+"m_LightLayerMask": 1,
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "474bcb49853aa07438625e644c072ee6",
+"m_ShadowLayerMask": 1,
+"m_UsePipelineSettings": 1,
+"m_Version": 1
+}
+
+[node name="Spawner__2_" type="Node3D" parent="." unique_id=893221576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 365.27, -61.57, -170.83)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__2_" unique_id=1687128422]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 291401853
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": {
+"fileID": 0
+},
+"optionalDatabase": "5a715bf0bdf8de74d8efe8ebe2672a01"
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__2_" unique_id=859621758]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [{
+"fileID": 291401854
+}],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 291401853
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 15
+}
+
+[node name="RespawnZone__5_" type="Node3D" parent="." unique_id=1404940304]
+transform = Transform3D(137.3265, 0, 0, 0, 10.3854, 0, 0, 0, 61.7261, 236.1, -121.5, -171.45)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__5_" unique_id=498831778]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__5_" unique_id=1137562900]
+script = ExtResource("2")
+
+[node name="SpawnPoint3" type="Node3D" parent="RespawnZone__5_" unique_id=1239782014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5949, 4.98, -0.0129)
+
+[node name="WaterVolume" type="Node3D" parent="." unique_id=1990576106]
+transform = Transform3D(25.888, 0, 0, 0, 1.897, 0, 0, 0, 53.867, 0, -8.86, -19.95)
+
+[node name="BoxCollider" type="StaticBody3D" parent="WaterVolume" unique_id=37391549]
+
+[node name="GenericFluidVolume" type="Node3D" parent="WaterVolume" unique_id=1656349157]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+fields = {
+"decalClearMaterial": "16a7c4ebc0be0a04c98fd3619f321aff",
+"decalDipMaterial": "d25c2296f8334404f976c6dfba3823e7",
+"drainEnd": {
+"m_PersistentCalls": {
+"m_Calls": []
+}
+},
+"drainEndResponses": [],
+"drainStart": {
+"m_PersistentCalls": {
+"m_Calls": []
+}
+},
+"drainStartResponses": [],
+"fillRate": 40,
+"fluidHitboxes": [{
+"fileID": 440360821
+}],
+"fluidRenderers": [{
+"fileID": 1844129661
+}],
+"fluidScaler": {
+"fileID": 0
+},
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 440360817
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "ef3f45b3ca4b0cd408f314264ac39cfe",
+"references": {
+"RefIds": [],
+"version": 2
+},
+"volumeContainer": {
+"fileID": 440360819
+}
+}
+
+[node name="GenericFluidVolume2" type="Node3D" parent="WaterVolume" unique_id=3867414]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 440360817
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "1d1ffbe90fd241248a4d4f8beb243775",
+"startingMaxVolume": 3.40282e+38,
+"startingReagents": [{
+"reagent": "f8e23aff621a5594a84b2a269e9bb894",
+"volume": 3.40282e+38
+}],
+"type": 0
+}
+
+[node name="GenericFluidVolume3" type="Node3D" parent="WaterVolume" unique_id=471164828]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "ef3f45b3ca4b0cd408f314264ac39cfe"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [{
+"fileID": 440360819
+}],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 440360817
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 11
+}
+
+[node name="Reflection_Probe__2_" type="Node3D" parent="." unique_id=91169231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, -7.5, -66.29)
+
+[node name="Reflection_Probe" type="Node3D" parent="." unique_id=1821524733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.25, 3.85, 3)
+
+[node name="Reflection_Probe__6_" type="Node3D" parent="." unique_id=851954336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.7, -50.7, -70.36)
+
+[node name="Reflection_Probe__8_" type="Node3D" parent="." unique_id=290059610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 269.6, -69.57, -172.16)
+
+[node name="RespawnZone__4_" type="Node3D" parent="." unique_id=478652356]
+transform = Transform3D(43.1261, 0, 0, 0, 10.3854, 0, 0, 0, 45.3468, 79.5, -82.26, 59.5)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__4_" unique_id=1694480056]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__4_" unique_id=1505757554]
+script = ExtResource("2")
+
+[node name="Reflection_Probe__1_" type="Node3D" parent="." unique_id=995707735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.8, 3.85, 3)
+
+[node name="RespawnZone__1_" type="Node3D" parent="." unique_id=1909420875]
+transform = Transform3D(28.8094, 0, 0, 0, 10.3854, 0, 0, 0, 114.2963, -4.6, -29.1, -72.4)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__1_" unique_id=263341161]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__1_" unique_id=55511160]
+script = ExtResource("2")
+
+[node name="Spawn2" type="Node3D" parent="RespawnZone__1_" unique_id=1726467123]
+transform = Transform3D(0.0347, 0, 0, 0, 0.0963, 0, 0, 0, 0.0087, 0.0017, 3.0148, 0.5418)
+
+[node name="RespawnZone__6_" type="Node3D" parent="." unique_id=1061336384]
+transform = Transform3D(137.3265, 0, 0, 0, 10.3854, 0, 0, 0, 71.5776, 403, -240.6, -171)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__6_" unique_id=363717721]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__6_" unique_id=1815595527]
+script = ExtResource("2")
+
+[node name="Spawner" type="Node3D" parent="." unique_id=693507746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.76, -4.7, -113.23)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner" unique_id=358851426]
+script = ExtResource("3_a8q2y")
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner" unique_id=1760887093]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1156049819
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 16
+}
+
+[node name="Light_Probe_Group" type="OmniLight3D" parent="." unique_id=566249029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.37, 0, 13.92)
+
+[node name="LightProbeGroup" type="OmniLight3D" parent="Light_Probe_Group" unique_id=1704950173]
+
+[node name="Spawner__6_" type="Node3D" parent="." unique_id=39692131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 163.2, -73.949, -184.02)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__6_" unique_id=2034919935]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1272347316
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": "974826cd1bddc204db36aab32aadf599",
+"optionalDatabase": {
+"fileID": 0
+}
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__6_" unique_id=903848124]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1272347316
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 17
+}
+
+[node name="Hya" type="Node3D" parent="." unique_id=1118967966]
+transform = Transform3D(-0.6199, 0, 0, 0, 0, 0.6199, 0, 0.6199, 0, 47.01, -194.88, -488.772)
+
+[node name="RespawnZone__8_" type="Node3D" parent="." unique_id=517209620]
+transform = Transform3D(222.0686, 0, 0, 0, 10.3854, 0, 0, 0, 447.2283, 80.2, -292.4, -279.5)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__8_" unique_id=1824411159]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__8_" unique_id=1927278410]
+script = ExtResource("2")
+
+[node name="RespawnZone__2_" type="Node3D" parent="." unique_id=663866658]
+transform = Transform3D(58.702, 0, 0, 0, 10.3854, 0, 0, 0, 240.4743, 34.2, -72.5, -46.6)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__2_" unique_id=97863151]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__2_" unique_id=1927529980]
+script = ExtResource("2")
+
+[node name="Reflection_Probe__9_" type="Node3D" parent="." unique_id=149883053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 392.7, -71.4, -172.16)
+
+[node name="RespawnZone" type="Node3D" parent="." unique_id=1891186809]
+transform = Transform3D(29.6012, 0, 0, 0, 1, 0, 0, 0, 35.372, -4.74, -7.07, 3.41)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone" unique_id=390405694]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone" unique_id=38565287]
+script = ExtResource("2")
+
+[node name="Spawn" type="Node3D" parent="RespawnZone" unique_id=2070102711]
+transform = Transform3D(0.0338, 0, 0, 0, 1, 0, 0, 0, 0.0283, 0.0014, 9.38, 0.3537)
+
+[node name="Reflection_Probe__4_" type="Node3D" parent="." unique_id=408194684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.83, -4.93, -113.84)
+
+[node name="Reflection_Probe__11_" type="Node3D" parent="." unique_id=1488426439]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.7, -203.3, -381.4)
+
+[node name="Reflection_Probe__5_" type="Node3D" parent="." unique_id=1839994176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.3, -12.7, 65.4)
+
+[node name="SceneDescriptor" type="Node3D" parent="." unique_id=1825121218]
+
+[node name="ObjectiveManager" type="Node3D" parent="SceneDescriptor" unique_id=730735779]
+script = ExtResource("3")
+
+[node name="ObjectiveManager2" type="Node3D" parent="SceneDescriptor" unique_id=1211738943]
+script = ExtResource("3")
+
+[node name="ObjectiveManager3" type="Node3D" parent="SceneDescriptor" unique_id=102995396]
+script = ExtResource("3")
+
+[node name="ObjectiveManager4" type="Node3D" parent="SceneDescriptor" unique_id=900402978]
+script = ExtResource("3")
+
+[node name="ObjectiveManager5" type="Node3D" parent="SceneDescriptor" unique_id=2092077534]
+script = ExtResource("3")
+
+[node name="ObjectiveManager6" type="Node3D" parent="SceneDescriptor" unique_id=1142290749]
+script = ExtResource("3")
+
+[node name="ObjectiveManager7" type="Node3D" parent="SceneDescriptor" unique_id=2136083919]
+script = ExtResource("3")
+
+[node name="ObjectiveManager8" type="Node3D" parent="SceneDescriptor" unique_id=504567908]
+script = ExtResource("3")
+
+[node name="Spawner__1_" type="Node3D" parent="." unique_id=125977525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 83.4, -31.24, 65.65)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__1_" unique_id=1255835280]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1870495039
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": {
+"fileID": 0
+},
+"optionalDatabase": "5a715bf0bdf8de74d8efe8ebe2672a01"
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__1_" unique_id=939578998]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1870495039
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 14
+}
+
+[node name="RespawnZone__7_" type="Node3D" parent="." unique_id=2011661584]
+transform = Transform3D(156.347, 0, 0, 0, 10.3854, 0, 0, 0, 71.5776, 274.5, -244.8, -171)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__7_" unique_id=2090390187]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__7_" unique_id=855032771]
+script = ExtResource("2")
+
+[node name="RespawnZone__9_" type="Node3D" parent="." unique_id=706627964]
+transform = Transform3D(12.019, 0, 0, 0, 117.24, 0, 0, 0, 5.0436, 54, -196, -493.74)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__9_" unique_id=1253828380]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__9_" unique_id=311746634]
+script = ExtResource("2")
+
+[node name="Spawner__4_" type="Node3D" parent="." unique_id=919259372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.088, 2.1, 15.834)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__4_" unique_id=1574515189]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1892968139
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": "cf5c01008cb4b0545966476ef384ba09",
+"optionalDatabase": {
+"fileID": 0
+}
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__4_" unique_id=1541965596]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 1892968139
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 13
+}
+
+[node name="Reflection_Probe__7_" type="Node3D" parent="." unique_id=858667463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 179.14, -69.57, -172.16)
+
+[node name="Spawner__5_" type="Node3D" parent="." unique_id=1158950663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.35, 2.1, 15.834)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__5_" unique_id=1539968032]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 2016847320
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": "cf5c01008cb4b0545966476ef384ba09",
+"optionalDatabase": {
+"fileID": 0
+}
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__5_" unique_id=382455697]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 2016847320
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 12
+}
+
+[node name="RespawnZone__3_" type="Node3D" parent="." unique_id=975936859]
+transform = Transform3D(107.0665, 0, 0, 0, 8.827, 0, 0, 0, 282.0603, 137.2, -120.25, -71.4)
+
+[node name="BoxCollider" type="StaticBody3D" parent="RespawnZone__3_" unique_id=1739142281]
+
+[node name="PlayerRespawnZone" type="Node3D" parent="RespawnZone__3_" unique_id=1518846979]
+script = ExtResource("2")
+
+[node name="Reflection_Probe__3_" type="Node3D" parent="." unique_id=1990251343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.2, -7.5, -66.29)
+
+[node name="Spawner__3_" type="Node3D" parent="." unique_id=1549468846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 159.45, -64.19, -185.66)
+
+[node name="GenericSpawner" type="Node3D" parent="Spawner__3_" unique_id=2039777878]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 2138215326
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "fd16e9ef3f497494fbfddce2082dfa92",
+"maxRespawnTime": 30,
+"minRespawnTime": 30,
+"possibleSpawns": [{
+"gameObject": {
+"fileID": 0
+},
+"optionalDatabase": "5a715bf0bdf8de74d8efe8ebe2672a01"
+}],
+"spawnOnLoad": 1
+}
+
+[node name="GenericSpawner2" type="Node3D" parent="Spawner__3_" unique_id=533885889]
+script = ExtResource("1")
+unity_class = "MonoBehaviour"
+unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+fields = {
+"Group": 0,
+"InstantiationId": 0,
+"ObservedComponents": [],
+"ObservedComponentsFoldoutOpen": 1,
+"OwnershipTransfer": 0,
+"Synchronization": 3,
+"isRuntimeInstantiated": 0,
+"m_CorrespondingSourceObject": {
+"fileID": 0
+},
+"m_EditorClassIdentifier": {},
+"m_EditorHideFlags": 0,
+"m_Enabled": 1,
+"m_GameObject": {
+"fileID": 2138215326
+},
+"m_Name": {},
+"m_ObjectHideFlags": 0,
+"m_PrefabAsset": {
+"fileID": 0
+},
+"m_PrefabInstance": {
+"fileID": 0
+},
+"m_Script": "aa584fbee541324448dd18d8409c7a41",
+"observableSearch": 2,
+"prefixField": -1,
+"sceneViewId": 2
+}
+
+[node name="SoilTile__1_" parent="." unique_id=741074944 instance=ExtResource("5")]
+
+[node name="SoilTile__2_" parent="." unique_id=1997844500 instance=ExtResource("5")]
+
+[node name="Grinder2" parent="." unique_id=678783371 instance=ExtResource("6")]
+
+[node name="CouchStation1" parent="." unique_id=1690716073 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant" parent="." unique_id=1756406538 instance=ExtResource("8")]
+
+[node name="SoilTile" parent="." unique_id=1111827028 instance=ExtResource("5")]
+
+[node name="FloorStation" parent="." unique_id=2007280514 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_" parent="." unique_id=568864937 instance=ExtResource("10")]
+
+[node name="SoilTile__3_" parent="." unique_id=1637174497 instance=ExtResource("5")]
+
+[node name="SoilTile__1_2" parent="." unique_id=871102256 instance=ExtResource("5")]
+
+[node name="SoilTile__2_2" parent="." unique_id=1505997254 instance=ExtResource("5")]
+
+[node name="Grinder3" parent="." unique_id=461488838 instance=ExtResource("6")]
+
+[node name="CouchStation2" parent="." unique_id=1826385890 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant2" parent="." unique_id=397119037 instance=ExtResource("8")]
+
+[node name="SoilTile2" parent="." unique_id=1623242108 instance=ExtResource("5")]
+
+[node name="FloorStation2" parent="." unique_id=398516807 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_2" parent="." unique_id=1961009349 instance=ExtResource("10")]
+
+[node name="SoilTile__3_2" parent="." unique_id=869207424 instance=ExtResource("5")]
+
+[node name="SoilTile__1_3" parent="." unique_id=1032802619 instance=ExtResource("5")]
+
+[node name="SoilTile__2_3" parent="." unique_id=313049334 instance=ExtResource("5")]
+
+[node name="Grinder4" parent="." unique_id=234862476 instance=ExtResource("6")]
+
+[node name="CouchStation3" parent="." unique_id=1110827233 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant3" parent="." unique_id=336618738 instance=ExtResource("8")]
+
+[node name="SoilTile3" parent="." unique_id=455503630 instance=ExtResource("5")]
+
+[node name="FloorStation3" parent="." unique_id=1822182825 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_3" parent="." unique_id=782327467 instance=ExtResource("10")]
+
+[node name="SoilTile__3_3" parent="." unique_id=1872064842 instance=ExtResource("5")]
+
+[node name="SoilTile__1_4" parent="." unique_id=1804055713 instance=ExtResource("5")]
+
+[node name="SoilTile__2_4" parent="." unique_id=1153337709 instance=ExtResource("5")]
+
+[node name="Grinder5" parent="." unique_id=363318387 instance=ExtResource("6")]
+
+[node name="CouchStation4" parent="." unique_id=1584889005 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant4" parent="." unique_id=1773891514 instance=ExtResource("8")]
+
+[node name="SoilTile4" parent="." unique_id=243095760 instance=ExtResource("5")]
+
+[node name="FloorStation4" parent="." unique_id=971658896 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_4" parent="." unique_id=1118416891 instance=ExtResource("10")]
+
+[node name="SoilTile__3_4" parent="." unique_id=949128294 instance=ExtResource("5")]
+
+[node name="SoilTile__1_5" parent="." unique_id=1082224892 instance=ExtResource("5")]
+
+[node name="SoilTile__2_5" parent="." unique_id=1877913539 instance=ExtResource("5")]
+
+[node name="Grinder6" parent="." unique_id=360874910 instance=ExtResource("6")]
+
+[node name="CouchStation5" parent="." unique_id=1945232393 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant5" parent="." unique_id=775571136 instance=ExtResource("8")]
+
+[node name="SoilTile5" parent="." unique_id=1434453127 instance=ExtResource("5")]
+
+[node name="FloorStation5" parent="." unique_id=277043217 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_5" parent="." unique_id=1830218865 instance=ExtResource("10")]
+
+[node name="SoilTile__3_5" parent="." unique_id=1384947397 instance=ExtResource("5")]
+
+[node name="SoilTile__1_6" parent="." unique_id=1340320716 instance=ExtResource("5")]
+
+[node name="SoilTile__2_6" parent="." unique_id=8377368 instance=ExtResource("5")]
+
+[node name="Grinder7" parent="." unique_id=159979312 instance=ExtResource("6")]
+
+[node name="CouchStation6" parent="." unique_id=196601625 instance=ExtResource("7")]
+
+[node name="OviSpot_Variant6" parent="." unique_id=1719357872 instance=ExtResource("8")]
+
+[node name="SoilTile6" parent="." unique_id=725743630 instance=ExtResource("5")]
+
+[node name="FloorStation6" parent="." unique_id=348765672 instance=ExtResource("9")]
+
+[node name="WaterStreamWaterfall__1_6" parent="." unique_id=1948486125 instance=ExtResource("10")]
+
+[node name="SoilTile__3_6" parent="." unique_id=590554605 instance=ExtResource("5")]

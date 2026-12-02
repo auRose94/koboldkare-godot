@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/dick.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/904cffd7482ac98f39273d08cfb661c003dba638.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/58a37688e8fd4992e6ba9256982bb752742db416.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/da94d219c71b1aa297c9f471bd82736bbecb557d.png" id="5_tex"]
+
+[resource]
+resource_name = "PrehensileDick"
+shader = ExtResource("1_shader")
+shader_parameter/_StartClip = 0.0
+shader_parameter/_EndClip = 0.0
+shader_parameter/_SquashStretchCorrection = 1.0
+shader_parameter/_DistanceToHole = 0.0
+shader_parameter/_DickWorldLength = 1.0
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_BumpMap = ExtResource("5_tex")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.5, 0.5, 0.2, 0.5)
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

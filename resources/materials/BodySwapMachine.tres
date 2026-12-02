@@ -1,0 +1,24 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b5memssds1pa0"]
+
+[ext_resource type="Texture2D" uid="uid://i2jsc5sstog0" path="res://models/maps/mainmap/mainmap_brainSwapper_Cylinder_1.png" id="1_3wij4"]
+[ext_resource type="Texture2D" uid="uid://bw1vc6lqnjemh" path="res://models/maps/mainmap/mainmap_brainSwapper_Cylinder_2.png" id="2_7d0be"]
+[ext_resource type="Texture2D" uid="uid://dp2bvc48q7ggx" path="res://models/maps/mainmap/mainmap_brainSwapper_Cylinder_0.png" id="3_csbu2"]
+
+[resource]
+resource_name = "BodySwapMachine"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_3wij4")
+metallic_texture = ExtResource("2_7d0be")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_7d0be")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_csbu2")
+metadata/extras = {
+"unityMaterial": "BodySwapMachine",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

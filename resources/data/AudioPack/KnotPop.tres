@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "AudioPack"
+unity_guid = "2d6f9b7d146f27a4198eefc8b2871596"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2d6f9b7d146f27a4198eefc8b2871596", "m_Name": "KnotPop", "m_EditorClassIdentifier": {}, "clips": ["f238e6185c5e6b043baf40e1cb9c0cf8"], "volume": 0.8, "group": "bc155dfdccec1be4780029a8bd542de5"}

@@ -1,0 +1,56 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (14)",
+      "sourceObjectInstanceId": 349780,
+      "sourceMeshInstanceId": 346196,
+      "sourceMeshName": "pb_Mesh-11639908",
+      "sourceMeshVertexCount": 0,
+      "sourceBoundsCenter": {
+        "x": -46,
+        "y": -28,
+        "z": 53
+      },
+      "sourceBoundsSize": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (14)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-11639908",
+      "primitives": []
+    }
+  ],
+  "materials": [
+    {
+      "name": "default"
+    }
+  ],
+  "accessors": [],
+  "bufferViews": [],
+  "buffers": [
+    {
+      "uri": "banditcommd_PolyShape__14__pb_Mesh-11639908.bin",
+      "byteLength": 0
+    }
+  ]
+}

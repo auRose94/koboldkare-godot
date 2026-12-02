@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="ItemTeardrop" type="Node3D"]
+
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

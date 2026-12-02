@@ -1,0 +1,140 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (94)",
+      "sourceObjectInstanceId": 641406,
+      "sourceMeshInstanceId": 640672,
+      "sourceMeshName": "pb_Mesh-84356",
+      "sourceMeshVertexCount": 0,
+      "sourceBoundsCenter": {
+        "x": -224,
+        "y": 475,
+        "z": 313
+      },
+      "sourceBoundsSize": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (94)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-84356",
+      "primitives": []
+    }
+  ],
+  "materials": [
+    {
+      "name": "default"
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC3",
+      "min": [
+        3.402823e+38,
+        3.402823e+38,
+        3.402823e+38
+      ],
+      "max": [
+        -3.402823e+38,
+        -3.402823e+38,
+        -3.402823e+38
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 0,
+      "type": "VEC4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 0,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "stationxe_PolyShape__94__pb_Mesh-84356.bin",
+      "byteLength": 0
+    }
+  ]
+}

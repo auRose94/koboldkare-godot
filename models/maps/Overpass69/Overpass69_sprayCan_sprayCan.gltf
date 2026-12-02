@@ -1,0 +1,262 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "sprayCan (3)/sprayCan",
+      "sourceObjectInstanceId": 339604,
+      "sourceMeshInstanceId": -9986,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2606,
+      "sourceBoundsCenter": {
+        "x": -305.6613,
+        "y": 1.217723,
+        "z": 110.4646
+      },
+      "sourceBoundsSize": {
+        "x": 0.0948296,
+        "y": 0.2524455,
+        "z": 0.09482959
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "canRoot",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6.123234e-17,
+        -1,
+        0,
+        0,
+        1,
+        6.123234e-17,
+        0,
+        0,
+        8.78983e-21,
+        -0.0001435488,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "canValve",
+      "matrix": [
+        0.9999999,
+        -6.020856e-31,
+        -2.384184e-07,
+        0,
+        1.577722e-30,
+        0.9999999,
+        -5.935426e-24,
+        0,
+        2.384184e-07,
+        -6.820192e-25,
+        0.9999999,
+        0,
+        6.162975e-33,
+        0.004557101,
+        -1.957899e-26,
+        1
+      ]
+    },
+    {
+      "name": "sprayCan",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "sprayCan_sprayCanMat_BaseColor.1001",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2606,
+      "type": "VEC3",
+      "min": [
+        -0.03455384,
+        -0.03405172,
+        -0.2524457
+      ],
+      "max": [
+        0.03455384,
+        0.03505598,
+        -2.459939e-08
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2606,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2606,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2606,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 12972,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 31272,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31272,
+      "byteLength": 31272,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 62544,
+      "byteLength": 20848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 83392,
+      "byteLength": 41696,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 125088,
+      "byteLength": 25944,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 151032,
+      "byteLength": 128,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_sprayCan_sprayCan.bin",
+      "byteLength": 151160
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/sprayCan_sprayCanMat_BaseColor.1001_dec155.png"
+    },
+    {
+      "uri": "textures/sprayCan_sprayCanMat_Normal.1001_dec157.png"
+    },
+    {
+      "uri": "textures/sprayCan_sprayCanMat_Metallic.1001_dec156.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 5,
+      "joints": [
+        0,
+        1
+      ]
+    }
+  ]
+}

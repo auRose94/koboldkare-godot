@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (194)",
+      "sourceObjectInstanceId": 346866,
+      "sourceMeshInstanceId": 345160,
+      "sourceMeshName": "pb_Mesh-84840(Clone)",
+      "sourceMeshVertexCount": 151,
+      "sourceBoundsCenter": {
+        "x": 26.219,
+        "y": 1.576463,
+        "z": -18.36987
+      },
+      "sourceBoundsSize": {
+        "x": 4.42,
+        "y": 1.432927,
+        "z": 5.739742
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (194)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-84840(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "parquet_wood 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6509434,
+          0.6509434,
+          0.6509434,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 151,
+      "type": "VEC3",
+      "min": [
+        -5,
+        -1.42,
+        -2.970001
+      ],
+      "max": [
+        -0.5799999,
+        0.01292658,
+        2.769741
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 151,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 151,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 151,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 151,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 384,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1812,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1812,
+      "byteLength": 1812,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3624,
+      "byteLength": 1208,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4832,
+      "byteLength": 1208,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6040,
+      "byteLength": 2416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8456,
+      "byteLength": 768,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "banditcommd_PolyShape__194__pb_Mesh-84840_Clone_.bin",
+      "byteLength": 9224
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Parquet_Ipe_-_normal_dec42.png"
+    },
+    {
+      "uri": "textures/Parquet_Ipe_-_mask_dec41.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

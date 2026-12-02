@@ -1,0 +1,514 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "SnorlaxAlexa/Alexa_FBX/Body",
+      "sourceObjectInstanceId": 282576,
+      "sourceMeshInstanceId": -11050,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 80780,
+      "sourceBoundsCenter": {
+        "x": 0.0004446522,
+        "y": 0.927249,
+        "z": 0.1109873
+      },
+      "sourceBoundsSize": {
+        "x": 1.706313,
+        "y": 2.20684,
+        "z": 2.427386
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 9,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 10,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 11,
+          "material": 5
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Teeth",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "roughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Eyelash",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 3
+        },
+        "normalTexture": {
+          "index": 4
+        },
+        "roughnessTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Female Skin",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 6
+        },
+        "normalTexture": {
+          "index": 7
+        },
+        "roughnessTexture": {
+          "index": 8
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Nipples",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 9
+        },
+        "normalTexture": {
+          "index": 10
+        },
+        "roughnessTexture": {
+          "index": 11
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Tongue",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 12
+        },
+        "normalTexture": {
+          "index": 13
+        },
+        "roughnessTexture": {
+          "index": 14
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Blush",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 15
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC3",
+      "min": [
+        -0.6715922,
+        -1.027333,
+        -1.803312
+      ],
+      "max": [
+        0.6715921,
+        0.7621019,
+        0.006707966
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 80780,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 41340,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 9552,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 227496,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 8274,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 5328,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5125,
+      "count": 144,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 969360,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 969360,
+      "byteLength": 969360,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1938720,
+      "byteLength": 646240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2584960,
+      "byteLength": 646240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3231200,
+      "byteLength": 646240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3877440,
+      "byteLength": 1292480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5169920,
+      "byteLength": 165360,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5335280,
+      "byteLength": 38208,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5373488,
+      "byteLength": 909984,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6283472,
+      "byteLength": 33096,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6316568,
+      "byteLength": 21312,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6337880,
+      "byteLength": 576,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SnorlaxAlexa_Body_Body_Clone_.bin",
+      "byteLength": 6338456
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    },
+    {
+      "sampler": 0,
+      "source": 8
+    },
+    {
+      "sampler": 0,
+      "source": 9
+    },
+    {
+      "sampler": 0,
+      "source": 10
+    },
+    {
+      "sampler": 0,
+      "source": 11
+    },
+    {
+      "sampler": 0,
+      "source": 12
+    },
+    {
+      "sampler": 0,
+      "source": 13
+    },
+    {
+      "sampler": 0,
+      "source": 14
+    },
+    {
+      "sampler": 0,
+      "source": 15
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Teeth_Base_color_dec1.png"
+    },
+    {
+      "uri": "textures/Teeth_Normal_dec6.png"
+    },
+    {
+      "uri": "textures/Teeth_Roughness_dec5.png"
+    },
+    {
+      "uri": "textures/Eyelash_Base_color_dec7.png"
+    },
+    {
+      "uri": "textures/Eyelash_Normal_dec11.png"
+    },
+    {
+      "uri": "textures/Eyelash_Roughness_dec10.png"
+    },
+    {
+      "uri": "textures/Female_Skin_Base_color_dec12.png"
+    },
+    {
+      "uri": "textures/Female_Skin_Normal_dec17.png"
+    },
+    {
+      "uri": "textures/Female_Skin_Roughness_dec16.png"
+    },
+    {
+      "uri": "textures/Nipples_Base_color_dec18.png"
+    },
+    {
+      "uri": "textures/Nipples_Normal_DirectX_dec22.png"
+    },
+    {
+      "uri": "textures/Nipples_Roughness_dec21.png"
+    },
+    {
+      "uri": "textures/Tongue_Base_color_dec23.png"
+    },
+    {
+      "uri": "textures/Tongue_Normal_dec28.png"
+    },
+    {
+      "uri": "textures/Tongue_Roughness_dec27.png"
+    },
+    {
+      "uri": "textures/Blush_dec29.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

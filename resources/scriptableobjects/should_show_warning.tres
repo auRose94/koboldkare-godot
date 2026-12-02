@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ScriptableFloat" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/ScriptableObjects/ScriptableFloat.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+starting_value = 1.0
+starting_max = 1.0
+starting_min = 0.0

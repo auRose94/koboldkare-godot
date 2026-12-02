@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (53)/PolyShape (24)",
+      "sourceObjectInstanceId": 319820,
+      "sourceMeshInstanceId": 317926,
+      "sourceMeshName": "pb_Mesh-2556664(Clone)(Clone)",
+      "sourceMeshVertexCount": 233,
+      "sourceBoundsCenter": {
+        "x": -70.4,
+        "y": 3.250001,
+        "z": 378.7499
+      },
+      "sourceBoundsSize": {
+        "x": 17.8,
+        "y": 4.500004,
+        "z": 22.50018
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (24)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-2556664(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Limestone_basecolor 2",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5754716,
+          0.5754716,
+          0.5754716,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 233,
+      "type": "VEC3",
+      "min": [
+        -15,
+        -21.00017,
+        -2.277043e-06
+      ],
+      "max": [
+        2.799999,
+        1.499985,
+        4.500002
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 233,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 233,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 233,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 233,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 492,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2796,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2796,
+      "byteLength": 2796,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5592,
+      "byteLength": 1864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7456,
+      "byteLength": 1864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9320,
+      "byteLength": 3728,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13048,
+      "byteLength": 984,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_PolyShape__24__pb_Mesh-2556664_Clone__Clone_.bin",
+      "byteLength": 14032
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Limestone_basecolor_1_dec14.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

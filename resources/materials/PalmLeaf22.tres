@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cshioyuwtyfgq"]
+
+[resource]
+resource_name = "PalmLeaf22"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5153309, 0.8055093, 0.51888835, 1)
+roughness = 0.75
+metadata/extras = {
+"unityMaterial": "PalmLeaf22",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

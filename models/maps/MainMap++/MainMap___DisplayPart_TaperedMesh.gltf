@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CityRegion/Shops/Pawnshop/BasementPawnShop_Export/Purchasable (33)/Display/DisplayPart",
+      "sourceObjectInstanceId": -95412,
+      "sourceMeshInstanceId": 17754,
+      "sourceMeshName": "TaperedMesh",
+      "sourceMeshVertexCount": 2071,
+      "sourceBoundsCenter": {
+        "x": -19.2617,
+        "y": -5.326559,
+        "z": 397.6473
+      },
+      "sourceBoundsSize": {
+        "x": 0.7608547,
+        "y": 0.2522248,
+        "z": 0.2101537
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TaperedMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "TaperedDildo(Clone)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC3",
+      "min": [
+        -0.07426304,
+        -0.4118993,
+        -0.1025276
+      ],
+      "max": [
+        0.07426304,
+        0.1492398,
+        0.06732538
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 8400,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 24852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24852,
+      "byteLength": 24852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 49704,
+      "byteLength": 16568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 66272,
+      "byteLength": 16568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 82840,
+      "byteLength": 33136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115976,
+      "byteLength": 16800,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap___DisplayPart_TaperedMesh.bin",
+      "byteLength": 132776
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TaperedDildo_low_TaperedDick_Normal_dec260.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

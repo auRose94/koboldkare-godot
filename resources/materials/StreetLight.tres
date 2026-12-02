@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cnea0eadol0is"]
+
+[resource]
+resource_name = "StreetLight"
+cull_mode = 2
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+normal_enabled = true
+metadata/extras = {
+"unityMaterial": "StreetLight",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

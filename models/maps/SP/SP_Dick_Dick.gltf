@@ -1,0 +1,343 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "AbsolB(Clone)/Absol/Armature/Hips/Crotch/HumanoidDick(Clone)/HumanoidDick/Dick",
+      "sourceObjectInstanceId": -7084,
+      "sourceMeshInstanceId": 43632,
+      "sourceMeshName": "Dick",
+      "sourceMeshVertexCount": 393,
+      "sourceBoundsCenter": {
+        "x": -59.16358,
+        "y": 1.627074,
+        "z": 360.9319
+      },
+      "sourceBoundsSize": {
+        "x": 0.2967072,
+        "y": 0.3009518,
+        "z": 0.6520081
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        0.999472,
+        -0.001853745,
+        -0.03242272,
+        0,
+        -0.03247361,
+        -0.06830599,
+        -0.9971353,
+        0,
+        -0.0003662322,
+        0.9976621,
+        -0.06833015,
+        0,
+        -1.745695e-08,
+        0.09183037,
+        -0.9253997,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9994724,
+        -0.03247366,
+        -0.0003661994,
+        0,
+        0.004834796,
+        0.1599365,
+        -0.9871154,
+        0,
+        0.03211383,
+        0.986593,
+        0.1600092,
+        0,
+        -0.001839123,
+        -0.05536521,
+        -0.109895,
+        1
+      ]
+    },
+    {
+      "name": "BallsRoot",
+      "matrix": [
+        -0.9083465,
+        0.1850671,
+        -0.3750421,
+        0,
+        -0.03014223,
+        -0.9233998,
+        -0.3826539,
+        0,
+        -0.4171304,
+        -0.3362777,
+        0.8443453,
+        0,
+        -0.003351628,
+        -0.1020356,
+        -0.09948009,
+        1
+      ],
+      "children": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Balls.L",
+      "matrix": [
+        -0.978537,
+        0.04039021,
+        -0.2020749,
+        0,
+        0.05003008,
+        0.9978294,
+        -0.04282461,
+        0,
+        0.1999065,
+        -0.05201531,
+        -0.9784335,
+        0,
+        0.04257893,
+        0.09269114,
+        0.02064235,
+        1
+      ]
+    },
+    {
+      "name": "Balls.R",
+      "matrix": [
+        -0.8055061,
+        -0.0403902,
+        -0.5912098,
+        0,
+        -0.001714827,
+        0.9978293,
+        -0.06583323,
+        0,
+        0.5925851,
+        -0.05201525,
+        -0.8038268,
+        0,
+        -0.04384811,
+        0.09269126,
+        -0.01778792,
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dick",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "HumanoidPenis (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 393,
+      "type": "VEC3",
+      "min": [
+        -0.1093276,
+        -0.4660972,
+        -0.9622097
+      ],
+      "max": [
+        0.1093276,
+        0.1485868,
+        -0.6333614
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 393,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 393,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 393,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 393,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 393,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 1950,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 5,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4716,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4716,
+      "byteLength": 4716,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9432,
+      "byteLength": 3144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12576,
+      "byteLength": 6288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18864,
+      "byteLength": 3144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22008,
+      "byteLength": 6288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28296,
+      "byteLength": 3900,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32196,
+      "byteLength": 320,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_Dick_Dick.bin",
+      "byteLength": 32516
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/HumanoidDick_DefaultMaterial_AlbedoTransparency_dec1.png"
+    },
+    {
+      "uri": "textures/HumanoidDick_DefaultMaterial_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "Dick_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

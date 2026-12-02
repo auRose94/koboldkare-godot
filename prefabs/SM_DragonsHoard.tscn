@@ -1,0 +1,27 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="PackedScene" path="res://models/props_recovered/SlotMachineBig.gltf" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="2"]
+
+[node name="SM_DragonsHoard" type="Node3D"]
+
+[node name="Strip_DragonsHoard" type="Node3D" parent="."]
+transform = Transform3D(-2.0000, -0.0000, 0.0000, 0.0000, 2.0000, 0.0000, -0.0000, -0.0000, -48.0000, 0.0000, 0.0000, -0.0000)
+[node name="SM_DragonsHoard" type="Node3D" parent="."]
+transform = Transform3D(0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -1.0000, -1.0000, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SlotMachineBig_mesh" parent="SM_DragonsHoard" instance=ExtResource("1")]
+[node name="SlotMachineDragonsHoard" type="Node3D" parent="SM_DragonsHoard"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "2cbe7a67ac038b14dbdb48142f24d3fe"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 6203249839699272668}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2cbe7a67ac038b14dbdb48142f24d3fe", "m_Name": {}, "m_EditorClassIdentifier": {}, "prizeText": {"fileID": 1498580573751205621}, "rows": [{"{fileID": "1080673284419889332}"}, {"{fileID": "7319181816351051867}"}, {"{fileID": "7937650975286705007}"}], "handle": {"fileID": 2454851504481349832}, "money": "c5d0854a9f7e34a459088c8b800da38a", "won": "99eb4f3b52dd7dd4f8f12b489bfbe229", "bigwin": "30fdfe642612a824f82a37851e47e308", "failed": "e0994fb75ec305840bddb2318845f98c", "started": "990c71abd61001d4d89aff34b6fc4ea6", "startedShort": "48b25c3b0a79f7e4f82dd1ced3e58d26", "attract": [{"{fileID": "8300000, guid: 992a650d7c7c228439cc33052865b958, type: 3}"}, {"{fileID": "8300000, guid: 18554a02b53141041a12a96e50c9d760, type: 3}"}, {"{fileID": "8300000, guid: 91e96d6053e348b43a45b61b690f82ff, type: 3}"}], "gameAud": {"fileID": 3001936739356365953}, "attractAud": {"fileID": 5817157742307870456}, "LEDLights": {"fileID": 5262169884758950886}}
+[node name="VirtualHandle" type="Node3D" parent="SM_DragonsHoard"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AttractAudio" type="Node3D" parent="SM_DragonsHoard"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="LED" type="Node3D" parent="SM_DragonsHoard"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.4076, 0.0000, -2.0624)
+[node name="SlotMachineBig_mesh" parent="SM_DragonsHoard/LED" instance=ExtResource("1")]
+[node name="Strip_DragonsHoard" type="Node3D" parent="."]
+transform = Transform3D(-2.0000, -0.0000, 0.0000, 0.0000, 2.0000, 0.0000, -0.0000, -0.0000, -48.0000, 0.0000, 0.0000, -0.0000)
+[node name="Strip_DragonsHoard" type="Node3D" parent="."]
+transform = Transform3D(-2.0000, -0.0000, 0.0000, 0.0000, 2.0000, 0.0000, -0.0000, -0.0000, -48.0000, 0.0000, 0.0000, -0.0000)

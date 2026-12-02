@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Buildings/InflateMachine Variant 1/Cylinder.002",
+      "sourceObjectInstanceId": 612462,
+      "sourceMeshInstanceId": 17462,
+      "sourceMeshName": "Cylinder.002",
+      "sourceMeshVertexCount": 1362,
+      "sourceBoundsCenter": {
+        "x": 220.9474,
+        "y": 59.2714,
+        "z": 194.9551
+      },
+      "sourceBoundsSize": {
+        "x": 0.9800757,
+        "y": 1.451568,
+        "z": 0.9801884
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Cylinder.002-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cylinder.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Chrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.509434,
+          0.509434,
+          0.509434,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Glass 1",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1362,
+      "type": "VEC3",
+      "min": [
+        -1.007977,
+        -1.007769,
+        -1.534001
+      ],
+      "max": [
+        1.007016,
+        1.006979,
+        1.533819
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1362,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1362,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1362,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 3048,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 192,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 16344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16344,
+      "byteLength": 16344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32688,
+      "byteLength": 10896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43584,
+      "byteLength": 21792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65376,
+      "byteLength": 6096,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 71472,
+      "byteLength": 384,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_Cylinder.002_Cylinder.002.bin",
+      "byteLength": 71856
+    }
+  ]
+}

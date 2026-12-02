@@ -1,0 +1,236 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Jenny/Jenny/JennyBelle_SFWBreasts.dmx",
+      "sourceObjectInstanceId": 179370,
+      "sourceMeshInstanceId": -11942,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1027,
+      "sourceBoundsCenter": {
+        "x": -2.086163e-08,
+        "y": 0.9989119,
+        "z": 0.1222426
+      },
+      "sourceBoundsSize": {
+        "x": 0.6289862,
+        "y": 0.6556523,
+        "z": 0.630522
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "JennyBelle_SFWBreasts.dmx-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "JennyBelle_SkinDefault",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "JennyBelle_Skin",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1027,
+      "type": "VEC3",
+      "min": [
+        -0.230583,
+        -0.2760956,
+        -1.18608
+      ],
+      "max": [
+        0.2305832,
+        -0.01872364,
+        -0.8447909
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1027,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1027,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1027,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1027,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 3228,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 576,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12324,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12324,
+      "byteLength": 12324,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24648,
+      "byteLength": 8216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32864,
+      "byteLength": 8216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41080,
+      "byteLength": 16432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 57512,
+      "byteLength": 6456,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63968,
+      "byteLength": 1152,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Jenny_JennyBelle_SFWBreasts.dmx_JennyBelle_SFWBreasts.dmx.bin",
+      "byteLength": 65120
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/JennyBelle_SkinNude_dec4.png"
+    },
+    {
+      "uri": "textures/JennyBelle_Skin_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

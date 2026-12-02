@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "LovLingerie/LovLingerie/lov_lingerie",
+      "sourceObjectInstanceId": 207084,
+      "sourceMeshInstanceId": -10844,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 9236,
+      "sourceBoundsCenter": {
+        "x": 4.722016e-06,
+        "y": 0.3108658,
+        "z": 0.03437929
+      },
+      "sourceBoundsSize": {
+        "x": 1.064816,
+        "y": 0.8429995,
+        "z": 0.7295594
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "lov_lingerie-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "LovLingerie",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 9236,
+      "type": "VEC3",
+      "min": [
+        -0.4977981,
+        -0.2325731,
+        -1.375134
+      ],
+      "max": [
+        0.497798,
+        0.1545276,
+        -0.7662061
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 9236,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 9236,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 9236,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 44448,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 110832,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110832,
+      "byteLength": 110832,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 221664,
+      "byteLength": 73888,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 295552,
+      "byteLength": 147776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 443328,
+      "byteLength": 88896,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LovLingerie_lov_lingerie_lov_lingerie.bin",
+      "byteLength": 532224
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/lov_cloth_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/lov_cloth_Normal_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

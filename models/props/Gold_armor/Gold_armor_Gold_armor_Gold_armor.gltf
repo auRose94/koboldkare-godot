@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Gold_armor",
+      "sourceObjectInstanceId": 45464,
+      "sourceMeshInstanceId": -11862,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3902,
+      "sourceBoundsCenter": {
+        "x": -5.960464e-08,
+        "y": -0.1109945,
+        "z": -0.5777661
+      },
+      "sourceBoundsSize": {
+        "x": 1.484482,
+        "y": 0.4876185,
+        "z": 1.10609
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Gold_armor-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Golds",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3902,
+      "type": "VEC3",
+      "min": [
+        -3.145812e+16,
+        0,
+        -2.963463e-29
+      ],
+      "max": [
+        4.624285e-44,
+        2.493933,
+        0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3902,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3902,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3902,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 3902,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 16416,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 46824,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 46824,
+      "byteLength": 46824,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 93648,
+      "byteLength": 31216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 124864,
+      "byteLength": 31216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 156080,
+      "byteLength": 62432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 218512,
+      "byteLength": 32832,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Gold_armor_Gold_armor_Gold_armor.bin",
+      "byteLength": 251344
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Golds_Base_Color_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

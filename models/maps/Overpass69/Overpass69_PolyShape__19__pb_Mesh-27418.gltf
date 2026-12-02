@@ -1,0 +1,320 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "PolyShape (19)",
+      "sourceObjectInstanceId": 331744,
+      "sourceMeshInstanceId": 322492,
+      "sourceMeshName": "pb_Mesh-27418",
+      "sourceMeshVertexCount": 245,
+      "sourceBoundsCenter": {
+        "x": -345.3309,
+        "y": 1.767466,
+        "z": 98.17699
+      },
+      "sourceBoundsSize": {
+        "x": 1.150024,
+        "y": 1.09,
+        "z": 4.699997
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (19)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-27418",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 7,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tempered_steel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "fade 4",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.76,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "emissiveTexture": {
+          "index": 3
+        },
+        "emissiveFactor": [
+          7.663428,
+          2.913481,
+          0.9760027
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    },
+    {
+      "name": "parquet_wood_big 4",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5377358,
+          0.4134478,
+          0.4134478,
+          1
+        ],
+        "metallicFactor": 0.746,
+        "roughnessFactor": 0.07800001,
+        "normalTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 245,
+      "type": "VEC3",
+      "min": [
+        -0.02999878,
+        -0.2,
+        -0.01000214
+      ],
+      "max": [
+        1.119995,
+        0.8899999,
+        4.689995
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 245,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 245,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 245,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 245,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 396,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 150,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 18,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2940,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2940,
+      "byteLength": 2940,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5880,
+      "byteLength": 1960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7840,
+      "byteLength": 1960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9800,
+      "byteLength": 3920,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13720,
+      "byteLength": 792,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14512,
+      "byteLength": 300,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14812,
+      "byteLength": 36,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__19__pb_Mesh-27418.bin",
+      "byteLength": 14848
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Tempered_Steel_-_normal_dec72.png"
+    },
+    {
+      "uri": "textures/Tempered_Steel_-_mask_dec71.png"
+    },
+    {
+      "uri": "textures/a9331552-939a-4191-81b9-7805c5bf4ead_dec76.png"
+    },
+    {
+      "uri": "textures/a9331552-939a-4191-81b9-7805c5bf4ead_dec76.png"
+    },
+    {
+      "uri": "textures/Parquet_Ipe_-_normal_dec63.png"
+    },
+    {
+      "uri": "textures/metallic_map_dec62.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

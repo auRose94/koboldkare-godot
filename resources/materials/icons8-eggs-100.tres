@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://shwfac8aqdr"]
+
+[ext_resource type="Texture2D" uid="uid://bbaq7tlbt1yj0" path="res://textures/b460905057ac3cfbb81956e1c5fc528dc286f1a7.png" id="1_qmi1y"]
+
+[resource]
+resource_name = "icons8-eggs-100"
+transparency = 2
+alpha_scissor_threshold = 0.7
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_qmi1y")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "icons8-eggs-100",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

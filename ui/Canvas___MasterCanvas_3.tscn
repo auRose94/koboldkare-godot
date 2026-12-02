@@ -1,0 +1,5783 @@
+[gd_scene format=3 uid="uid://d0854yk6usdqp"]
+
+[ext_resource type="Texture2D" uid="uid://cht5cynvik00k" path="res://ui/textures/main_menu_background.08e6ba36e7.png" id="tex_1"]
+[ext_resource type="Texture2D" uid="uid://cpv7vb3dow0mo" path="res://ui/textures/main_menu_background3.bb4f947cc3.png" id="tex_2"]
+[ext_resource type="Texture2D" uid="uid://dlb60e5ej6r3j" path="res://ui/textures/main_menu_background2.57a071d857.png" id="tex_3"]
+[ext_resource type="Texture2D" uid="uid://6a8kn8kvayw1" path="res://ui/textures/Pinups_2.5251d083bd.png" id="tex_4"]
+[ext_resource type="Texture2D" uid="uid://6jpqg7qbkyrd" path="res://ui/textures/Logo_3D_Shine_Shadow_01.10e2e3d89e.png" id="tex_5"]
+[ext_resource type="Texture2D" uid="uid://7bud4yw5srhv" path="res://ui/textures/Substance_graph_CustomBackground.16566a5214.png" id="tex_6"]
+[ext_resource type="Texture2D" uid="uid://cufo6lifeceya" path="res://ui/textures/ico_clock.8d824dab14.png" id="tex_7"]
+[ext_resource type="Texture2D" uid="uid://tpotq5qy7qjl" path="res://ui/textures/ico_thirdperson.2b3e48fdbc.png" id="tex_8"]
+[ext_resource type="Texture2D" uid="uid://d311ummfpwqtd" path="res://ui/textures/ico_save.fdc3b1f0f0.png" id="tex_9"]
+[ext_resource type="Texture2D" uid="uid://b3lsrekdixddm" path="res://ui/textures/ico_server.81accc921d.png" id="tex_10"]
+[ext_resource type="Texture2D" uid="uid://sjpmo6ec60x1" path="res://ui/textures/ico_toggleon.2b4ecb4da4.png" id="tex_11"]
+[ext_resource type="Texture2D" uid="uid://db2v7j053pngm" path="res://ui/textures/ico_flask.5f356915fa.png" id="tex_12"]
+[ext_resource type="Texture2D" uid="uid://v4sa7gningo5" path="res://ui/textures/Background.69fe8680a9.png" id="tex_13"]
+[ext_resource type="Texture2D" uid="uid://bladtpohnkc1d" path="res://ui/textures/ico_magnifying_looking_glass.0078d3044e.png" id="tex_14"]
+[ext_resource type="Texture2D" uid="uid://drvho0luca42u" path="res://ui/textures/ico_open.5f126dc4ac.png" id="tex_15"]
+[ext_resource type="Texture2D" uid="uid://ce1j22dxrw1m1" path="res://ui/textures/Directional_Arrow_Straight.b8f7f12234.png" id="tex_16"]
+[ext_resource type="Texture2D" uid="uid://bd7ag7s37cbte" path="res://ui/textures/ico_lock.4721e55c7d.png" id="tex_17"]
+[ext_resource type="Texture2D" uid="uid://bee0t4fgqq0h7" path="res://ui/textures/UIMask.7c5e440e83.png" id="tex_18"]
+[ext_resource type="Texture2D" uid="uid://b411n0s0ddxa6" path="res://ui/textures/UISprite.0f1a7f34a7.png" id="tex_19"]
+[ext_resource type="Texture2D" uid="uid://bu28pps1rsdsd" path="res://ui/textures/DropdownArrow.dca1d2be45.png" id="tex_20"]
+[ext_resource type="Texture2D" uid="uid://b383x1vymeoaj" path="res://ui/textures/Checkmark.792899d55e.png" id="tex_21"]
+[ext_resource type="Texture2D" uid="uid://wolgaise2uu7" path="res://ui/textures/ico_checkmark.e0be75262b.png" id="tex_22"]
+[ext_resource type="Texture2D" uid="uid://b4q664404nere" path="res://ui/textures/ico_stop.5341e69d6e.png" id="tex_23"]
+[ext_resource type="Texture2D" uid="uid://44h8gpoq8qqo" path="res://ui/textures/ico_star.ef38013fec.png" id="tex_24"]
+[ext_resource type="Texture2D" uid="uid://bn0cj8k66oe2r" path="res://ui/textures/ico_grasp_hand_monster.df10ea00ad.png" id="tex_25"]
+[ext_resource type="Texture2D" uid="uid://ba3ag772lmgq1" path="res://ui/textures/ico_speaker.8abf580f42.png" id="tex_26"]
+[ext_resource type="Texture2D" uid="uid://cnxi1asj3ojfa" path="res://ui/textures/ico_camera.b1ea489523.png" id="tex_27"]
+[ext_resource type="Texture2D" uid="uid://c3jvpv86533g3" path="res://ui/textures/ico_kobold_paperdoll.5c5878ec7f.png" id="tex_28"]
+[ext_resource type="Texture2D" uid="uid://bpcaxat1krnnp" path="res://ui/textures/GradientSoftReverse.d1dd9c0653.png" id="tex_29"]
+[ext_resource type="Texture2D" uid="uid://b74lp0y0ul3tj" path="res://ui/textures/DataPrivacyIcon.e433ba5636.png" id="tex_30"]
+[ext_resource type="Texture2D" uid="uid://ctpabgrfy7n6k" path="res://ui/textures/sketch.edbd1eaac1.png" id="tex_31"]
+[ext_resource type="Texture2D" uid="uid://b5yc5fega3vuc" path="res://ui/textures/rider_logo_300x300.2ba9256267.png" id="tex_32"]
+[ext_resource type="Texture2D" uid="uid://ml684ggvkxsj" path="res://ui/textures/unity_69_logo_png_transparent.f9499fe778.png" id="tex_33"]
+[ext_resource type="Texture2D" uid="uid://dfsl5svf4ecx1" path="res://ui/textures/Blender_logo_no_text_svg.6467997f49.png" id="tex_34"]
+[ext_resource type="Texture2D" uid="uid://b7i7bget61uny" path="res://ui/textures/GradientExtraSoft.0ba71ac29c.png" id="tex_35"]
+[ext_resource type="Texture2D" uid="uid://cw4kx1b5w5g42" path="res://ui/textures/InputFieldBackground.73ba702920.png" id="tex_36"]
+[ext_resource type="Texture2D" uid="uid://bskr5vie32pkw" path="res://ui/textures/Knob.ab3aa6628d.png" id="tex_37"]
+[ext_resource type="Texture2D" uid="uid://7xa5pmngv35x" path="res://ui/textures/ico_gear.243e5c3f1e.png" id="tex_38"]
+[ext_resource type="Texture2D" uid="uid://uqae80vixmi1" path="res://ui/textures/ico_emptyslot.4233ee7004.png" id="tex_39"]
+[ext_resource type="Texture2D" uid="uid://bn3pg3fvsrmly" path="res://ui/textures/ico_hat.9a2af2a794.png" id="tex_40"]
+[ext_resource type="Texture2D" uid="uid://us2ktgf4vuh2" path="res://ui/textures/ico_necklace.9d67823c05.png" id="tex_41"]
+[ext_resource type="Texture2D" uid="uid://dlkm56jer1uel" path="res://ui/textures/ico_breastplate.0aa3f1790b.png" id="tex_42"]
+[ext_resource type="Texture2D" uid="uid://q52wqj8yk6fn" path="res://ui/textures/ico_crotch_pants.6860bf820a.png" id="tex_43"]
+[ext_resource type="Texture2D" uid="uid://ifsijtu3pyyc" path="res://ui/textures/ico_butt.1c98c1bc42.png" id="tex_44"]
+[ext_resource type="Texture2D" uid="uid://sl7tcys075qd" path="res://ui/textures/ico_tail.ee75c2eeb8.png" id="tex_45"]
+[ext_resource type="Texture2D" uid="uid://brv41i6sp3uua" path="res://ui/textures/ico_feets.67c96a14db.png" id="tex_46"]
+[ext_resource type="Texture2D" uid="uid://ccwypex8k20us" path="res://ui/textures/RoundedRectangle.8b96248c36.png" id="tex_47"]
+[ext_resource type="Texture2D" uid="uid://u128h38uw4t1" path="res://ui/textures/loadingScreenNew.61d9bfd80a.png" id="tex_48"]
+[ext_resource type="Texture2D" uid="uid://cc2nr8b24bxse" path="res://ui/textures/Pinups_1.f52c605a77.png" id="tex_49"]
+
+[node name="Canvas___MasterCanvas" type="Node" unique_id=744462460]
+
+[node name="Canvas___MasterCanvas" type="CanvasLayer" parent="." unique_id=151430716]
+
+[node name="Canvas___MasterCanvas" type="Control" parent="Canvas___MasterCanvas" unique_id=430605061]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="View___MasterView" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas" unique_id=521322212]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="View___MainMenu" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1745671]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background1" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1713316451]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+[node name="Background2" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=2045688848]
+layout_mode = 0
+anchor_left = -0.1
+anchor_top = -0.1
+anchor_right = 1.1
+anchor_bottom = 1.1
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+[node name="Background3" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1159487307]
+layout_mode = 0
+anchor_left = -0.2
+anchor_top = -0.2
+anchor_right = 1.2
+anchor_bottom = 1.2
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1254965225]
+layout_mode = 0
+anchor_left = 0.3
+anchor_top = 0.2
+anchor_right = 1.0
+anchor_bottom = 1.2
+offset_left = -157.7
+offset_top = -92.16
+offset_right = -157.7
+offset_bottom = -92.16
+pivot_offset = Vector2(516.1, 380.16)
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+[node name="KoboldKareLogo" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1288107233]
+layout_mode = 0
+anchor_bottom = 0.35
+offset_right = 1024.0
+pivot_offset = Vector2(0, 100.8)
+texture = ExtResource("tex_5")
+expand_mode = 1
+
+[node name="LOADING" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=2094118007]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "LOADING"
+
+[node name="Panel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1650500371]
+anchors_preset = 0
+anchor_top = 0.35
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_right = 451.0
+offset_bottom = -80.0
+pivot_offset = Vector2(0, 147.2)
+
+[node name="Button___Resume" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1762489537]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -466.0
+offset_right = 210.5
+offset_bottom = -406.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Resume" unique_id=1714593679]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Resume" unique_id=2016750906]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Play"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Resume" unique_id=1126057471]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_7")
+expand_mode = 1
+
+[node name="Button___Play" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1643955165]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -404.0
+offset_right = 210.5
+offset_bottom = -344.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Play" unique_id=1398815573]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Play" unique_id=322462676]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Play"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Play" unique_id=401972022]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_8")
+expand_mode = 1
+
+[node name="Button___Save_Load" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=138004883]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -342.0
+offset_right = 210.5
+offset_bottom = -282.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Save_Load" unique_id=897257345]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Save_Load" unique_id=934643385]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Save / Load"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Save_Load" unique_id=784626037]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="Button___Multiplayer" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1387416656]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -280.0
+offset_right = 210.5
+offset_bottom = -220.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Multiplayer" unique_id=318405520]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Multiplayer" unique_id=854084428]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Multiplayer"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Multiplayer" unique_id=1350794122]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_10")
+expand_mode = 1
+
+[node name="Button___Options" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1310003286]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -218.0
+offset_right = 210.5
+offset_bottom = -158.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Options" unique_id=1669290847]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Options" unique_id=333672820]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Options"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Options" unique_id=656344186]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_11")
+expand_mode = 1
+
+[node name="Button___Mods" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1470940202]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -156.0
+offset_right = 210.5
+offset_bottom = -96.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Mods" unique_id=1858562228]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Mods" unique_id=1118238910]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Modding"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Mods" unique_id=1647015421]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_12")
+expand_mode = 1
+
+[node name="ErrorPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Mods" unique_id=1818790171]
+visible = false
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 2.0
+offset_top = -39.11
+offset_right = 543.0
+offset_bottom = 183.11
+pivot_offset = Vector2(0, 111.11)
+mouse_filter = 2
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Mods/ErrorPanel" unique_id=1171416687]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+text = "Modding requires a 64 bit compatible system! Please upgrade your operating system."
+
+[node name="Button___Credits" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=1815491400]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -94.0
+offset_right = 210.5
+offset_bottom = -34.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Credits" unique_id=694497901]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Credits" unique_id=258904851]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Credits"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Credits" unique_id=877623311]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_14")
+expand_mode = 1
+
+[node name="Button___Quit" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel" unique_id=2004211668]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 210.5
+offset_top = -32.0
+offset_right = 210.5
+offset_bottom = 28.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Quit" unique_id=100400943]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Quit" unique_id=2053323873]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Quit"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/Panel/Button___Quit" unique_id=912974059]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_15")
+expand_mode = 1
+
+[node name="VersionNumberPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu" unique_id=1356896364]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_left = 0.8
+anchor_right = 1.0
+anchor_bottom = 0.1
+offset_top = 16.0
+offset_right = -16.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="VersionNumber" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MainMenu/VersionNumberPanel" unique_id=1788982296]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+text = "v 12_2021_3_BETA
+(Beta Release)"
+
+[node name="View___MultiplayerTab" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1595425928]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+
+[node name="ServerBrowserChunk" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab" unique_id=1024597733]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 44.0
+
+[node name="LeftPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk" unique_id=585036208]
+anchors_preset = 0
+anchor_right = 0.41
+anchor_bottom = 1.0
+offset_left = 197.52
+offset_top = 5.0
+offset_right = 193.52
+offset_bottom = -3.0
+pivot_offset = Vector2(0, 222)
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel" unique_id=1852639040]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 195.52
+offset_right = 187.52
+offset_bottom = 50.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Button___Back" unique_id=2057678839]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Button___Back" unique_id=1724691109]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "BACK"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Button___Back" unique_id=867250572]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="Panel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel" unique_id=612196860]
+self_modulate = Color(0.22, 0.265, 0.319, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 100.0
+offset_right = -4.0
+offset_bottom = -4.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Buttons" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel" unique_id=1084578401]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 158.0
+pivot_offset = Vector2(187.52, 0)
+
+[node name="Button___Quick_Play" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons" unique_id=521502326]
+visible = false
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -105.48
+offset_bottom = -45.48
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Quick_Play" unique_id=197877272]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Quick_Play" unique_id=1582927362]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Quick Play"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Quick_Play" unique_id=1026816318]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_7")
+expand_mode = 1
+
+[node name="Button___Custom_Game" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons" unique_id=417976544]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 120.52
+offset_right = 817.88
+offset_bottom = 180.52
+pivot_offset = Vector2(0, 30)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Custom_Game" unique_id=1833745340]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Custom_Game" unique_id=250927992]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Create custom game"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Custom_Game" unique_id=2088672760]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_14")
+expand_mode = 1
+
+[node name="Button___Join_Private_Game" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons" unique_id=1475896055]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 188.52
+offset_right = 817.88
+offset_bottom = 248.52
+pivot_offset = Vector2(0, 30)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Join_Private_Game" unique_id=971516595]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Join_Private_Game" unique_id=1956842098]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Join Private Game
+"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Join_Private_Game" unique_id=649661387]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_17")
+expand_mode = 1
+
+[node name="Button___Create_from_Save" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons" unique_id=1419143794]
+visible = false
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 256.52
+offset_right = 398.73
+offset_bottom = 326.52
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Create_from_Save" unique_id=1267995628]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Create_from_Save" unique_id=479453922]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Create from Save"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button___Create_from_Save" unique_id=61278429]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="Header" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel" unique_id=1982680413]
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 4.0
+offset_top = 50.0
+offset_right = -4.0
+offset_bottom = 100.0
+pivot_offset = Vector2(187.52, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/LeftPanel/Header" unique_id=839602096]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -4.0
+text = "Multiplayer"
+
+[node name="RightPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk" unique_id=512906586]
+anchors_preset = 0
+anchor_left = 0.41
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+
+[node name="Scroll_View" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel" unique_id=1364358471]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -272.48
+offset_top = 150.0
+offset_right = -280.48
+offset_bottom = -4.0
+pivot_offset = Vector2(544.96, 145)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View" unique_id=1866939445]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 272.48
+offset_top = 145.0
+offset_right = 255.48
+offset_bottom = 128.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Viewport" unique_id=332300236]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 263.98
+offset_right = 263.98
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View" unique_id=95884064]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "No rooms found yet..."
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View" unique_id=237719793]
+self_modulate = Color(0.467, 0.558, 1, 0.106)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 272.48
+offset_top = -20.0
+offset_right = 255.48
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Horizontal" unique_id=1123017042]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Horizontal/Sliding_Area" unique_id=1803714019]
+self_modulate = Color(0.627, 0.893, 1, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View" unique_id=1682730468]
+self_modulate = Color(0.467, 0.558, 1, 0.106)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 145.0
+offset_bottom = 128.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Vertical" unique_id=1893491010]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=1780127836]
+self_modulate = Color(0.627, 0.893, 1, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Header" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel" unique_id=914596809]
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 4.0
+offset_top = 50.0
+offset_right = -4.0
+offset_bottom = 100.0
+pivot_offset = Vector2(272.48, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="HeaderLabel" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Header" unique_id=540420349]
+layout_mode = 0
+anchor_left = 0.2
+anchor_right = 0.8
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+text = "server browser"
+
+[node name="Header2" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel" unique_id=1233509820]
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 4.0
+offset_top = 100.0
+offset_right = -4.0
+offset_bottom = 150.0
+pivot_offset = Vector2(272.48, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Header2" unique_id=1123490309]
+layout_mode = 0
+anchor_right = 0.2
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+text = "name"
+
+[node name="Info" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/Header2" unique_id=8960857]
+layout_mode = 0
+anchor_left = 0.8
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -52.5
+offset_top = 2.0
+offset_right = -56.5
+offset_bottom = -2.0
+pivot_offset = Vector2(104.99, 23)
+text = "players"
+
+[node name="DropDownPrefab" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel" unique_id=1018711253]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = -272.48
+offset_right = -280.48
+offset_bottom = 50.0
+pivot_offset = Vector2(544.96, 0)
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab" unique_id=156007477]
+layout_mode = 0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 140.24
+offset_top = 4.0
+offset_right = 132.24
+offset_bottom = -4.0
+pivot_offset = Vector2(0, 21)
+text = "Change Region"
+
+[node name="Dropdown" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab" unique_id=1908778153]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -136.24
+offset_top = 4.0
+offset_right = -136.24
+offset_bottom = -4.0
+pivot_offset = Vector2(272.48, 21)
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="OtherLabel" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown" unique_id=1271223311]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -40.0
+offset_bottom = -6.0
+
+[node name="Arrow" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown" unique_id=1668285927]
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+texture = ExtResource("tex_20")
+expand_mode = 1
+
+[node name="Template" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown" unique_id=727084039]
+visible = false
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = 298.0
+pivot_offset = Vector2(136.24, 0)
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template" unique_id=1817320193]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 136.24
+offset_top = 150.0
+offset_right = 119.24
+offset_bottom = 150.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport" unique_id=353542068]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 32.0
+pivot_offset = Vector2(127.74, 0)
+
+[node name="Item" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content" unique_id=1729514563]
+anchors_preset = 0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -16.0
+offset_bottom = 16.0
+
+[node name="Item_Background" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item" unique_id=1764625710]
+self_modulate = Color(0.961, 0.961, 0.961, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Item_Checkmark" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item" unique_id=242127082]
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -15.0
+offset_right = 30.0
+offset_bottom = 15.0
+texture = ExtResource("tex_21")
+expand_mode = 1
+
+[node name="Item_Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item" unique_id=308403741]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = 2.0
+offset_right = -10.0
+offset_bottom = -1.0
+text = "Option A"
+
+[node name="Scrollbar" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template" unique_id=1585969313]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 150.0
+offset_bottom = 150.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Scrollbar" unique_id=1489404577]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Scrollbar/Sliding_Area" unique_id=1626456675]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Modding" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=227210335]
+visible = false
+self_modulate = Color(0.189, 0.189, 0.189, 0.969)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Scroll_View" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding" unique_id=980655929]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -432.0
+offset_top = 50.0
+offset_right = -512.0
+pivot_offset = Vector2(864, 223)
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View" unique_id=979004625]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 432.0
+offset_top = 223.0
+offset_right = 415.0
+offset_bottom = 206.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport" unique_id=163489326]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport" unique_id=470449330]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 423.5
+offset_top = 214.5
+offset_right = 423.5
+offset_bottom = -594.5
+
+[node name="SpecialButtons__1_" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content" unique_id=816239933]
+anchors_preset = 0
+offset_top = -64.0
+offset_right = 1343.82
+offset_bottom = -14.0
+
+[node name="Button___Save_Mod_Configuration" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons__1_" unique_id=510654459]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_right = 1343.82
+offset_bottom = 50.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons__1_/Button___Save_Mod_Configuration" unique_id=1223118466]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons__1_/Button___Save_Mod_Configuration" unique_id=865834996]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Save"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons__1_/Button___Save_Mod_Configuration" unique_id=2086195146]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="SpecialButtons" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content" unique_id=1323659271]
+anchors_preset = 0
+offset_top = -10.0
+offset_right = 1343.82
+offset_bottom = 40.0
+
+[node name="Button___Enable_mods" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons" unique_id=534848937]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_right = 669.91
+offset_bottom = 50.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Enable_mods" unique_id=1776345479]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Enable_mods" unique_id=1679146642]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Enable all mods"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Enable_mods" unique_id=794913519]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_22")
+expand_mode = 1
+
+[node name="Button___Disable_mods" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons" unique_id=508653816]
+self_modulate = Color(1, 0.467, 0.554, 0.937)
+layout_mode = 0
+offset_left = 673.91
+offset_right = 1343.82
+offset_bottom = 50.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Disable_mods" unique_id=1957228807]
+self_modulate = Color(1, 0.467, 0.554, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Disable_mods" unique_id=1397460972]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Disable All Mods"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport/Content/SpecialButtons/Button___Disable_mods" unique_id=1330068029]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_23")
+expand_mode = 1
+
+[node name="No_mods_found" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Viewport" unique_id=1791927767]
+layout_mode = 0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -121.95
+offset_bottom = 138.95
+text = "No mods found! Subscribe to mods on the Steam Workshop, or install them directly into {0}."
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View" unique_id=1027965288]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 432.0
+offset_top = -20.0
+offset_right = 415.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Scrollbar_Horizontal" unique_id=2032312563]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Scrollbar_Horizontal/Sliding_Area" unique_id=1908443845]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View" unique_id=138997951]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 223.0
+offset_bottom = 206.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Scrollbar_Vertical" unique_id=524789218]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=1791048189]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="HeaderPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding" unique_id=867347591]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 50.0
+pivot_offset = Vector2(472, 0)
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel" unique_id=1052476054]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_right = 256.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel/Button___Back" unique_id=74891282]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel/Button___Back" unique_id=101060922]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "BACK"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel/Button___Back" unique_id=647839252]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="ModdingPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel" unique_id=1438499304]
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 256.0
+offset_top = -25.0
+offset_bottom = -25.0
+pivot_offset = Vector2(344, 50)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="HeaderLabel" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Modding/HeaderPanel/ModdingPanel" unique_id=1255562197]
+layout_mode = 0
+anchor_left = 0.2
+anchor_right = 0.8
+anchor_bottom = 1.0
+offset_bottom = -8.0
+text = "Modding"
+
+[node name="View___Options" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=2137979605]
+visible = false
+self_modulate = Color(0.122, 0.533, 0.788, 1)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+
+[node name="Header" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options" unique_id=436828422]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 50.0
+pivot_offset = Vector2(472, 0)
+
+[node name="HeaderPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header" unique_id=1160510875]
+self_modulate = Color(0.466, 0.481, 0.858, 1)
+layout_mode = 0
+anchor_left = 0.25
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 25.0
+offset_bottom = 25.0
+pivot_offset = Vector2(354, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header/HeaderPanel" unique_id=366129486]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Options"
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header" unique_id=1781099911]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_left = 118.0
+offset_right = 118.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header/Button___Back" unique_id=1509448173]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header/Button___Back" unique_id=581956280]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "BACK"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Header/Button___Back" unique_id=617148378]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="Body" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options" unique_id=424710087]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 50.0
+
+[node name="ButtonPanelBG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body" unique_id=1254478290]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_left = 118.0
+offset_right = 118.0
+pivot_offset = Vector2(0, 223)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="ButtonPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body" unique_id=1895218337]
+anchors_preset = 0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_left = 118.0
+offset_right = 118.0
+offset_bottom = -100.0
+pivot_offset = Vector2(0, 173)
+
+[node name="Button___Gameplay" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=240754530]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 68.0
+offset_right = 426.96
+offset_bottom = 138.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Gameplay" unique_id=816905970]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Gameplay" unique_id=709484535]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Gameplay"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Gameplay" unique_id=1416852981]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_24")
+expand_mode = 1
+
+[node name="Button___Controls" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=2146414064]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 146.0
+offset_right = 426.96
+offset_bottom = 216.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Controls" unique_id=676226544]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Controls" unique_id=2098433962]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Controls >"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Controls" unique_id=304639593]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_25")
+expand_mode = 1
+
+[node name="Button___Audio" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=404625730]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 224.0
+offset_right = 426.96
+offset_bottom = 294.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Audio" unique_id=199651436]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Audio" unique_id=1452658974]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Audio >"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Audio" unique_id=1849614488]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_26")
+expand_mode = 1
+
+[node name="Button___Graphics" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=389256358]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 302.0
+offset_right = 426.96
+offset_bottom = 372.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Graphics" unique_id=1987724565]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Graphics" unique_id=512229777]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Graphics >"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Graphics" unique_id=1310961645]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_27")
+expand_mode = 1
+
+[node name="Button___Analytics" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=427581787]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 380.0
+offset_right = 426.96
+offset_bottom = 450.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Analytics" unique_id=304868642]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Analytics" unique_id=775200214]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Analytics >"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Analytics" unique_id=681699023]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_8")
+expand_mode = 1
+
+[node name="Button___Multiplayer" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel" unique_id=1177662683]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+offset_top = 458.0
+offset_right = 426.96
+offset_bottom = 528.0
+pivot_offset = Vector2(0, 35)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Multiplayer" unique_id=865004898]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Multiplayer" unique_id=1446031967]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Kobold >"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/ButtonPanel/Button___Multiplayer" unique_id=470634727]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_28")
+expand_mode = 1
+
+[node name="Save_Changes" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body" unique_id=86002319]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_left = 126.0
+offset_top = -78.0
+offset_right = 110.0
+offset_bottom = -8.0
+pivot_offset = Vector2(0, 70)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Save_Changes" unique_id=717239108]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Save_Changes" unique_id=1484656501]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Save"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Save_Changes" unique_id=433914127]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="Panel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body" unique_id=1684147108]
+self_modulate = Color(0.075, 0.075, 0.075, 0.392)
+layout_mode = 0
+anchor_left = 0.25
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="View___Gameplay" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=608310438]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay" unique_id=727599482]
+self_modulate = Color(0.528, 0.584, 0.896, 0.988)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay" unique_id=1146666121]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.5
+offset_right = -8.5
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Viewport" unique_id=1794479852]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 337.5
+offset_top = 215.0
+offset_right = 337.5
+offset_bottom = -599.0
+
+[node name="Button" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Viewport/Content" unique_id=1454912324]
+visible = false
+layout_mode = 0
+offset_left = -514.0
+offset_top = 317.0
+offset_right = 1189.0
+offset_bottom = 388.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Viewport/Content/Button" unique_id=501474749]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Viewport/Content/Button" unique_id=544258556]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Reset to defaults"
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay" unique_id=2143293298]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Scrollbar_Horizontal" unique_id=1921868313]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Scrollbar_Horizontal/Sliding_Area" unique_id=1640495801]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay" unique_id=976939339]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Scrollbar_Vertical" unique_id=1242453825]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Gameplay/Scrollbar_Vertical/Sliding_Area" unique_id=701584093]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Controls" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=225646676]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls" unique_id=839872053]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = 215.0
+offset_right = 329.0
+offset_bottom = 198.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Viewport" unique_id=840710983]
+self_modulate = Color(0.528, 0.584, 0.896, 0.988)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Viewport" unique_id=230146815]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 200.0
+pivot_offset = Vector2(337.5, 0)
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls" unique_id=891270040]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Scrollbar_Horizontal" unique_id=1129458169]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Scrollbar_Horizontal/Sliding_Area" unique_id=919840278]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls" unique_id=691592712]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Scrollbar_Vertical" unique_id=1234901454]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Controls/Scrollbar_Vertical/Sliding_Area" unique_id=182799162]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Audio" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=2103838427]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio" unique_id=1838163487]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = 215.0
+offset_right = 329.0
+offset_bottom = 198.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Viewport" unique_id=977886523]
+self_modulate = Color(0.528, 0.584, 0.896, 0.988)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Viewport" unique_id=1419044426]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 337.5
+offset_right = 337.5
+offset_bottom = 271.0
+
+[node name="Button" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Viewport/Content" unique_id=58044175]
+layout_mode = 0
+offset_left = 63.7
+offset_top = 654.5
+offset_right = 611.3
+offset_bottom = 725.5
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Viewport/Content/Button" unique_id=891742194]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Viewport/Content/Button" unique_id=978270725]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+text = "Reset to defaults"
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio" unique_id=375867100]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Scrollbar_Horizontal" unique_id=1932178868]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Scrollbar_Horizontal/Sliding_Area" unique_id=2063269165]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio" unique_id=1928165723]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Scrollbar_Vertical" unique_id=608264336]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Audio/Scrollbar_Vertical/Sliding_Area" unique_id=2093441500]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Graphics" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=169978872]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics" unique_id=537763562]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = 215.0
+offset_right = 329.0
+offset_bottom = 198.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Viewport" unique_id=575439531]
+self_modulate = Color(0.528, 0.584, 0.896, 0.988)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Viewport" unique_id=121190311]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 337.5
+offset_right = 337.5
+offset_bottom = 201.0
+
+[node name="Button" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Viewport/Content" unique_id=1277174747]
+layout_mode = 0
+offset_left = -362.36
+offset_top = 654.5
+offset_right = 1037.36
+offset_bottom = 725.5
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Viewport/Content/Button" unique_id=1441787787]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Viewport/Content/Button" unique_id=1909242284]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+text = "Reset to defaults"
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics" unique_id=1365689972]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Scrollbar_Horizontal" unique_id=359654871]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Scrollbar_Horizontal/Sliding_Area" unique_id=636193723]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics" unique_id=856500022]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Scrollbar_Vertical" unique_id=2014246065]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Graphics/Scrollbar_Vertical/Sliding_Area" unique_id=1485110190]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Analytics" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=426611670]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics" unique_id=685303241]
+self_modulate = Color(0.528, 0.584, 0.896, 0.988)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics" unique_id=1236531939]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = 215.0
+offset_right = 329.0
+offset_bottom = 198.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Viewport" unique_id=683798882]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 337.5
+offset_right = 337.5
+offset_bottom = 300.0
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Viewport/Content" unique_id=1100135803]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 30.0
+offset_top = 88.5
+offset_right = -30.0
+offset_bottom = 288.5
+pivot_offset = Vector2(307.5, 0)
+text = "KoboldKare sends anonymous analytic data in order to make the game better! If you want to prevent this, click on the button below (It will open an internet browser)."
+
+[node name="DataPrivacyButton" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Viewport/Content" unique_id=1835231588]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 349.0
+offset_right = 200.0
+offset_bottom = 449.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Text" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Viewport/Content/DataPrivacyButton" unique_id=765369409]
+layout_mode = 0
+anchor_right = 0.85
+anchor_bottom = 1.0
+offset_left = 176.0
+offset_right = 170.0
+pivot_offset = Vector2(0, 50)
+text = "Open Data Privacy Page"
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Viewport/Content/DataPrivacyButton" unique_id=1701026824]
+self_modulate = Color(0.196, 0.196, 0.196, 1)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -58.0
+offset_top = -25.0
+offset_right = -8.0
+offset_bottom = 25.0
+pivot_offset = Vector2(50, 25)
+texture = ExtResource("tex_30")
+expand_mode = 1
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics" unique_id=1903374293]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Scrollbar_Horizontal" unique_id=1166823478]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Scrollbar_Horizontal/Sliding_Area" unique_id=1698291020]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics" unique_id=334764315]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Scrollbar_Vertical" unique_id=1199110936]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Analytics/Scrollbar_Vertical/Sliding_Area" unique_id=416477394]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Multiplayer" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel" unique_id=646635975]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Scroll_View" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer" unique_id=1877785245]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -346.0
+offset_right = -346.0
+pivot_offset = Vector2(692, 215)
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View" unique_id=385184386]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = 215.0
+offset_right = 329.0
+offset_bottom = 198.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Viewport" unique_id=941608864]
+self_modulate = Color(0.25, 0.308, 0.594, 0.227)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Viewport" unique_id=1371276766]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 337.5
+offset_top = 206.5
+offset_right = 337.5
+offset_bottom = -208.18
+
+[node name="Button" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Viewport/Content" unique_id=1945442482]
+layout_mode = 0
+offset_top = 102.0
+offset_right = 1439.72
+offset_bottom = 173.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Viewport/Content/Button" unique_id=806751494]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Viewport/Content/Button" unique_id=689609043]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Reset to defaults"
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View" unique_id=886373341]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 346.0
+offset_top = -20.0
+offset_right = 329.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Scrollbar_Horizontal" unique_id=1421790426]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Scrollbar_Horizontal/Sliding_Area" unique_id=961626642]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View" unique_id=1462524302]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 215.0
+offset_bottom = 198.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Scrollbar_Vertical" unique_id=1316923312]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Options/Body/Panel/View___Multiplayer/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=1067653317]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="View___Credits" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1654596058]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background1" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=1325724714]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+[node name="Background2" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=724652523]
+layout_mode = 0
+anchor_left = -0.1
+anchor_top = -0.1
+anchor_right = 1.1
+anchor_bottom = 1.1
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+[node name="Background3" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=397592735]
+layout_mode = 0
+anchor_left = -0.2
+anchor_top = -0.2
+anchor_right = 1.2
+anchor_bottom = 1.2
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+[node name="Credits" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=950176421]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -750.0
+offset_top = 673.0
+offset_right = 750.0
+offset_bottom = 6014.0
+pivot_offset = Vector2(750, 0)
+
+[node name="BackGround" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=659377927]
+self_modulate = Color(0, 0, 0, 0.929)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MajorContributors" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=1609502821]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = -0.3
+offset_bottom = 58.3
+text = "<align=\"center\">KoboldKare
+An open-source, DRM free game.
+"
+
+[node name="Role" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/MajorContributors" unique_id=594100628]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = 30.0
+offset_bottom = 512.09
+pivot_offset = Vector2(187.5, 0)
+text = "Creator:
+Programming assistance:
+Technical Artist:
+Writer:
+Musician/Artist:
+Technical Artist:
+Technical Artist:
+Sheep Voice:
+Possum Voice:
+"
+
+[node name="Name" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/MajorContributors" unique_id=1990011034]
+layout_mode = 0
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_top = 30.0
+offset_bottom = 512.09
+pivot_offset = Vector2(187.5, 0)
+text = "Naelstrof
+Raliv
+Firgof
+Kious
+1029Chris
+Zarniwoop
+Kandi
+Gruff
+CoffeeSoda"
+
+[node name="Drawings__1_" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/MajorContributors" unique_id=208246069]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 30.1
+offset_bottom = 512.19
+pivot_offset = Vector2(375, 0)
+texture = ExtResource("tex_31")
+expand_mode = 1
+
+[node name="Attributions" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=1861282679]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 621.3
+offset_bottom = 671.3
+text = "Attributions"
+
+[node name="AssetName" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Attributions" unique_id=1922960154]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "Vore Day 2020 Soundpack
+Bomb Model
+Fat Blendshape
+Kobold Art 1
+Kobold Art 2
+Old House
+bleep
+heater 1
+neck crack pure
+city traffic 2
+bubbling01
+frisbee hitting lampost
+wind blowing in the bush on the top of kitt peak mountain
+walking in long grass
+footsteps in snow
+heavy impact plastic
+small rocks in a creek
+spooky ambience
+glass24
+clang2
+glass footstep 1
+match sizzle 03
+rain and thunder 4
+body falling down
+boiling geothermal mud
+leather rubbing foley sound
+ambience cave 00
+leather bag drop
+brick on soil
+machine3
+circular saw
+schritte bootsteppich
+slap wood smack body
+ping
+ambience wind chimes a
+splat
+water draining
+human steps wood1
+goresplat
+brick dropped on other bricks
+slime 24
+metal bar
+footsteps on concrete
+ambience spooky forest
+wood crate destory 2"
+
+[node name="User" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Attributions" unique_id=1146000968]
+layout_mode = 0
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "Jeschke
+Gizdormi
+Dr. 0range
+Jack
+BigCozyOrca
+Phoneme
+ls
+stinkhorn
+halleck
+inchadney
+mattj99
+nathan_lomeli
+felix blume
+leafs67
+mallement
+maxdemianagl
+hitrison
+ecfike
+craxic
+everheat
+yoyodaman234
+squareal
+flathill
+launemax
+sdlx
+allanz10d
+littlerobotsoundfactory
+gneube
+deleted user 2104797
+lupalenzuela
+garmonbozia2
+hannagreen
+sonicmariobrotha
+edsward
+inspectorj
+gprosser
+coltures
+lamamakesmusic
+thefitzyg
+jackthemurray
+archos
+stevenmaertens
+florianreichelt
+marchon11
+bertsz"
+
+[node name="AssetName__1_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Attributions" unique_id=1254555964]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.75
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "rain
+metal impact 1
+retail scanner
+shower bath bucket being dragged
+leather craft
+melon chop take
+dropping plastic brick in grit1
+metal clong
+footsteps on metal platform wearing brogues 
+leather bag cloth movement 1
+wooden box breaking sound effects
+autumn forest wind
+coins
+footsteps 6 dirt shoe
+birds singing 03
+impact wood 1 small box
+wood sliding various objects
+land3
+buzzer
+fun explosion02
+vegetation sunflower 03
+vegetation tree branch 10
+vegetation tree branch 10 snowy
+vegetation tree branch 14
+pop 7
+squish 5
+plunger pop
+slime
+Jello Squish
+Spaghetti Jello Combo Splats
+Sloshing Waterbottle
+slime movement
+slime jelly gross
+shiny object
+cheer
+medium crowd cheering 01
+cheer
+chicken meat slime
+city traffic
+newspaper 5
+release air pffft
+eerie prelude
+crumpling paper
+paper slide
+pour splash metal bucket water
+rustling paper"
+
+[node name="User__1_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Attributions" unique_id=1244018458]
+layout_mode = 0
+anchor_left = 0.75
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "idomusics
+sophia c
+beetlemuse
+yetcop
+eminyildirim
+gagglepod
+f m audio
+nachtmahrtv
+f m audio
+jarhead123
+gronnie
+akacie
+forrisday
+monte32
+dcpoke
+sheyvan
+lamamakesmusic
+paladinzz
+cj ascoli
+newagesoup
+Paramecij
+Paramecij
+Paramecij
+Paramecij
+sunnysidesound
+sforsman
+ralph.whitehead
+qubodup
+Fugeni
+saturdaysoundguy
+Razzvio
+stephensaldanha
+eminyildirim
+sonically sound
+acclivity
+misjoc
+jayfrosting
+qubodup
+inchadney
+waterboy920
+reg7783
+bowmans last words
+owlstorm
+semccab
+johnsonbrandediting
+keweldog"
+
+[node name="Special_Thanks" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=988348713]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 1646.0
+offset_bottom = 1696.0
+text = "Special Thanks (Y'all made this possible!!)"
+
+[node name="UsersOne" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=1721484004]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "_GGMONEY_
+-.mental.-
+-Orekii
+21ELECTRIC12
+420 Bard Master
+5peedninja
+AAAAAsh
+Aaron Cardarelli
+Aaron Gahr
+Abbadon
+abfal
+absolute degenerate
+Ace Das Minge
+Aceed
+AceWingJack
+Acey
+Achim Steeger
+Adrian D Foxx
+Aeolus
+aj
+Akira Momoto
+Aldrich
+Alec Beckman
+Alfie Wright
+AllOrNothing21
+alpine456
+Alternate
+Altharch
+ALuckyPegasus
+Alukawolf1
+Alyx Gray-Winter
+Ambulance
+Amonder
+Amoona
+AMprime
+Andreas Zeisberg
+Andrekilns
+Andrew Christian Curtin
+Andrew Hill
+Andrew K
+Angel Alvarez
+AngriestBirdGod
+Anitmoxxie
+Anon
+Anon A Anon
+anonymous
+anonymous fox
+anonymous-vo
+Ant
+Anthony Sanchez
+Antipode
+AntlerWeasel
+antonio kontos
+apollyon
+AquaFresh
+Arbinator
+Archimedes
+Arctic Husk
+Arcura
+Arcus Requiem
+Arikazei
+Arokh Takakura
+Articus Data
+Artis “Perscrip“ Kital
+Arty119
+Arvenier
+Ashaggyshoggoth
+Ashbreeze
+Asrael Kuroritas
+AssumedPseudonym
+Atlas Tech
+Aurastyz
+Austin Lewis
+Austin mills
+Ava
+Avexi
+Avix Valen
+awasd wasda
+AxLL
+Axolotl 1010
+Ayden Melton
+azzi draggy
+B7AD3W0LF
+Baaliam
+BaarLun
+Bacon Senpai
+BagelMan
+Bananaman
+BASITHEFATCAT
+bassman97
+Battlebird
+Bazzal
+Bel0svet
+Benschii
+Bert DeBear
+Big Jazz
+Billy Manning
+BioPulse
+Bitch Dickington
+Black Cat Studios
+Blacksmish88
+Blankity Blank
+BlazingDragon
+BlemishedHalo
+BlertZ
+blin blin blin
+BlooberryKrunch
+Blue
+Blue Fox
+Blue Kobold
+BlueChibi
+Bob COnstructor
+Bob Rosack
+bobby
+Böhme Marco
+boi boi
+Bomberboy 1200
+Boogeestro
+Boosted Yasuo
+BorealHaze
+Boringhouse
+Bork Friendsen
+bourke francis
+Brad Weiers
+bradley feckner
+Braeden Roman
+Brandon Leary
+Brendon
+Brenn_the_Otter
+brennen dehart"
+
+[node name="UsersTwo" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=2125162566]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "Brian Austin Davis
+Bruh
+Bruh moment
+Brute666
+Bryan Christian
+Bubble Vee
+Bubbles
+bubby
+BunnBoi
+bylatbot
+Caige Mathern
+Candycancan
+Cantspehl
+Captain
+Casaria
+CaseyXW
+Catwarlord
+Cave Johnson
+CeerFox
+ChaosContrl
+ChaoticSerpentX
+Chardizard
+Charles McLean
+Charles Wickin
+Charlie Rust
+Charmie boy
+Chaz Cartwright
+Cheesecake Dragon
+CheesyCheese
+Chef Umaril
+Chem_Inventory
+ChGu
+chrapacz2000
+christian
+Christian Niedbala
+Christian Steadman
+Christian Thomsen
+Christoffer Skarsgård
+Christopher Davis
+Christopher L Lasher
+Christopher Maikisch
+Christopher S Cascaden
+Chroma Abyssal
+Chrysawis
+clockworkmonkey
+Clorse
+Cloudbird
+Cobalt
+coen j dalton
+Coffee Bean the Husky
+Cole Walker
+Confib
+Conker
+Connor Jones
+Connor Tibbs
+conquistador
+Constantine Lesovoy
+Contra
+coon26
+Cosmic Doggo
+Cosmo
+Crashbomber
+Creatureofdoom9
+CrimsonDecoded
+cwwdog
+cyrus
+D3rp Joker
+D3RPGAM3
+D4zzz SDFASF
+Dababy Letgo
+DabbyDabbington
+Daedric Knight
+Dallas
+Damascus Steele
+Damian
+Damian
+DamonTeli
+Dan Stránsky
+Danahi Blue
+Dane
+Daniel Smadja
+Danight
+DaniGL 's
+Danila Kaschenko
+DANK HANK
+Darastrix Ixen
+Dark Fawkes
+Dark Shasion
+Dark Voyager
+DarkBloodWing
+DarkDemonDragon
+Darklightning780x
+DarkSpaceL0rd
+Darren Chieng
+Dart
+DauntlessBun
+DaveBlack
+David Mcintyre
+david55
+Davidsch
+Davis Starnes
+DawnofRoxas
+dayton
+dazedpilot
+DcMutch
+Deadline
+Deadman2112
+dEMON
+Demon VxV
+Derpernaut
+derpinder77
+Derpyidiot
+DESTROYAH #
+devonmaxwell
+Dexter Gilmore
+Diacosigon
+Diane Blaisdell
+Didrik Ødegård
+DieselKraft
+dingus
+Dink Dankish
+dioblo190
+Diskthree
+Dismantled Rook
+Dj_dflint
+dman4859
+Doc Hodgins
+Doctor Cthulhu
+dominusvenatus
+Don Remington"
+
+[node name="UsersThree" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=625571381]
+layout_mode = 0
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "Dongly12
+Donovan
+donut
+Doomed
+Doomedpanda
+Doomrior
+Dorathran
+Doubt.MAX
+Dr. Hans Woofington
+Drago Rex
+dragon0gandal
+DragonKing
+Dragonmaster
+DragonsAreAwesome112
+Dragonwolf4life
+DragoonEmpress
+Dragoterra
+Drakaar
+Drake LEDRAGON fan
+Drake Vanders
+Draken Stark
+DrakonusDRGN
+Drangonzic
+Dravus Airwing
+Dreamweaver357
+DRZOMBI3
+dscvb
+dssg fdsg
+Dusk Hellhound
+Dustin
+DutchJudgement
+DV Shadow
+Dylan Kingery
+Dyrin Bard
+E Martinez
+EAZ!3 !
+Ebony Fullbuster
+EEEEEp
+Egg
+Ehanu Rehu
+Elliott Isham
+ElsricklE
+EnderTheProtogen
+enen
+EnvToxic
+Eric Siau Len Lik
+Erk Richards
+ERM
+EstenLyrics
+Ethan Lane
+Etoh_
+Excelladour
+Fang
+Fat Cat 911
+Fatdog1113789
+FattassRaccoon
+Femage
+feod0r
+Ferren
+Fexer
+Fighters
+fireheart 50
+Firewall 5176
+FiveDoZ
+flaskrye
+Flix
+flixelp
+Floppy Moth
+FluffyWolfWolf
+Fox Starwing
+Foxy
+Fracks
+Fram3dW0rk3
+Frank Jetta
+Free
+FreedomFighterGunboy
+FreshKat
+Fritz Seckel
+friuns
+full metalMEDIC
+Funnyman2214
+Furow
+furryous
+Fussan
+FutaSauce
+FuzzylumpsOfjoy
+G4ES
+Gage
+Gamerling
+Garrett Caricchio
+GD4
+Geo
+Geo Bane
+Gerald Smart
+gh0st201208
+Gilded_Wolf
+Gimmji
+Girma
+Gita
+Glitterbag
+Gobster
+Goldensprinkles
+GooldenBootleg
+Gorbashsan
+Gorm
+govt man
+Grandsoulis
+GRAVE
+Graywalker79
+GreedyTexan
+Greg D
+Greyheart287
+Griff
+Grig Fomichel
+Grim Reaper Yinglet
+Grottoo
+Grython
+guillaume hardy
+Guldomir
+Gunnar Burkhardt
+gwyn
+hagies havil
+haicat
+HapplyMadder
+Harlem
+harry piepmeyer
+Hawk Winters
+Hectordav
+Heneh
+Henrik Madsen"
+
+[node name="UsersFour" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=599224634]
+layout_mode = 0
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "Hexxy Kicchi
+Hikaru895
+hippie21
+Horváth Ádám
+Hubull King
+HUL
+Hunter
+HyperionDragon
+HypnoToadTrance
+I Fredric I
+Iain curley
+ICA-Micke
+Icce54391
+Icycold84
+Ilikechikkin virtigo
+illtoofill
+ImmortanDan
+ImOnlyHereForTheAds
+Impostor Penguin
+Incognito
+IntegratedPineapple
+Intigracy
+Irish
+Isaac Wadle
+Isaiah Herd
+Isaiah Wilson
+Itme
+ITS TOOL TIME
+ItsEmerson
+izah doesthings
+J
+J8D
+Jack
+Jack Silver
+JackieBoy565
+Jackoshack
+jackthegamr
+Jadrian Anderson
+Jake Hoch
+Jam
+james
+James Wireman
+James Woodall
+Jamie
+Jane Plane
+Janicki
+Jarrett Patterson
+Jasafarid Steele
+jason masters
+Javien
+jcr
+Jeffrey
+Jeremy Jimenez
+Jermaine Atkins
+Jesse de Klein
+Jezithyr
+jhonnyrun
+Jibbles
+Jibriil
+JMAN
+Joanne Dragon
+Joe
+Johannes Adaszak
+John
+John  Ōkami
+john dyllan
+john farmer
+John Kurilo
+john smith
+John Smith
+Johnathan
+Johnny Bronze Kneecap
+Joshua
+Joshua Wilson Shatto
+Joso Shark
+JTile
+Jufy
+Juice Rat
+Julian xxx
+Jusco
+Justin Fitzgerald
+Jye
+Jyroscopic360
+Jys Cah
+ka
+Kage Jason
+Kai!
+Kakaro
+Kane Raja
+Karen
+Kasiir
+Kat Szer
+Kawika Devlin Hauck
+Kay Array
+Kazin
+Keeran Ikatako
+Keeveontdmsmg4
+Kelly Johnson
+Kerenga
+Kerstine
+Kevvy-D
+KickRAzz .
+Killertrain 537
+kilon
+King
+Kingsparrow 119
+Kip
+KitKat
+KleptoKobold
+Klostein
+knerf999
+Knight7
+Kordain
+Kovak
+Kreen_Da_Bold
+Kris
+Kronglo
+krothotkin
+Krudtninjaen
+Kryonic
+Kuro-kyubi
+Kyle Anteau
+Kyle Dickinson (8-bitspider)
+Kyuu
+L Leslie
+Lachlan
+Ladripper
+Lance Moe Lentz
+Lanix
+Lapsio"
+
+[node name="UsersFive" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=694315758]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.75
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "Lara
+Lastcookie
+Lavos
+Lawrence Dwyer
+Lee Riley
+lefuzz
+Legeden
+Legend Ochoa
+Leggplant
+Leo Pepardu
+Leo Reini
+Leona Solonas
+LeSquirrel
+Lethal Cat
+Lewd Senpai
+Lex Vasili
+Lexikot Dr__Chaos
+lexor
+Lhasa (SM00R)
+Liam Bridge
+Lincoln Syphen
+Livid Canadian
+Lizardry101
+Locolimo
+loneraptor
+LoneWolf96
+Lopata
+Lorcho
+Lord_Ocean
+lordsmite1
+lttle_eclipse
+Lucian Silverpaw
+Lucifer Misanthropia
+Lucky Cobra
+Luckylad7
+Lukas Musiol
+Luna Zarus
+Lunar Abyss
+LuxIsBored
+Lynx
+LynxSoldier
+Madison Tracs
+Madness
+Mads
+Magicaltoast
+MAJ104
+makato
+malguin
+Man Behind the Ink
+Marceline Bell
+Marcus Hille
+Marcus Vasbinder
+Mark
+Mark
+Markus Flinch
+Marlo Johnson
+Martyarty236
+Marxis
+Mason Shaffer
+Masterfungi Z
+Mathieu Chevreux
+Matias Ogaz
+Matrix
+Matthew Davis
+Matthew Kile
+Matthew Lawes
+Matthias Ender
+Mattie FuzzButts
+Maxime Laramée
+maximilian
+Maximilian Bender
+Maximillian Branch
+Maxomatosis
+meanmetal
+Mecha Zoroark
+MediocreMerits
+MediSeahorse
+MeekaTheFluffButt
+Meinya
+meralot
+Merithos
+meshmiso
+Metalshark94
+Mewchild
+Mewsh
+MFRoyal
+Michael
+Michael D
+michael mitchell
+MICHAEL T NUNN
+mickxion
+Mike
+Mike Mortensen
+Mirey
+mirjirj
+missingno3567
+Mithane
+mogeko
+Mohammed Qureini
+Money Man
+MoneyMan
+Monstervt
+Moodfluff
+Mord
+Moresmallerbear
+Morgan J Heacock
+MossyWolf
+Mothboi
+Mr von Twistern
+Mr. Impso
+Mr.Pix
+MrBanana
+MrBoom
+MrCrazy
+MrDooterDX
+MrM&M
+MumZilla
+Musical Peace
+MW2366
+Mycah Miazu
+Mylie Umbre
+MysteryMinx
+Nakidori Sanrei
+Name
+Namel909
+Naracor
+Nathaniel Spirit
+NaughtyVrehis
+Nekit A
+Nekonishin"
+
+[node name="UsersSix" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=873289291]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.75
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 514.0
+pivot_offset = Vector2(187.5, 0)
+text = "Nemesis N Nio
+NeonStorm
+Neptune
+nerdy dragons
+Neveah Ookami
+Nicholas Grayson
+Nicholas Kownacki
+Nick
+nicolas ristorto
+Nicotivik
+Nieroh
+Nightmare Shield
+Niklas Tougaard
+Nilmur
+Nilopox
+Nipple Ghost
+NITRO89
+NitroToxico
+noblewall2019
+Nomris
+Norse_behemoth
+Northan
+Not a Mimic
+NotTheZorro
+Nova
+NovaBoneZ
+NRS97
+Nstrate
+Ntut Bolt
+Nuet
+Nuggets109
+Null10106
+NxPaqu
+Nyght Song
+Oathinen The Fat Drake
+odin
+oefmm dfkmrm
+offsidespoon
+OidaFux
+omeg
+Omega null
+Omnyx
+Oracle
+orugvay
+OtterlySam
+OtterPandamonium
+OutCognito
+Oysto.
+Oz Skygarm
+panda king
+Papa Girthquake
+Papa_Spank
+Partran
+Paws n' Claws
+Payton Bryce Murray
+Peacetaker
+peekiepeeks 2
+Peent
+Penguinking95
+Pepper Minigun
+Perrin Sarek
+Photo-Boi
+Pink Bobob?
+Plague_Doctor132
+plsnotakeusername
+PolarInnitiate
+Poshkip
+powerskill
+Primeratigres
+Protogen Chaos Mori
+PuffsFurnace
+Pusspuss
+Pyreaus
+QueenArceus
+Quintree
+Qunoxts Aqua
+Rad Proton
+Radar Fire
+Raeal AD
+Ralek
+Rality Sparks
+Raliv Dev
+Ranger6
+Rave-Shark
+Raventus
+Raxsus
+ray h
+RE Search
+reapergt
+Redhunter337
+RedLine
+Regrese
+Reitoshi
+RekoHunter
+renawolf
+Rendragon
+Renthur
+Republic Of Dragons
+resident3568
+Respite
+Restaven
+Revenuk
+Rex
+Reznos
+Ribbon
+Richard Brannan
+Richard Pryor
+Roadkill
+Roaming_Guardian
+Robert Bolton
+Robert R Deese
+Rocky
+Rodolfo
+Roger Wilco
+rokoutbuster
+Rookie
+RowZilla 42
+Royal Scientists
+royLT
+Ruffleneck
+Run away kolbold
+RustyRotation
+Ryagon
+Ryan
+Ryan
+Ryan Hamilton
+RYU GAAAN
+Safii
+Salya Kaban
+sam"
+
+[node name="UserSeven" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=311678402]
+layout_mode = 0
+anchor_left = 0.75
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "Samuel Goodman
+SamuelTheThrower
+Saryx
+Saturn
+Saturn Bro Time
+Sausage
+ScalyPractitioner
+Scarlet
+ScarletSound
+Scoofs
+Scrimbly knit
+Sds7
+Sean
+Sean Cross
+Sebastian Turner
+Seiji Brightscale
+SemisPyre
+Sen
+SexJuice
+Shabakachaun
+Shadic Ebonwood
+Shadow Tiger
+Shadowdude_3
+ShadowTheFelkin
+Shadowumbra55
+Shark32456 32456
+ShastaKovich
+Sheridan Carney
+Shevan Schwarzschuppe
+Shie Morder
+Shining_Darkness
+Shmu
+Shrick
+shrubbery kitten
+Simon Thestrup Jensen
+Simon-Olivier Brisson
+SineWav3
+SirDandy
+Sirth Dakir
+Skeeaava
+Skelly Karmic
+Ski35
+Skratta Draegona
+skrewy luie
+Skyican
+Skylar Duncil
+Skys
+Slapstick
+Slashu Zaam
+Slikfiji
+Slinko
+SlothTheJanitor
+Smug_bug
+SnazzyOtter
+snekislewd
+Soban
+Soldierdarkops
+Solges Dragnes
+solo6488
+Solus Atheon
+Some Otter
+someone notfunny
+Sondy R
+soupguytheboopguy
+spaceexplorer
+SpaceStrider
+Spagoot my Toot
+Sparman 117
+SPES
+Spex
+Sporefox
+Spunky
+squawksquark
+Stalion
+StarKiller3172
+Starsegen
+Stephen Moody
+Steve Bender
+Steven Jones
+Stickface
+StrangeShade
+StrawberryClock
+Styl1sh
+Sumica
+Sunshine
+Supahvaporeon
+Supergo9
+SuperUnknown
+Sweet Sweety
+Swoogs
+Sylan-mystra
+Syndrozz
+Szécsi Péter
+Tac.wav
+Tack4Tack
+Tacticool_Dad
+Tagmer
+Taihab
+taijitu
+Takeyo Manzu
+Takoa
+Talirainy
+Talon Crossley
+Tamás Tatárik
+Tank Krasnaya Sirena
+Tanya
+Tasha
+Taylor S Cyr
+Taylor Vega
+tcb
+Techno
+Teemu
+Tesel Bonne
+TgBig
+ThatoneCurl
+The Comrade
+The Darklightwendigo
+The Great Pyroni
+The Half Demon Gamer
+The Sage
+the waifu Ricalde
+TheBadgerBoi
+TheBananaMan192
+TheBoldCharr
+TheDragon
+thegiantiron@gmail.com
+TheGoodAnon
+TheKrak
+TheLatiKing
+TheOnlyLynx"
+
+[node name="UserEight" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Special_Thanks" unique_id=898720674]
+layout_mode = 0
+anchor_left = 0.75
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 514.0
+text = "Theprettiestorc
+TheSteamyNoodle
+thetintedsky
+Thicc_Sm0nk
+ThisIsforHentai
+Thomas
+Thomas
+Thomas Whitworth
+Tiana Josephine
+TinyAurochs
+TMarn
+Toad person
+Toby
+Toffifeemniam
+Tom parks
+Tony Wright
+Totallynotcardib
+Toxic Taster
+Trace Kern
+trace5
+Trapman364
+TrashMammle
+Tremellia Steele
+Trevor Sacks
+Trilias
+troy
+truckinfool 31
+TubsWubaDubs
+Tumbleweed The Derpwing
+Tungdli18
+Turtlelover2244
+Tyler Goeser
+tyler lee miller
+Typhlosion Love
+Umbra the dragon
+UnlockedCandy
+uplusa201
+UrsolMajor
+UwUNuzzleGaming
+Valion
+Valrynn
+Valyeon
+Vance
+Vandeere Arbuz
+Vane Holzer
+VaporMain
+Vegital
+Veltet Reindeer
+Vicorus
+Vine trapper
+Visprite
+VladKuroNeko
+Void
+Volfen
+Voltaire
+WanderingError
+Wanders-Many-Lands
+waterios
+Weegee
+Werner Werce
+Wesly
+wesus wees
+Who even
+william anthony
+William Mayberry
+William Norman
+William Strojny
+Wing Dancer
+Wingless
+Winter
+Witch Hunter
+witchyfirbolg
+Wojciech Zdeb
+Wolf_Lover69
+Wolfen Crystal
+WOLFIE98
+Wollffett
+WorldDragon
+wrathykins
+Xancell
+Xaziana Tenebris
+Xenhoa
+Xeno_Enderman
+Xenokruz
+Xey
+Xlion315 da
+Xyllryt
+YashaYuki
+Yastine Apple
+Yeet
+Yoshi_ Salcedo
+Yttreia
+Z0TAV
+Zach harvy
+Zags Hamus
+zahnelia
+zardbooster
+ZedDracodile
+Zelnar
+zendrate
+ZeoRydan
+Zeromancer
+Zixon01
+ZiyaDaOtter420
+Ziz
+Zoralth
+Кровозар
+子珩 許
+谛听
+Механик из Армии"
+
+[node name="Technology" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=1563896502]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 4363.0
+offset_bottom = 4413.0
+text = "Created With"
+
+[node name="AssetName" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology" unique_id=2008609105]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 0.25
+anchor_bottom = 1.0
+offset_top = 14.0
+offset_bottom = 164.0
+pivot_offset = Vector2(187.5, 0)
+text = "Jetbrains Rider
+Substance Painter
+Unity
+Blender
+Git
+TeamCity"
+
+[node name="User" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology" unique_id=688837493]
+layout_mode = 0
+anchor_left = 0.25
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 187.5
+offset_top = 14.0
+offset_right = 187.5
+offset_bottom = 164.0
+text = "Programming IDE
+Texturing
+Game Engine
+3D Art
+Version Control
+Continuous Integration"
+
+[node name="Panel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology" unique_id=80096531]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 14.2
+offset_bottom = 164.6
+pivot_offset = Vector2(375, 0)
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology/Panel" unique_id=181491909]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 105.0
+offset_bottom = 105.0
+texture = ExtResource("tex_32")
+expand_mode = 1
+
+[node name="Image__1_" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology/Panel" unique_id=815543616]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 5.0
+offset_right = 210.0
+offset_bottom = 105.0
+texture = ExtResource("tex_33")
+expand_mode = 1
+
+[node name="Image__2_" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits/Technology/Panel" unique_id=1415097723]
+layout_mode = 0
+offset_left = 215.0
+offset_top = 5.0
+offset_right = 315.0
+offset_bottom = 105.0
+texture = ExtResource("tex_34")
+expand_mode = 1
+
+[node name="Thanks_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Credits" unique_id=1609632795]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 4823.0
+offset_bottom = 4873.0
+text = "Thank you for playing!"
+
+[node name="Ignore" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=1570011731]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 50.0
+offset_bottom = 50.0
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits" unique_id=1017656040]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_left = 0.01
+anchor_top = 0.06
+anchor_right = 0.2
+anchor_bottom = 0.133
+offset_left = 97.28
+offset_top = 21.02
+offset_right = 97.28
+offset_bottom = 21.02
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Button___Back" unique_id=1607016950]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Button___Back" unique_id=571028657]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "BACK"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___Credits/Button___Back" unique_id=1596817120]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="View___SavePanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1298444187]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="SavePanelBg" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel" unique_id=1591110446]
+self_modulate = Color(0, 0, 0, 0.698)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="SavePanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel" unique_id=958382944]
+self_modulate = Color(0, 0, 0, 0.729)
+layout_mode = 0
+anchor_left = 0.2
+anchor_top = 0.2
+anchor_right = 0.8
+anchor_bottom = 0.8
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Scroll_View" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel" unique_id=1746076901]
+self_modulate = Color(0.364, 0.619, 0.764, 0.945)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 2.0
+offset_bottom = -68.0
+texture = ExtResource("tex_29")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View" unique_id=655771931]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 307.2
+offset_top = 137.8
+offset_right = 290.2
+offset_bottom = 137.8
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/Viewport" unique_id=1051972261]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 362.7
+offset_right = 234.7
+offset_bottom = 16.0
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View" unique_id=1377591630]
+visible = false
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -20.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/Scrollbar_Horizontal" unique_id=748899140]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/Scrollbar_Horizontal/Sliding_Area" unique_id=1523980391]
+self_modulate = Color(0.467, 0.706, 1, 0.902)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View" unique_id=1181754496]
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 20.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/Scrollbar_Vertical" unique_id=1875371039]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=625714802]
+self_modulate = Color(0.467, 0.706, 1, 0.902)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="NoSaves" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View" unique_id=304385803]
+self_modulate = Color(0.063, 0.784, 1, 0.808)
+layout_mode = 0
+anchor_left = 0.15
+anchor_top = 0.3
+anchor_right = 0.85
+anchor_bottom = 0.6
+texture = ExtResource("tex_35")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Scroll_View/NoSaves" unique_id=1562955986]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "No saves found!"
+
+[node name="Header" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel" unique_id=446345121]
+self_modulate = Color(0.571, 0.764, 1, 1)
+layout_mode = 0
+anchor_right = 1.0
+offset_top = -48.0
+offset_bottom = 2.0
+pivot_offset = Vector2(307.2, 50)
+texture = ExtResource("tex_35")
+expand_mode = 1
+
+[node name="SaveImage" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header" unique_id=1881437116]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 25.0
+offset_right = 76.0
+offset_bottom = 25.0
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="Checkbox" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header/SaveImage" unique_id=243261990]
+self_modulate = Color(0, 1, 0.096, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_top = -4.0
+offset_right = 80.0
+offset_bottom = 4.0
+pivot_offset = Vector2(0, 29)
+texture = ExtResource("tex_22")
+expand_mode = 1
+
+[node name="FailCross" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header/SaveImage" unique_id=2129332070]
+self_modulate = Color(1, 0, 0.079, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_top = -4.0
+offset_right = 50.0
+offset_bottom = 4.0
+pivot_offset = Vector2(0, 29)
+texture = ExtResource("tex_23")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header" unique_id=494171670]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 407.2
+offset_right = 207.2
+pivot_offset = Vector2(0, 25)
+text = "Save/Load"
+
+[node name="BackButton" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header" unique_id=2066669924]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -54.0
+offset_top = 25.0
+offset_right = -4.0
+offset_bottom = 25.0
+pivot_offset = Vector2(50, 0)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Header/BackButton" unique_id=1688400674]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_23")
+expand_mode = 1
+
+[node name="Button___NewSave" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel" unique_id=679761611]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -64.0
+offset_right = -4.0
+offset_bottom = -4.0
+pivot_offset = Vector2(303.2, 60)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Button___NewSave" unique_id=1827263173]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Button___NewSave" unique_id=1883628475]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "New Save"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___SavePanel/SavePanel/Button___NewSave" unique_id=11577838]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="View___MapSelect" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1181055154]
+visible = false
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Header" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect" unique_id=2028910889]
+anchors_preset = 0
+anchor_right = 1.0
+offset_bottom = 50.0
+pivot_offset = Vector2(472, 0)
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header" unique_id=776669304]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_right = 204.0
+pivot_offset = Vector2(0, 25)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header/Button___Back" unique_id=1180536289]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header/Button___Back" unique_id=1115109254]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Back"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header/Button___Back" unique_id=1302626641]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="SelectMapLabel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header" unique_id=303489822]
+self_modulate = Color(0.467, 0.706, 1, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 200.0
+offset_bottom = 50.0
+pivot_offset = Vector2(372, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Multiplayer" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Header/SelectMapLabel" unique_id=1939987277]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -2.0
+text = "Select Map"
+
+[node name="Body" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect" unique_id=124546014]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 50.0
+
+[node name="Scroll_View" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body" unique_id=1939840718]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -350.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View" unique_id=1324324383]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 297.0
+offset_top = 223.0
+offset_right = 280.0
+offset_bottom = 206.0
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View/Viewport" unique_id=1206501930]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 288.5
+offset_right = 288.5
+offset_bottom = 5.0
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View" unique_id=1192983152]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 297.0
+offset_top = -20.0
+offset_right = 280.0
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View/Scrollbar_Horizontal" unique_id=1527397248]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View/Scrollbar_Horizontal/Sliding_Area" unique_id=1690982690]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View" unique_id=168219621]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = 223.0
+offset_bottom = 206.0
+pivot_offset = Vector2(20, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View/Scrollbar_Vertical" unique_id=770735754]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=1302806041]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="RightPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body" unique_id=2141255216]
+anchors_preset = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -350.0
+offset_bottom = -54.0
+pivot_offset = Vector2(350, 196)
+
+[node name="TopPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel" unique_id=1767210235]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+offset_top = 544.0
+offset_right = 350.0
+offset_bottom = 992.0
+pivot_offset = Vector2(350, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/TopPanel" unique_id=1275217210]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 4.0
+offset_bottom = 132.0
+pivot_offset = Vector2(175, 0)
+
+[node name="MapTitle" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/TopPanel" unique_id=623203682]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = 138.0
+offset_right = -10.0
+offset_bottom = 168.0
+pivot_offset = Vector2(165, 0)
+
+[node name="MapDescription" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/TopPanel" unique_id=817672958]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 397.0
+offset_right = -10.0
+offset_bottom = 214.0
+pivot_offset = Vector2(165, 0)
+
+[node name="BottomPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel" unique_id=1906123192]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+offset_top = 992.0
+offset_right = 350.0
+offset_bottom = 1440.0
+pivot_offset = Vector2(350, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="MultiplayerHeader" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel" unique_id=517237930]
+self_modulate = Color(0.467, 0.706, 1, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+offset_bottom = 50.0
+pivot_offset = Vector2(175, 0)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Multiplayer" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerHeader" unique_id=722536838]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -2.0
+text = "Multiplayer"
+
+[node name="MultiplayerBody" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel" unique_id=1364797569]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 50.0
+
+[node name="TextInputPrefab" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody" unique_id=2071164248]
+anchors_preset = 0
+offset_left = 4.0
+offset_top = -498.0
+offset_right = 346.0
+offset_bottom = -463.0
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab" unique_id=499335457]
+layout_mode = 0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 85.5
+offset_right = 85.5
+pivot_offset = Vector2(0, 17.5)
+text = "Room Name"
+
+[node name="TextInput" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab" unique_id=746625885]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_36")
+expand_mode = 1
+
+[node name="Text_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput" unique_id=1850002483]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 7.0
+offset_right = -10.0
+offset_bottom = -6.0
+
+[node name="Placeholder" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput/Text_Area" unique_id=1153523779]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Enter text..."
+
+[node name="Text" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput/Text_Area" unique_id=1830244355]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "​"
+
+[node name="SliderPrefab" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody" unique_id=3294665]
+anchors_preset = 0
+offset_left = 4.0
+offset_top = -455.0
+offset_right = 346.0
+offset_bottom = -415.0
+
+[node name="Slider" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab" unique_id=993577013]
+anchors_preset = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -20.0
+
+[node name="Background" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=1424756507]
+layout_mode = 0
+anchor_top = 0.25
+anchor_right = 1.0
+anchor_bottom = 0.75
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Min" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=860031211]
+layout_mode = 0
+offset_top = -30.0
+offset_right = 200.0
+pivot_offset = Vector2(0, 30)
+text = "2"
+
+[node name="Max" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=1011052512]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -200.0
+offset_top = -30.0
+pivot_offset = Vector2(200, 30)
+text = "16"
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=1448552010]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = -171.0
+offset_top = -30.0
+offset_right = -171.0
+pivot_offset = Vector2(342, 30)
+text = "Players"
+
+[node name="Fill_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=1252034494]
+anchors_preset = 0
+anchor_top = 0.25
+anchor_right = 1.0
+anchor_bottom = 0.75
+offset_left = 5.0
+offset_right = -15.0
+
+[node name="Fill" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Fill_Area" unique_id=1643041692]
+layout_mode = 0
+anchor_right = 0.429
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_right = 5.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Handle_Slide_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider" unique_id=209567635]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area" unique_id=787017712]
+layout_mode = 0
+anchor_left = 0.429
+anchor_right = 0.429
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -10.0
+offset_right = 20.0
+offset_bottom = 10.0
+texture = ExtResource("tex_37")
+expand_mode = 1
+
+[node name="Panel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area/Handle" unique_id=747110728]
+self_modulate = Color(0, 0, 0, 0.8)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -98.15
+offset_top = -71.25
+offset_right = 98.15
+offset_bottom = -22.15
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Amount" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area/Handle/Panel" unique_id=1153327422]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -25.5
+offset_right = 100.0
+offset_bottom = 24.5
+text = "8"
+
+[node name="Toggle" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody" unique_id=1198908198]
+anchors_preset = 0
+offset_left = 4.0
+offset_top = -407.0
+offset_right = 346.0
+offset_bottom = -377.0
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle" unique_id=302647093]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_right = 256.5
+pivot_offset = Vector2(0, 15)
+text = "Private"
+
+[node name="Toggle" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle" unique_id=1503801708]
+anchors_preset = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -16.0
+offset_right = -16.0
+offset_bottom = 16.0
+
+[node name="Background" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle/Toggle" unique_id=1978133265]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Checkmark" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle/Toggle/Background" unique_id=324279827]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+texture = ExtResource("tex_21")
+expand_mode = 1
+
+[node name="Button___Play" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body" unique_id=1704240842]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -350.0
+offset_top = -54.0
+offset_bottom = -4.0
+pivot_offset = Vector2(350, 50)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Button___Play" unique_id=1291858941]
+self_modulate = Color(0.248, 0.376, 0.532, 0.937)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Button___Play" unique_id=1026615672]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 44.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Play"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/Button___Play" unique_id=411626790]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 40.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_8")
+expand_mode = 1
+
+[node name="ModLoadingPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body" unique_id=903536754]
+self_modulate = Color(0.123, 0.123, 0.123, 0.871)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -150.0
+offset_right = 250.0
+offset_bottom = 150.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/ModLoadingPanel" unique_id=1396746923]
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 16.1
+offset_top = -50.0
+offset_right = 116.1
+offset_bottom = 50.0
+texture = ExtResource("tex_38")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___MapSelect/Body/ModLoadingPanel" unique_id=732232641]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 159.8
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Mods are loading, please wait."
+
+[node name="View___EquipmentPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=366018603]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="LeftPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel" unique_id=2068348119]
+self_modulate = Color(0, 0, 0, 0.8)
+layout_mode = 0
+anchor_right = 0.6
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="PaperdollDisplay" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel" unique_id=2022196640]
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+offset_right = 931.41
+offset_bottom = 492.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="StatusEffects" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay" unique_id=749061696]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchor_right = 0.5
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Panel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay" unique_id=1485207401]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -8.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="EquipSlots" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel" unique_id=963178307]
+layout_mode = 0
+anchor_right = 0.2
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="HatSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots" unique_id=1871012601]
+layout_mode = 0
+offset_top = 465.71
+offset_right = 89.14
+offset_bottom = 579.71
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Hat" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/HatSlot" unique_id=22606446]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/HatSlot/Hat" unique_id=1039420044]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_40")
+expand_mode = 1
+
+[node name="NecklaceSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots" unique_id=277649565]
+layout_mode = 0
+offset_top = 587.71
+offset_right = 89.14
+offset_bottom = 701.71
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Necklace" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/NecklaceSlot" unique_id=1544737379]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/NecklaceSlot/Necklace" unique_id=420687080]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_41")
+expand_mode = 1
+
+[node name="ChestSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots" unique_id=623980330]
+layout_mode = 0
+offset_top = 709.71
+offset_right = 89.14
+offset_bottom = 823.71
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Chest" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/ChestSlot" unique_id=1367540454]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/ChestSlot/Chest" unique_id=694981440]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_42")
+expand_mode = 1
+
+[node name="CrotchSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots" unique_id=1754356626]
+layout_mode = 0
+offset_top = 831.71
+offset_right = 89.14
+offset_bottom = 945.71
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Crotch" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/CrotchSlot" unique_id=882349445]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/CrotchSlot/Crotch" unique_id=1851835703]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_43")
+expand_mode = 1
+
+[node name="Kobold" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel" unique_id=1204937462]
+layout_mode = 0
+anchor_left = 0.2
+anchor_right = 0.8
+anchor_bottom = 1.0
+texture = ExtResource("tex_28")
+expand_mode = 1
+
+[node name="EquipSlotsR" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel" unique_id=1128457839]
+layout_mode = 0
+anchor_left = 0.8
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="ButtSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR" unique_id=1378662038]
+layout_mode = 0
+offset_top = 838.27
+offset_right = 89.14
+offset_bottom = 952.27
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Butt" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/ButtSlot" unique_id=675041435]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/ButtSlot/Butt" unique_id=405273276]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_44")
+expand_mode = 1
+
+[node name="HandsSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR" unique_id=815267279]
+layout_mode = 0
+offset_top = 960.27
+offset_right = 89.14
+offset_bottom = 1074.27
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Hands" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/HandsSlot" unique_id=1693000554]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/HandsSlot/Hands" unique_id=272746143]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_25")
+expand_mode = 1
+
+[node name="TailSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR" unique_id=704320658]
+layout_mode = 0
+offset_top = 1082.27
+offset_right = 89.14
+offset_bottom = 1196.27
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Tail" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/TailSlot" unique_id=2008652253]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/TailSlot/Tail" unique_id=690105190]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_45")
+expand_mode = 1
+
+[node name="FeetSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR" unique_id=42021648]
+layout_mode = 0
+offset_top = 1204.27
+offset_right = 89.14
+offset_bottom = 1318.27
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Feet" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/FeetSlot" unique_id=123372356]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/FeetSlot/Feet" unique_id=1800224325]
+self_modulate = Color(1, 1, 1, 0.071)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_46")
+expand_mode = 1
+
+[node name="InventoryScroll" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel" unique_id=1897133840]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+offset_top = 492.0
+offset_right = 931.41
+offset_bottom = 980.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll" unique_id=609287909]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 465.71
+offset_top = 244.0
+offset_right = 468.71
+offset_bottom = 244.0
+texture = ExtResource("tex_47")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll/Viewport" unique_id=194884697]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 467.21
+offset_right = 467.21
+
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll" unique_id=1864250975]
+visible = false
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 465.71
+offset_top = -20.0
+offset_right = 448.71
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Horizontal" unique_id=1435720927]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Horizontal/Sliding_Area" unique_id=297701889]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll" unique_id=1273566309]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 244.0
+offset_bottom = 227.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Vertical" unique_id=1175583465]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Vertical/Sliding_Area" unique_id=1557269440]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="RightPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel" unique_id=1415001239]
+self_modulate = Color(0, 0, 0, 0.8)
+layout_mode = 0
+anchor_left = 0.6
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="DescriptionPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel" unique_id=2099097008]
+self_modulate = Color(0.22, 0.267, 0.318, 0.992)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -178.8
+offset_top = 10.0
+offset_right = -198.8
+offset_bottom = -10.0
+pivot_offset = Vector2(357.6, 238)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel" unique_id=2142663406]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 120.0
+offset_bottom = 120.0
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="Title" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel" unique_id=498492152]
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 140.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 60.0
+pivot_offset = Vector2(98.8, 0)
+
+[node name="Description" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel" unique_id=265932157]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 378.7
+offset_right = 307.0
+offset_bottom = 218.0
+
+[node name="Statblock" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel" unique_id=552144375]
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+offset_left = 140.0
+offset_top = 81.3
+offset_right = -20.0
+offset_bottom = 121.3
+pivot_offset = Vector2(98.8, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel/Statblock" unique_id=741933703]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("tex_39")
+expand_mode = 1
+
+[node name="CrotchSlot" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/RightPanel/DescriptionPanel/Statblock/Image" unique_id=306286432]
+self_modulate = Color(1, 1, 1, 0.235)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+texture = ExtResource("tex_43")
+expand_mode = 1
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel" unique_id=857225517]
+self_modulate = Color(0.467, 0.706, 1, 0.545)
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 10.0
+offset_top = -49.7
+offset_right = 195.7
+offset_bottom = -5.0
+pivot_offset = Vector2(0, 44.7)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/Button___Back" unique_id=1799794282]
+self_modulate = Color(0.467, 0.706, 1, 0.545)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/Button___Back" unique_id=1225344221]
+layout_mode = 0
+anchor_left = 0.15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = -16.0
+offset_bottom = -8.0
+text = "Back"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___EquipmentPanel/Button___Back" unique_id=595457834]
+layout_mode = 0
+anchor_right = 0.15
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 8.0
+offset_right = -4.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_22")
+expand_mode = 1
+
+[node name="View___ChatPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=50131918]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="LeftPanel" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel" unique_id=2017863056]
+self_modulate = Color(0.443, 0.443, 0.443, 0.886)
+layout_mode = 0
+anchor_right = 0.4
+anchor_bottom = 0.6
+offset_left = 8.0
+offset_top = 100.0
+offset_right = -8.0
+offset_bottom = -40.0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="TopPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel" unique_id=1540011668]
+anchors_preset = 0
+anchor_right = 1.0
+offset_left = 8.0
+offset_top = 5.0
+offset_right = -8.0
+offset_bottom = 37.0
+pivot_offset = Vector2(188.8, 0)
+
+[node name="ChatLabel" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/TopPanel" unique_id=1221966321]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 190.8
+offset_top = 18.0
+offset_right = 138.8
+offset_bottom = 14.0
+text = "Chat - Server"
+
+[node name="Button___Back" type="Button" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/TopPanel" unique_id=412289074]
+self_modulate = Color(1, 0.193, 0.226, 0.824)
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -34.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = -2.0
+pivot_offset = Vector2(32, 14)
+flat = true
+
+[node name="_Graphic" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/TopPanel/Button___Back" unique_id=1951123273]
+self_modulate = Color(1, 0.193, 0.226, 0.824)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_23")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/TopPanel/Button___Back" unique_id=571477095]
+visible = false
+layout_mode = 0
+anchor_left = 0.15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = -16.0
+offset_bottom = -8.0
+text = "Back"
+
+[node name="Icon" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/TopPanel/Button___Back" unique_id=1092258574]
+visible = false
+layout_mode = 0
+anchor_right = 0.15
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 8.0
+offset_right = -4.0
+offset_bottom = -8.0
+mouse_filter = 2
+texture = ExtResource("tex_22")
+expand_mode = 1
+
+[node name="Scroll_View" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel" unique_id=509234859]
+self_modulate = Color(0.113, 0.113, 0.113, 0.851)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 40.0
+offset_right = -8.0
+offset_bottom = -40.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View" unique_id=1442758622]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 188.8
+offset_top = 62.8
+offset_right = 177.8
+offset_bottom = 62.8
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View/Viewport" unique_id=1076013342]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 183.3
+offset_top = -62.8
+offset_right = 183.3
+offset_bottom = -62.8
+pivot_offset = Vector2(0, 125.6)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View/Viewport/Content" unique_id=1522677448]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -53.58
+pivot_offset = Vector2(183.3, 53.58)
+text = "Yipper: Hello!
+Kobold2: weee
+"
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View" unique_id=1187768294]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.0
+offset_top = 62.8
+offset_bottom = 62.8
+pivot_offset = Vector2(14, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View/Scrollbar_Vertical" unique_id=125904051]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 7.0
+offset_right = -7.0
+offset_bottom = -7.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Scroll_View/Scrollbar_Vertical/Sliding_Area" unique_id=1494588580]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = -7.0
+offset_right = 7.0
+offset_bottom = 7.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="BottomPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel" unique_id=1506202992]
+anchors_preset = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -38.0
+offset_right = -8.0
+offset_bottom = -6.0
+pivot_offset = Vector2(188.8, 32)
+
+[node name="PlayerName" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/BottomPanel" unique_id=1925390697]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 122.0
+offset_bottom = -2.0
+pivot_offset = Vector2(0, 14)
+text = "Player:"
+
+[node name="InputField" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/BottomPanel" unique_id=2100455576]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 312.8
+offset_top = -14.0
+offset_right = 188.8
+offset_bottom = -18.0
+pivot_offset = Vector2(0, 28)
+texture = ExtResource("tex_36")
+expand_mode = 1
+
+[node name="Text_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/BottomPanel/InputField" unique_id=1708901282]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_right = -10.0
+
+[node name="Placeholder" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/BottomPanel/InputField/Text_Area" unique_id=1804112349]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "Enter text..."
+
+[node name="Text" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/BottomPanel/InputField/Text_Area" unique_id=1415914903]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "​"
+
+[node name="Autocomplete_Container" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel" unique_id=551262492]
+visible = false
+anchors_preset = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 14.0
+offset_top = -468.0
+offset_right = -24.0
+offset_bottom = -40.0
+pivot_offset = Vector2(177.8, 428)
+
+[node name="Autocomplete" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container" unique_id=1519860761]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -214.0
+offset_bottom = -214.0
+pivot_offset = Vector2(177.8, 428)
+
+[node name="Viewport" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete" unique_id=190399291]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 177.8
+offset_top = -425.0
+offset_right = 160.8
+pivot_offset = Vector2(0, 425)
+
+[node name="Content" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Viewport" unique_id=1102651331]
+self_modulate = Color(0.406, 0.406, 0.406, 0.949)
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 173.1
+offset_top = -20.0
+offset_right = 173.1
+pivot_offset = Vector2(0, 20)
+texture = ExtResource("tex_36")
+expand_mode = 1
+
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete" unique_id=1146022131]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.0
+offset_top = 214.0
+offset_bottom = 197.0
+pivot_offset = Vector2(14, 0)
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Scrollbar_Vertical" unique_id=1053613809]
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Handle" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Scrollbar_Vertical/Sliding_Area" unique_id=491313051]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("tex_19")
+expand_mode = 1
+
+[node name="Autocomplete_Template" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___ChatPanel/LeftPanel/Autocomplete_Container" unique_id=1486533969]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 21.79
+offset_bottom = 53.58
+pivot_offset = Vector2(177.8, 31.79)
+text = "asdf"
+
+[node name="View___LoadingPanel" type="Control" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView" unique_id=1882448663]
+visible = false
+anchors_preset = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="BG" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___LoadingPanel" unique_id=1729791086]
+layout_mode = 0
+anchor_left = -0.2
+anchor_top = -0.2
+anchor_right = 1.2
+anchor_bottom = 1.2
+texture = ExtResource("tex_48")
+expand_mode = 1
+
+[node name="LoadingText" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___LoadingPanel" unique_id=1085451867]
+layout_mode = 0
+anchor_left = 0.1
+anchor_top = 1.0
+anchor_right = 0.1
+anchor_bottom = 1.0
+offset_left = -204.9
+offset_top = -201.62
+offset_right = 204.9
+pivot_offset = Vector2(204.9, 201.62)
+text = "Loading..."
+
+[node name="LoadingKobold" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/View___MasterView/View___LoadingPanel" unique_id=110227552]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -256.0
+offset_top = -188.0
+offset_right = -356.0
+offset_bottom = -288.0
+pivot_offset = Vector2(412, 476)
+texture = ExtResource("tex_49")
+expand_mode = 1
+
+[node name="ModdingStatus" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas" unique_id=2000663784]
+self_modulate = Color(0.151, 0.151, 0.151, 0.894)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -249.0
+offset_top = -150.98
+offset_right = 249.0
+offset_bottom = -90.98
+pivot_offset = Vector2(249, 60)
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/ModdingStatus" unique_id=1070316461]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 70.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+text = "Loading..."
+
+[node name="Image" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/ModdingStatus" unique_id=1747671507]
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 13.3
+offset_top = 8.0
+offset_right = 63.3
+offset_bottom = -8.0
+texture = ExtResource("tex_38")
+expand_mode = 1
+
+[node name="RebindOverlay" type="TextureRect" parent="Canvas___MasterCanvas/Canvas___MasterCanvas" unique_id=1144814417]
+visible = false
+self_modulate = Color(0, 0, 0, 0.949)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("tex_13")
+expand_mode = 1
+
+[node name="RebindPrompt" type="Label" parent="Canvas___MasterCanvas/Canvas___MasterCanvas/RebindOverlay" unique_id=1287501280]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -25.0
+offset_right = 100.0
+offset_bottom = 25.0
+text = "New Text"

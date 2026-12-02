@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://62dkb7ampdgr"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/gold_dissolve.gdshader" id="1_shader"]
+
+[resource]
+resource_name = "GoldDissolve"
+shader = ExtResource("1_shader")
+shader_parameter/_Color0 = Vector4(1.0, 0.9119068, 0.40094292, 1.0)
+shader_parameter/_Color1 = Vector4(4.0, 3.654902, 1.6, 1.0)
+shader_parameter/_DissolveProgress = 0.0

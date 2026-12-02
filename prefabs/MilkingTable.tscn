@@ -1,0 +1,33 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/FluidOutputNew.tscn" id="3"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(0.9363, 2.15616, 0.850308)
+
+[node name="MilkingTable" type="Node3D"]
+
+[node name="MilkingTable" type="Node3D" parent="."]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, -0.0000, -1.4167, -1.4167, 0.0000, -0.0000, 1.7380, -0.0156, -2.6567)
+[node name="BoxCollider" type="StaticBody3D" parent="MilkingTable"]
+[node name="CollisionShape3D" parent="MilkingTable/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="MilkingTable" type="Node3D" parent="MilkingTable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "93c718c74fedaf847aaaeb0e5a3f8ce0"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2947419614005961996}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "93c718c74fedaf847aaaeb0e5a3f8ce0", "m_Name": {}, "m_EditorClassIdentifier": {}, "constructed": 0, "trackedConstructedObjects": [{"{fileID": "8213927136341146123}"}], "milkingSprite": "775c36010e943454ab66e38726c40e0a", "stations": [{"{fileID": "6882345636057130156}"}, {"{fileID": "6317223923851619650}"}], "stream": {"fileID": 544568926873841168}}
+[node name="MilkingTable" type="Node3D" parent="MilkingTable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "93c718c74fedaf847aaaeb0e5a3f8ce0"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2947419614005961996}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 1, "observableSearch": 2, "ObservedComponents": [{"{fileID": "5541830304425997854}"}, {"{fileID": "544568926873841168}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="LayingStation" type="Node3D" parent="MilkingTable"]
+transform = Transform3D(-1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 0.0000, -1.0000, 0.0000, 0.0000, -1.0090)
+[node name="AnimationStation" type="Node3D" parent="MilkingTable/LayingStation"]
+ script = ExtResource("2")
+[node name="MilkingStation" type="Node3D" parent="MilkingTable"]
+transform = Transform3D(-0.0000, -0.0000, -1.0000, 1.0000, 0.0000, -0.0000, 0.0000, -1.0000, -0.0000, -1.0190, 1.3830, 0.3020)
+[node name="AnimationStation" type="Node3D" parent="MilkingTable/MilkingStation"]
+ script = ExtResource("2")
+[node name="FluidOutputNew" parent="MilkingTable" instance=ExtResource("3")]

@@ -1,0 +1,61 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/RebindUIPrefab.tscn" id="2"]
+[sub_resource type="Environment" id="env_ambient"]
+background_mode = 1
+background_color = Color(0.212, 0.227, 0.259, 1)
+
+[node name="RebindingUISampleScene" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+ environment = SubResource("env_ambient")
+
+[node name="EventSystem" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="node" type="Node3D" parent="EventSystem"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "f70555f144d8491a825f0804e09c671c"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 780148234}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "f70555f144d8491a825f0804e09c671c", "m_Name": {}, "m_EditorClassIdentifier": {}, "m_FirstSelected": {"fileID": 0}, "m_sendNavigationEvents": 1, "m_DragThreshold": 10}
+[node name="node" type="Node3D" parent="EventSystem"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "f70555f144d8491a825f0804e09c671c"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 780148234}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "01614664b831546d2ae94a42149d80ac", "m_Name": {}, "m_EditorClassIdentifier": {}, "m_RepeatDelay": 0.5, "m_RepeatRate": 0.1, "m_PointAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_MoveAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_SubmitAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_CancelAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_LeftClickAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_MiddleClickAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_RightClickAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_ScrollWheelAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_TrackedDevicePositionAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_TrackedDeviceOrientationAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_TrackedDeviceSelectAction": "ca9f5fa95ffab41fb9a615ab714db018", "m_ActionsAsset": "ca9f5fa95ffab41fb9a615ab714db018", "m_DeselectOnBackgroundClick": 1}
+[node name="Main_Camera" type="Camera3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 10.0000)
+[node name="Camera" type="Camera3D" parent="Main_Camera"]
+[node name="Directional_Light" type="Light" parent="."]
+transform = Transform3D(0.8660, -0.3830, 0.3214, -0.0000, 0.6428, 0.7660, -0.5000, -0.6634, 0.5567, 0.0000, 3.0000, -0.0000)
+[node name="Light" type="Light" parent="Directional_Light"]
+ light_color = Color(1, 0.956863, 0.839216, 1)
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]
+[node name="LookRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="InteractRebind" parent="." instance=ExtResource("2")]
+[node name="MoveRebind" parent="." instance=ExtResource("2")]

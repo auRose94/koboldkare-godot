@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/props/Strapon/Strapon_Dildo_Dildo.gltf" id="1"]
+
+[node name="StraplessDildo" type="Node3D"]
+[node name="StraplessDildo" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hip" type="Node3D" parent="StraplessDildo"]
+transform = Transform3D(0.0008, 0.0000, -0.9992, 0.3986, 0.9171, -0.0000, 0.9163, -0.3986, 0.0008, 0.0000, 0.8540, 0.0110)
+[node name="Base" type="Node3D" parent="StraplessDildo/Hip"]
+transform = Transform3D(-0.4999, -0.8660, -1.7320, -0.8660, 0.5000, -1.0000, 1.7320, 1.0000, -0.9999, 0.0440, 0.0010, -0.0000)
+[node name="joint6" type="Node3D" parent="StraplessDildo/Hip/Base"]
+transform = Transform3D(-0.0012, -0.9948, -0.1139, 0.0000, 0.1126, -0.9948, 1.0012, -0.0000, -0.0012, -0.1220, 0.0000, -0.0000)
+[node name="Dildo" type="Node3D" parent="StraplessDildo/Hip"]
+transform = Transform3D(0.8131, 0.5017, -0.0000, -0.4306, 0.9475, 0.0000, 0.0000, -0.0000, 1.0720, -0.0450, 0.0000, -0.0000)
+[node name="joint3" type="Node3D" parent="StraplessDildo/Hip/Dildo"]
+transform = Transform3D(-0.0017, -0.0904, 0.9962, -0.0001, 0.9959, 0.0904, -1.0003, 0.0001, -0.0017, -0.2940, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="StraplessDildo/Hip"]
+transform = Transform3D(1.1000, 0.2210, -0.0000, -0.2210, 1.1000, 0.0000, 0.0000, -0.0000, 1.1220, 0.0000, 0.0000, -0.0000)
+[node name="Middle" type="Node3D" parent="StraplessDildo/Hip/Root"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.1720, 0.0650, -0.0000)
+[node name="Tip" type="Node3D" parent="StraplessDildo/Hip/Root/Middle"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.1470, 0.0800, -0.0000)
+[node name="Strapon" type="Node3D" parent="StraplessDildo"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Strapon_mesh" parent="StraplessDildo/Strapon" instance=ExtResource("1")]
+[node name="GameObject" type="Node3D" parent="."]
+transform = Transform3D(0.0500, 0.0000, -0.0000, 0.0000, 0.0500, -0.0000, -0.0000, -0.0000, 0.0500, 0.0000, 0.0000, -0.0000)

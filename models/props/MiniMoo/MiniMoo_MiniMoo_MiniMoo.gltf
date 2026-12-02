@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "MiniMoo/BigAssGuns/The Big Ass Guns/MiniMoo",
+      "sourceObjectInstanceId": 311168,
+      "sourceMeshInstanceId": -10888,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 5552,
+      "sourceBoundsCenter": {
+        "x": -164.4582,
+        "y": 19.74563,
+        "z": 290.9841
+      },
+      "sourceBoundsSize": {
+        "x": 0.6233984,
+        "y": 0.6748427,
+        "z": 0.7081187
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "MiniMoo-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "BigAssGunsMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 5552,
+      "type": "VEC3",
+      "min": [
+        -0.3046571,
+        0.2954456,
+        -0.09827211
+      ],
+      "max": [
+        0.304657,
+        0.9471517,
+        0.587091
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 5552,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 5552,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 5552,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 31296,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 66624,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 66624,
+      "byteLength": 66624,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 133248,
+      "byteLength": 44416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 177664,
+      "byteLength": 88832,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 266496,
+      "byteLength": 62592,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MiniMoo_MiniMoo_MiniMoo.bin",
+      "byteLength": 329088
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_MaskMap_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

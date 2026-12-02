@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cy2wlu3qdunwg"]
+
+[resource]
+resource_name = "metallic_mesh_wall_panel"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.15
+metadata/extras = {
+"unityMaterial": "metallic_mesh_wall_panel",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

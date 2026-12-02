@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="CylinderPeg" type="Node3D"]
+
+[node name="CylinderPeg" type="Node3D" parent="."]
+transform = Transform3D(0.2000, 0.0000, -0.0000, -0.0000, -0.0000, -0.2000, -0.0000, 1.0000, -0.0000, -2.7900, 2.9100, -0.0000)

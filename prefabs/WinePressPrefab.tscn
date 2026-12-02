@@ -1,0 +1,39 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/KoboldPress.gd" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/FluidOutputNew.tscn" id="3"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1.77133, 1.61926, 1.8717)
+
+[node name="WinePressPrefab" type="Node3D"]
+
+[node name="PressingAnimator" type="Node3D" parent="."]
+transform = Transform3D(-0.0100, -0.0000, 0.0000, -0.0000, -0.0001, -0.0100, 0.0000, -0.0100, 0.0001, 0.0000, -0.0075, 0.0064)
+[node name="AnimationStation" type="Node3D" parent="PressingAnimator"]
+ script = ExtResource("1")
+[node name="PressingAnimator" type="Node3D" parent="."]
+transform = Transform3D(4.4616, 0.0155, -0.0151, 0.0150, 0.0495, 4.4614, 0.0156, -4.4614, 0.0495, -0.0000, 3.3641, -4.0197)
+[node name="AnimationStation" type="Node3D" parent="PressingAnimator"]
+ script = ExtResource("1")
+[node name="WinePressPrefab" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0178, 0.4450, -0.0226)
+[node name="KoboldPress" type="Node3D" parent="WinePressPrefab"]
+ script = ExtResource("2")
+[node name="KoboldPress" type="Node3D" parent="WinePressPrefab"]
+ script = ExtResource("2")
+[node name="BoxCollider" type="StaticBody3D" parent="WinePressPrefab"]
+[node name="CollisionShape3D" parent="WinePressPrefab/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="WinePressPBR" type="Node3D" parent="WinePressPrefab"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0160, -0.0000)
+[node name="Offset" type="Node3D" parent="WinePressPrefab/WinePressPBR"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 1.5280, -0.0000)
+[node name="PumperAnimator" type="Node3D" parent="WinePressPrefab"]
+transform = Transform3D(-0.7619, 0.0000, 0.6476, 0.0000, 1.0000, -0.0000, -0.6476, -0.0000, -0.7619, 1.3610, -0.3130, -1.2780)
+[node name="AnimationStation" type="Node3D" parent="WinePressPrefab/PumperAnimator"]
+ script = ExtResource("1")
+[node name="CrushedAnimator" type="Node3D" parent="WinePressPrefab"]
+transform = Transform3D(-0.6356, -0.0000, 0.7720, -0.0000, 1.0000, 0.0000, -0.7720, 0.0000, -0.6356, 1.0470, 0.0000, -0.8630)
+[node name="AnimationStation" type="Node3D" parent="WinePressPrefab/CrushedAnimator"]
+ script = ExtResource("1")
+[node name="FluidOutputNew" parent="WinePressPrefab" instance=ExtResource("3")]

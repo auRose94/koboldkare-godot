@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="StarDoor" type="Node3D"]
+
+[node name="Cube" type="Node3D" parent="."]
+transform = Transform3D(2.0214, 0.0000, -0.0000, 0.0000, 2.9912, -0.0000, -0.0000, -0.0000, 0.2589, -0.9690, 1.5030, 0.0080)
+[node name="BoxCollider" type="StaticBody3D" parent="Cube"]
+[node name="CollisionShape3D" parent="Cube/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="DissolveEffect" type="Node3D" parent="."]
+transform = Transform3D(-0.3945, 0.0000, -0.0000, 0.0000, -0.0000, -0.3473, -0.0000, -0.3558, 0.0000, -0.9870, 1.9336, -0.1900)

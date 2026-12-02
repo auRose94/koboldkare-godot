@@ -1,0 +1,190 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "BeachScene/CaveArea/RoomMain/Interior/CaveInflators/CaveInflator3/CaveInflator3/InflatorStation (4)/TempPumpPrefan/Cylinder (2)",
+      "sourceObjectInstanceId": 434124,
+      "sourceMeshInstanceId": 424394,
+      "sourceMeshName": "Cylinder",
+      "sourceMeshVertexCount": 1505,
+      "sourceBoundsCenter": {
+        "x": 3.629999,
+        "y": -5.734378,
+        "z": 36.89976
+      },
+      "sourceBoundsSize": {
+        "x": 1.175638,
+        "y": 1.175641,
+        "z": 2.025122
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Cylinder (2)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cylinder",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Chrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.509434,
+          0.509434,
+          0.509434,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Pipes",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1505,
+      "type": "VEC3",
+      "min": [
+        -1.106771,
+        -1.106771,
+        -1.510643
+      ],
+      "max": [
+        1.106771,
+        1.106771,
+        -0.01516318
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1505,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1505,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1505,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 948,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1536,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18060,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18060,
+      "byteLength": 18060,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36120,
+      "byteLength": 12040,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48160,
+      "byteLength": 24080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72240,
+      "byteLength": 1896,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74136,
+      "byteLength": 3072,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CavernousCove_Scene_Cylinder__2__Cylinder.bin",
+      "byteLength": 77208
+    }
+  ]
+}

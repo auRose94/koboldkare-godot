@@ -1,0 +1,406 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CCDildoMachine/DildoMachine/EquineDick/EquineDildoDisplay/EquineMeshLod1",
+      "sourceObjectInstanceId": 59956,
+      "sourceMeshInstanceId": 59888,
+      "sourceMeshName": "EquineMeshLod1",
+      "sourceMeshVertexCount": 803,
+      "sourceBoundsCenter": {
+        "x": 2.653872,
+        "y": 0.3818075,
+        "z": -0.4730995
+      },
+      "sourceBoundsSize": {
+        "x": 0.4278392,
+        "y": 0.5984963,
+        "z": 0.9124303
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        0.9999394,
+        -0.006961619,
+        0.008518683,
+        0,
+        0.007896209,
+        -0.08501551,
+        -0.9963483,
+        0,
+        0.007660418,
+        0.9963552,
+        -0.08495539,
+        0,
+        -0.001028672,
+        0.09152216,
+        -0.9250665,
+        1
+      ],
+      "children": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9993032,
+        0.03594265,
+        0.01007349,
+        0,
+        0.007414268,
+        0.0733658,
+        -0.9972777,
+        0,
+        -0.03658384,
+        0.9966574,
+        0.0730482,
+        0,
+        0.0020736,
+        -0.07148334,
+        -0.06374335,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Dick.001",
+      "matrix": [
+        0.9999999,
+        1.477146e-08,
+        -5.511496e-09,
+        0,
+        -1.472034e-08,
+        0.9999999,
+        -5.27666e-07,
+        0,
+        4.005502e-09,
+        5.284151e-07,
+        0.9999998,
+        0,
+        -5.030965e-10,
+        0.1071664,
+        -6.125123e-08,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Dick.002",
+      "matrix": [
+        0.9999999,
+        -7.105411e-12,
+        -3.065158e-10,
+        0,
+        -8.461612e-12,
+        1,
+        -1.035604e-09,
+        0,
+        -1.776198e-09,
+        3.155286e-09,
+        1,
+        0,
+        -2.477017e-09,
+        0.1071665,
+        1.507876e-08,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Dick.003",
+      "matrix": [
+        0.9999999,
+        -2.181077e-12,
+        -1.80105e-09,
+        0,
+        2.065668e-11,
+        0.9999999,
+        -1.040311e-10,
+        0,
+        -1.408587e-09,
+        -1.038755e-09,
+        0.9999998,
+        0,
+        4.989015e-09,
+        0.1071664,
+        -3.060196e-08,
+        1
+      ]
+    },
+    {
+      "name": "Balls.L",
+      "matrix": [
+        -0.9640399,
+        0.2589684,
+        0.0596193,
+        0,
+        -0.2608277,
+        -0.9650431,
+        -0.02570778,
+        0,
+        0.0508779,
+        -0.04033383,
+        0.9978902,
+        0,
+        -0.03390113,
+        -0.1721913,
+        -0.05571701,
+        1
+      ]
+    },
+    {
+      "name": "Balls.R",
+      "matrix": [
+        -0.9588037,
+        -0.2741525,
+        -0.0743503,
+        0,
+        0.2763979,
+        -0.9608008,
+        -0.02159215,
+        0,
+        -0.06551652,
+        -0.04125305,
+        0.9969985,
+        0,
+        0.03949242,
+        -0.1716118,
+        -0.05515475,
+        1
+      ]
+    },
+    {
+      "name": "EquineMeshLod1",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "EquineMeshLod1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "EquineDildo",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC3",
+      "min": [
+        -0.07833805,
+        -0.4159599,
+        -0.9131538
+      ],
+      "max": [
+        0.07833805,
+        0.1006614,
+        -0.6910561
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 803,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 803,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 2082,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 7,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 9636,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9636,
+      "byteLength": 9636,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19272,
+      "byteLength": 6424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25696,
+      "byteLength": 6424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32120,
+      "byteLength": 12848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 44968,
+      "byteLength": 6424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 51392,
+      "byteLength": 12848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 64240,
+      "byteLength": 4164,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68404,
+      "byteLength": 448,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CCDildoMachine_EquineMeshLod1_EquineMeshLod1.bin",
+      "byteLength": 68852
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/equine_dildo_EquineDick_AlbedoTransparency_dec1.png"
+    },
+    {
+      "uri": "textures/equine_dildo_EquineDick_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "EquineMeshLod1_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

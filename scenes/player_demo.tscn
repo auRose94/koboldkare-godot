@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bynwbrqpn3xge"]
+
+[ext_resource type="PackedScene" uid="uid://cc7o12l8y6k6" path="res://models/maps/AC/AC_Body_Body.gltf" id="1_body"]
+[ext_resource type="Script" uid="uid://444rnxhllh0e" path="res://KoboldKare/Scripts/KoboldCharacterController.gd" id="2_ctrl"]
+[ext_resource type="Script" uid="uid://cr1m1hgut124a" path="res://KoboldKare/Scripts/ThirdPersonCamera.gd" id="3_cam"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_1"]
+size = Vector2(200, 200)
+
+[sub_resource type="StandardMaterial3D" id="Mat_ground"]
+albedo_color = Color(0.22, 0.26, 0.24, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(200, 0.5, 200)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.18
+height = 0.92
+
+[node name="PlayerDemo" type="Node3D" unique_id=847999221]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1333484441]
+transform = Transform3D(0.87758255, 0.3088544, -0.36668488, 0, 0.7648422, 0.64421767, 0.47942555, -0.56535417, 0.6712122, 0, 0, 0)
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=542442891]
+
+[node name="Mesh" type="MeshInstance3D" parent="Ground" unique_id=1483773936]
+mesh = SubResource("PlaneMesh_1")
+surface_material_override/0 = SubResource("Mat_ground")
+
+[node name="Collision" type="CollisionShape3D" parent="Ground" unique_id=193333552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+shape = SubResource("BoxShape3D_1")
+
+[node name="Kobold" type="CharacterBody3D" parent="." unique_id=989456338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+script = ExtResource("2_ctrl")
+step_height = 1.4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Kobold" unique_id=1357650570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="Body" parent="Kobold" unique_id=555922957 instance=ExtResource("1_body")]
+
+[node name="Camera" type="Camera3D" parent="Kobold" unique_id=1547412945]
+transform = Transform3D(-1, 0, 0, 0, 0.34, -0.94, 0, -0.94, -0.34, -0.6, 2.1, -3.2)
+script = ExtResource("3_cam")

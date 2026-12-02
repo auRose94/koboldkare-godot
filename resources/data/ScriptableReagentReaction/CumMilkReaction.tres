@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagentReaction"
+unity_guid = "32869a6bcc471024096a008764badf8f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "32869a6bcc471024096a008764badf8f", "m_Name": "CumMilkReaction", "m_EditorClassIdentifier": {}, "reactions": [], "reactants": [{"reactant": "432f03a666042844cb10ac8f54594a19", "coefficient": 1}, {"reactant": "7fb71e9c403384941b7631a8990bda2c", "coefficient": 1}], "products": [{"reactant": "bed8fc8dad7da90439bc44080ddb0e6f", "coefficient": 2}], "references": {"version": 2, "RefIds": []}}

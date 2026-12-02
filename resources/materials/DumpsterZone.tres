@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bq4fnqvshe4bp"]
+
+[ext_resource type="Texture2D" uid="uid://dpoxi6wu723rq" path="res://textures/addb91d2dae8b2fcba109192ef2414d012465948.png" id="1_3ic5t"]
+
+[resource]
+resource_name = "DumpsterZone"
+transparency = 1
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 0.9038476, 0.66589236, 1)
+albedo_texture = ExtResource("1_3ic5t")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "DumpsterZone",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

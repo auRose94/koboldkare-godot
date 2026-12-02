@@ -1,0 +1,410 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (20)/otherhouse/PolyShape (14)",
+      "sourceObjectInstanceId": 332550,
+      "sourceMeshInstanceId": 322722,
+      "sourceMeshName": "pb_Mesh35620(Clone)",
+      "sourceMeshVertexCount": 1858,
+      "sourceBoundsCenter": {
+        "x": -338.7266,
+        "y": 3.5,
+        "z": 138.4283
+      },
+      "sourceBoundsSize": {
+        "x": 9.853233,
+        "y": 5.000087,
+        "z": 9.676705
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (14)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh35620(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 9,
+          "material": 3
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "bricks",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "bricks",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 3
+        },
+        "normalTexture": {
+          "index": 4
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "tempered_steel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 6
+        },
+        "metallicRoughnessTexture": {
+          "index": 7
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "New Material 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 8
+        },
+        "normalTexture": {
+          "index": 9
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC3",
+      "min": [
+        -8.916665,
+        -0.1000431,
+        -9.720025
+      ],
+      "max": [
+        0.7600403,
+        4.900001,
+        0.133186
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1858,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 2067,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 1062,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 1038,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 186,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 22296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22296,
+      "byteLength": 22296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 44592,
+      "byteLength": 14864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 59456,
+      "byteLength": 14864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74320,
+      "byteLength": 14864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 89184,
+      "byteLength": 29728,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 118912,
+      "byteLength": 4134,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 123046,
+      "byteLength": 2124,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 125170,
+      "byteLength": 2076,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 127246,
+      "byteLength": 372,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__14__pb_Mesh35620_Clone_.bin",
+      "byteLength": 127618
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    },
+    {
+      "sampler": 0,
+      "source": 8
+    },
+    {
+      "sampler": 0,
+      "source": 9
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Brick10_dec39.png"
+    },
+    {
+      "uri": "textures/Brick_10_Normals_dec41.png"
+    },
+    {
+      "uri": "textures/metallic_map__1__dec40.png"
+    },
+    {
+      "uri": "textures/Brick10_dec39.png"
+    },
+    {
+      "uri": "textures/Brick_10_Normals_dec41.png"
+    },
+    {
+      "uri": "textures/metallic_map__1__dec40.png"
+    },
+    {
+      "uri": "textures/Tempered_Steel_-_normal_dec72.png"
+    },
+    {
+      "uri": "textures/Tempered_Steel_-_mask_dec71.png"
+    },
+    {
+      "uri": "textures/Grey_Tiles__-_diffuse_dec74.png"
+    },
+    {
+      "uri": "textures/Grey_Tiles__-_normal_dec75.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

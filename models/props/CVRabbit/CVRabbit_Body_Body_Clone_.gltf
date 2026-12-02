@@ -1,0 +1,248 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CVRabbit/CVRabbit/Body",
+      "sourceObjectInstanceId": 69516,
+      "sourceMeshInstanceId": -11720,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 46153,
+      "sourceBoundsCenter": {
+        "x": -1.850771e-06,
+        "y": 0.03351544,
+        "z": 0.0719203
+      },
+      "sourceBoundsSize": {
+        "x": 1.929178,
+        "y": 2.166117,
+        "z": 0.9509115
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "PlayerMaterial",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5527864,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "BunnyEyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC3",
+      "min": [
+        -0.9567342,
+        -0.2120718,
+        -2.103377
+      ],
+      "max": [
+        0.9567342,
+        0.3316225,
+        0.001915342
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 46153,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 198492,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 5760,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 553836,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 553836,
+      "byteLength": 553836,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1107672,
+      "byteLength": 369224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1476896,
+      "byteLength": 369224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1846120,
+      "byteLength": 369224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2215344,
+      "byteLength": 738448,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2953792,
+      "byteLength": 396984,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3350776,
+      "byteLength": 11520,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CVRabbit_Body_Body_Clone_.bin",
+      "byteLength": 3362296
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/PlayerUpScaleS_dec1.png"
+    },
+    {
+      "uri": "textures/Player_character_low_BunnyMaterial_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/KoboldEye_OpenGLNormal_dec6.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

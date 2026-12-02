@@ -1,0 +1,14 @@
+KoboldKare: Godot Fan Recreation
+
+A fan-made recreation of KoboldKare, ported from Unity to Godot 4.
+
+The ported game code carries the original project's open-source license
+(see LICENSE_ORIGINAL) and is plainly marked as altered per its terms:
+this is a community fan port, not the original software.
+
+Individual assets are licensed by their respective rights holders — see
+ATTRIBUTIONS.md and assets_licenses/ for the per-pack terms that came with
+the original project's source tree. Assets not covered by a license file
+remain the property of their authors; this repository ships them as part of
+a non-commercial fan recreation and will remove any asset on request from
+its rights holder.

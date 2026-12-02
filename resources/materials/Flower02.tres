@@ -1,0 +1,19 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bbql3un8k3mb"]
+
+[ext_resource type="Texture2D" uid="uid://3tb4jfo621wn" path="res://textures/45e05f05d3cf4ba3d200b40c7fde75ece95b554b.png" id="1_aip2a"]
+
+[resource]
+resource_name = "Flower02"
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_aip2a")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Flower02",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "AudioPack"
+unity_guid = "2d6f9b7d146f27a4198eefc8b2871596"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2d6f9b7d146f27a4198eefc8b2871596", "m_Name": "Music", "m_EditorClassIdentifier": {}, "clips": ["89aaf19f3ad0af347a6387d03927b358", "58c9f60eb6081f44b849b298deea9c90", "57b0e45b6da883d4392cd1a8675938a6", "31a5513d7a364b34f8d335d7b8f66322", "0fde2517573a2b24485366d617823693", "4d8bdd62339826c4282f54d7438b0ecd", "d7122b8bdb3abd341ac74a7e95559aca", "42dc00a8c1fc1704eb8fa3fc254907a6", "4cf6a9f82df6f0047a780fb9564c215d"], "volume": 1, "group": "bc155dfdccec1be4780029a8bd542de5", "pitchRange": 0}

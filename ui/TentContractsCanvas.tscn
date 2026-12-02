@@ -1,0 +1,156 @@
+[gd_scene load_steps=3]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/RoundedRectangle.8b96248c36.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_star.ef38013fec.png" id="tex_2"]
+
+[node name="TentContractsCanvas" type="Node"]
+
+[node name="TentContractsCanvas" type="CanvasLayer" parent="."]
+
+; unity scripts: CanvasScaler, GraphicRaycaster
+[node name="TentContractsCanvas" type="HBoxContainer" parent="TentContractsCanvas"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = BoxContainer.ALIGNMENT_BEGIN
+theme_override_constants/separation = 5
+mouse_filter = 1
+
+[node name="StarRequirementDisplay" type="TextureRect" parent="TentContractsCanvas/TentContractsCanvas"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0.392)
+
+; unity scripts: TextRTLFixer
+[node name="Number" type="Label" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay"]
+anchor_left = 0.5
+anchor_top = 1
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = 0
+offset_top = -16
+offset_right = 32
+offset_bottom = 16
+pivot_offset = Vector2(0, 16)
+mouse_filter = 2
+text = "4\n"
+theme_override_font_sizes_normal = 23
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+[node name="Image" type="TextureRect" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay"]
+anchor_left = 0.5
+anchor_top = 1
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = -32
+offset_top = -16
+offset_right = 0
+offset_bottom = 16
+pivot_offset = Vector2(32, 16)
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+self_modulate = Color(1, 0.93, 0.429, 1)
+
+; unity scripts: PhotonView, MachineConstructionContract
+[node name="BuyBodySwapMachine" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Quad__1_" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: MoneyFloater
+[node name="MoneyFloater" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: TextMeshPro, TextRTLFixer, TextRTLFixer
+[node name="PriceText" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay/BuyBodySwapMachine/MoneyFloater"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10
+offset_top = -2.5
+offset_right = 10
+offset_bottom = 2.5
+mouse_filter = 2
+
+[node name="StarRequirementDisplay__1_" type="TextureRect" parent="TentContractsCanvas/TentContractsCanvas"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0.392)
+
+; unity scripts: TextRTLFixer
+[node name="Number" type="Label" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_"]
+anchor_left = 0.5
+anchor_top = 1
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = 0
+offset_top = -16
+offset_right = 32
+offset_bottom = 16
+pivot_offset = Vector2(0, 16)
+mouse_filter = 2
+text = "27"
+theme_override_font_sizes_normal = 23
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+[node name="Image" type="TextureRect" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_"]
+anchor_left = 0.5
+anchor_top = 1
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = -32
+offset_top = -16
+offset_right = 0
+offset_bottom = 16
+pivot_offset = Vector2(32, 16)
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+self_modulate = Color(1, 0.93, 0.429, 1)
+
+; unity scripts: PhotonView, MachineConstructionContract
+[node name="BuyDeliveryNetwork" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Quad__1_" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: MoneyFloater
+[node name="MoneyFloater" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: TextMeshPro, TextRTLFixer, TextRTLFixer
+[node name="PriceText" type="Control" parent="TentContractsCanvas/TentContractsCanvas/StarRequirementDisplay__1_/BuyDeliveryNetwork/MoneyFloater"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10
+offset_top = -2.5
+offset_right = 10
+offset_bottom = 2.5
+mouse_filter = 2
+

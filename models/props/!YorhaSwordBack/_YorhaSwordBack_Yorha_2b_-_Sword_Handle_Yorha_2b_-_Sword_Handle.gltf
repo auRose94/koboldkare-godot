@@ -1,0 +1,191 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "!YorhaSwordBack/Yorha 2b - Sword Handle",
+      "sourceObjectInstanceId": 301804,
+      "sourceMeshInstanceId": -11256,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 4230,
+      "sourceBoundsCenter": {
+        "x": 0,
+        "y": 0.2088347,
+        "z": -2.980232e-08
+      },
+      "sourceBoundsSize": {
+        "x": 0.1278555,
+        "y": 0.4389534,
+        "z": 0.2287022
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Yorha 2b - Sword Handle-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Suit",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8585786,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC3",
+      "min": [
+        -0.06392775,
+        -0.1143511,
+        -0.4283114
+      ],
+      "max": [
+        0.06392775,
+        0.1143511,
+        0.001237408
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 12744,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 50760,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50760,
+      "byteLength": 50760,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 101520,
+      "byteLength": 33840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 135360,
+      "byteLength": 33840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 169200,
+      "byteLength": 67680,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 236880,
+      "byteLength": 25488,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "_YorhaSwordBack_Yorha_2b_-_Sword_Handle_Yorha_2b_-_Sword_Handle.bin",
+      "byteLength": 262368
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/2BSuit_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/2BSuit_Normal_Wet_Socks_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

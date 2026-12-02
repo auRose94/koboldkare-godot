@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ht2hiotrqq34"]
+
+[resource]
+resource_name = "RockColor"
+cull_mode = 2
+albedo_color = Color(0.75951606, 0.7886414, 0.8110008, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "RockColor",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

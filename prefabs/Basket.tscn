@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://models/props_recovered/Basket.gltf" id="1_basket"]
+
+[node name="Basket" type="Node3D"]
+
+[node name="BasketModel" parent="." instance=ExtResource("1_basket")]

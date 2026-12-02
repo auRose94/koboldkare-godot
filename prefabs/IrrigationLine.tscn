@@ -1,0 +1,18 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="IrrigationLine" type="Node3D"]
+
+[node name="IrrigationLine" type="Node3D" parent="."]
+transform = Transform3D(1.4012, -0.2782, -0.0000, -0.0000, -0.0000, -1.4286, 0.2782, 1.4012, -0.0000, 41.4419, -2.1429, 6.5549)
+[node name="Visual_Effect__3_" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, -3.0060, -4.4200)
+[node name="Visual_Effect__4_" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, -10.4890, -4.4200)
+[node name="Visual_Effect" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 4.5120, -4.4170)
+[node name="Visual_Effect__5_" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, -17.9900, -4.4200)
+[node name="Visual_Effect__2_" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 19.5300, -4.4200)
+[node name="Visual_Effect__1_" type="Node3D" parent="IrrigationLine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 12.0000, -4.4200)

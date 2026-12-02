@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ced0jfenvbnaj"]
+
+[resource]
+resource_name = "Z_Body"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture_channel = 1
+normal_enabled = true
+metadata/extras = {
+"unityMaterial": "Z_Body",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

@@ -1,0 +1,192 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CityRegion/Shops/Pawnshop/BasementPawnShop_Export/Purchasable (29)/Display/DisplayPart",
+      "sourceObjectInstanceId": -84936,
+      "sourceMeshInstanceId": 16482,
+      "sourceMeshName": "DickMeshLod1",
+      "sourceMeshVertexCount": 1589,
+      "sourceBoundsCenter": {
+        "x": -9.016867,
+        "y": -5.33564,
+        "z": 392.543
+      },
+      "sourceBoundsSize": {
+        "x": 1.097383,
+        "y": 0.3176998,
+        "z": 0.3406542
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "DickMeshLod1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "KoboldDick(Clone)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1589,
+      "type": "VEC3",
+      "min": [
+        -0.05611999,
+        -0.2610038,
+        -0.05035195
+      ],
+      "max": [
+        0.05611999,
+        0.151895,
+        0.0487862
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1589,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1589,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1589,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1589,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 6120,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 19068,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19068,
+      "byteLength": 19068,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38136,
+      "byteLength": 12712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50848,
+      "byteLength": 12712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63560,
+      "byteLength": 25424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 88984,
+      "byteLength": 12240,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap_DisplayPart_DickMeshLod1.bin",
+      "byteLength": 101224
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/dick_low_Dick.001_Normal_dec249.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

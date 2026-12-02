@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/cloud_cover.gdshader" id="1_shader"]
+
+[resource]
+resource_name = "CloudCoverGood"
+shader = ExtResource("1_shader")
+shader_parameter/_CloudSize = 0.03
+shader_parameter/_BroilSize = 0.6
+shader_parameter/_LightningInterval = 0.75
+shader_parameter/_Spikyness = 0.4
+shader_parameter/_Wrath = 0.0

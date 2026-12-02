@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="Splash" type="Node3D"]
+
+[node name="Splash" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 2.4616, 2.1028, -3.4987)
+[node name="Streams" type="Node3D" parent="Splash"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.0030, 0.0000, -0.0000)

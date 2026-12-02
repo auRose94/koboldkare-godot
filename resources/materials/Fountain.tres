@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://drs4oibaxdov1"]
+
+[ext_resource type="Texture2D" uid="uid://dinm2rmc6nkan" path="res://models/maps/mainmap/mainmap_Fountain_Cylinder.001_Fountain_Cylinder_1.png" id="1_7jq0i"]
+[ext_resource type="Texture2D" uid="uid://duxiklyxr06fj" path="res://models/maps/mainmap/mainmap_Fountain_Cylinder.001_Fountain_Cylinder_2.png" id="2_1ny4t"]
+[ext_resource type="Texture2D" uid="uid://bw4cvypbxsylo" path="res://models/maps/mainmap/mainmap_Fountain_Cylinder.001_Fountain_Cylinder_0.png" id="3_2cg55"]
+
+[resource]
+resource_name = "Fountain"
+cull_mode = 2
+albedo_texture = ExtResource("1_7jq0i")
+metallic_texture = ExtResource("2_1ny4t")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_1ny4t")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_2cg55")
+metadata/extras = {
+"unityMaterial": "Fountain",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

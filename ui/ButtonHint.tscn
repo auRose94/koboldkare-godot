@@ -1,0 +1,43 @@
+[gd_scene load_steps=2]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/_0_Key_Dark.0e79368c1d.png" id="tex_1"]
+
+[node name="ButtonHint" type="Node"]
+
+[node name="ButtonHint" type="CanvasLayer" parent="."]
+
+; unity scripts: ActionHint
+[node name="ButtonHint" type="Control" parent="ButtonHint"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: TextRTLFixer, TextRTLFixer
+[node name="Text__TMP_" type="Label" parent="ButtonHint/ButtonHint"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+text = "New Text"
+theme_override_font_sizes_normal = 48
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+
+[node name="ButtonImage" type="TextureRect" parent="ButtonHint/ButtonHint"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0)
+

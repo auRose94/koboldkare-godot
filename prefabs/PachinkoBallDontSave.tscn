@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="PachinkoBallDontSave" type="Node3D"]
+
+[node name="PachinkoBallDontSave" type="RigidBody3D" parent="."]
+transform = Transform3D(0.1500, 0.0000, -0.0000, 0.0000, 0.1500, -0.0000, -0.0000, -0.0000, 0.1500, 0.0000, 0.0000, -0.0000)
+[node name="BallCheat" type="Node3D" parent="PachinkoBallDontSave"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "d8086e4e858fcb44a87b7b15123c7ef0"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1388518888101982767}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "d8086e4e858fcb44a87b7b15123c7ef0", "m_Name": {}, "m_EditorClassIdentifier": {}, "sensitivity": 0.05}
+[node name="BallCheat" type="Node3D" parent="PachinkoBallDontSave"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "d8086e4e858fcb44a87b7b15123c7ef0"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1388518888101982767}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"{fileID": "2638604192656162074}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="BallCheat" type="Node3D" parent="PachinkoBallDontSave"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "d8086e4e858fcb44a87b7b15123c7ef0"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1388518888101982767}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "5b29fbdda1620fa47982e9b15067bd06", "m_Name": {}, "m_EditorClassIdentifier": {}}

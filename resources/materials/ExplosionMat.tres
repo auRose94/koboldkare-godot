@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/explosion.gdshader" id="1_shader"]
+
+[resource]
+resource_name = "ExplosionMat"
+shader = ExtResource("1_shader")
+shader_parameter/_ExplosionProgression = 0.0

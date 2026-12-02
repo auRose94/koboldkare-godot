@@ -1,0 +1,68 @@
+[gd_scene format=3 load_steps=6]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 1.09
+[sub_resource type="ConcavePolygonShape3D" id="sh2"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh3"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh4"]
+data = PackedVector3Array()
+
+[node name="BlenderUpgrade" type="Node3D"]
+
+[node name="BlenderUpgrade" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ElectricBlender" type="Node3D" parent="BlenderUpgrade"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -6918133625324932606}, "m_Name": "", "constructed": 0, "trackedConstructedObjects": [{"m_FileID": 0, "m_PathID": 9195}, {"m_FileID": 0, "m_PathID": 198}], "suckZone": {"m_FileID": 0, "m_PathID": 32671}, "suckingIDs": [], "stream": {"m_FileID": 0, "m_PathID": 36344}, "container": {"m_FileID": 0, "m_PathID": 36500}, "poof": {"m_FileID": 0, "m_PathID": 34566}, "grindSound": {"m_FileID": 9, "m_PathID": 3526504885300230306}, "_unityClass": "ElectricBlender"}
+[node name="ElectricBlender" type="Node3D" parent="BlenderUpgrade"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 1423499007127723111}, "m_Name": "", "startingMaxVolume": 3.40282e+38, "type": 0, "OnChange": {"m_PersistentCalls": {"m_Calls": []}}, "OnFilled": {"m_PersistentCalls": {"m_Calls": []}}, "OnEmpty": {"m_PersistentCalls": {"m_Calls": []}}, "startingReagents": [], "_unityClass": "GenericReagentContainer"}
+[node name="SphereCollider" type="StaticBody3D" parent="BlenderUpgrade"]
+[node name="CollisionShape3D" parent="BlenderUpgrade/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="ElectricBlender" type="Node3D" parent="BlenderUpgrade"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5545257795924256171}, "m_Name": "", "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"m_FileID": 0, "m_PathID": 36499}, {"m_FileID": 0, "m_PathID": 36500}, {"m_FileID": 0, "m_PathID": 36344}], "sceneViewId": 301, "InstantiationId": 0, "isRuntimeInstantiated": 0, "_unityClass": "PhotonView"}
+[node name="FluidOutputNew" type="Node3D" parent="BlenderUpgrade"]
+transform = Transform3D(7.3770, -0.0000, 0.0000, -0.0000, -6.9081, -2.5881, 0.0000, 2.5881, -6.9081, 0.0000, 0.4531, -0.0739)
+[node name="MeshFlipbookDisplay" type="Node3D" parent="BlenderUpgrade/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2514023464519428145}, "m_Name": "", "meshFlipbookData": {"m_FileID": 8, "m_PathID": 816207732048151826}, "_unityClass": "MeshFlipbookDisplay"}
+[node name="MeshFlipbookDisplay" type="Node3D" parent="BlenderUpgrade/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -449086229571449298}, "m_Name": "", "localRootForward": Vector3(-0, -1, 0), "localRootUp": Vector3(0, 0, 1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 16173}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 23281}, "mask": -1}], "fluidLength": 5, "decalProjector": {"m_FileID": 2, "m_PathID": 1986008788561639186}, "decalProjectorSubtractive": {"m_FileID": 2, "m_PathID": 5990313839384641963}, "splatter": {"m_FileID": 0, "m_PathID": 34556}, "splatterSounds": {"m_FileID": 9, "m_PathID": 5645674767894499310}, "waterSpraySound": {"m_FileID": 9, "m_PathID": 3189574210441155759}, "waterRadiusCollision": 0.25, "body": {"m_FileID": 0, "m_PathID": 0}, "_unityClass": "FluidStream"}
+[node name="Splatter" type="Node3D" parent="BlenderUpgrade/FluidOutputNew"]
+transform = Transform3D(0.1356, 0.0000, 0.0000, -0.0000, -0.1139, 0.0735, -0.0000, -0.0735, -0.1139, 0.0000, -0.0049, -0.0444)
+[node name="Poof" type="Node3D" parent="BlenderUpgrade"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.8200)
+[node name="SuckLocation" type="Node3D" parent="BlenderUpgrade"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.8730)
+[node name="Blender" type="Node3D" parent="BlenderUpgrade"]
+transform = Transform3D(0.2222, 0.0000, -0.0000, 0.0000, 0.2222, -0.0000, -0.0000, -0.0000, 0.2222, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="BlenderUpgrade/Blender"]
+[node name="CollisionShape3D" parent="BlenderUpgrade/Blender/MeshCollider"]
+ shape = SubResource("sh2")
+[node name="BlenderPBR" type="Node3D" parent="BlenderUpgrade"]
+transform = Transform3D(0.2200, 0.0000, -0.0000, 0.0000, -0.0000, 0.2200, -0.0000, -0.2200, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="glass_copy_low" type="Node3D" parent="BlenderUpgrade/BlenderPBR"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="BlenderUpgrade/BlenderPBR/glass_copy_low"]
+[node name="CollisionShape3D" parent="BlenderUpgrade/BlenderPBR/glass_copy_low/MeshCollider"]
+ shape = SubResource("sh3")
+[node name="glass_copy_low_001" type="Node3D" parent="BlenderUpgrade/BlenderPBR"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="BlenderUpgrade/BlenderPBR/glass_copy_low_001"]
+[node name="CollisionShape3D" parent="BlenderUpgrade/BlenderPBR/glass_copy_low_001/MeshCollider"]
+ shape = SubResource("sh4")

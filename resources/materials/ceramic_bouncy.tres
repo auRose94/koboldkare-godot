@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/bouncy.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/1675dc4f366711a12bdeb7afa2463f54cd5eaa47.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/b941acae9d40e2116eed1763750ec35e73d73120.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/69b4dd8b3041bfe9fd7e61807bb41a5322965dc9.png" id="4_tex"]
+
+[resource]
+resource_name = "ceramic_bouncy"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseColorMap = ExtResource("2_tex")
+shader_parameter/_NormalMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_BounceOffset = 0.0
+shader_parameter/_BounceAmount = 0.0
+shader_parameter/_BaseColorMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_NormalMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

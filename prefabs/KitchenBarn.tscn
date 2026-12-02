@@ -1,0 +1,1712 @@
+[gd_scene format=3 load_steps=137]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="3"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/GenericReagentContainer.gd" id="4"]
+[ext_resource type="PackedScene" path="res://maps/Overpass69/Overpass69_DisplayPart_TaperedMesh.gltf" id="5"]
+[ext_resource type="PackedScene" path="res://maps/CavernousCove_Scene/CavernousCove_Scene_Fluid_Cube.gltf" id="6"]
+[ext_resource type="PackedScene" path="res://models/props_recovered/Torus.gltf" id="7"]
+[ext_resource type="PackedScene" path="res://maps/CavernousCove_Scene/CavernousCove_Scene_DisplayPart_Cylinder.gltf" id="8"]
+[ext_resource type="Material" path="res://resources/materials/Chrome__MappedDecalable.tres" id="9"]
+[ext_resource type="PackedScene" path="res://maps/MainMap__/MainMap___Cylinder.001_Cylinder.001.gltf" id="10"]
+[ext_resource type="PackedScene" path="res://models/props_recovered/Glass.gltf" id="11"]
+[ext_resource type="Material" path="res://resources/materials/Pipes.tres" id="12"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/BreedingStation.gd" id="13"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 1.09
+[sub_resource type="ConcavePolygonShape3D" id="sh2"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh3"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh4"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh5"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh6"]
+radius = 0.2
+height = 0.94
+[sub_resource type="BoxShape3D" id="sh7"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh8"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh9"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh10"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh11"]
+size = Vector3(0.9363, 2.15616, 0.850308)
+[sub_resource type="ConcavePolygonShape3D" id="sh12"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh13"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh14"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh15"]
+size = Vector3(0.00486049, 0.00395226, 0.00277622)
+[sub_resource type="ConcavePolygonShape3D" id="sh16"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh17"]
+size = Vector3(1.0034, 2.11043, 1.42101)
+[sub_resource type="ConcavePolygonShape3D" id="sh18"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh19"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh20"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh21"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh22"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh23"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh24"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh25"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh26"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh27"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh28"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh29"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh30"]
+size = Vector3(2, 3.77444, 0.203535)
+[sub_resource type="BoxShape3D" id="sh31"]
+size = Vector3(0.201531, 3.77444, 1.61392)
+[sub_resource type="BoxShape3D" id="sh32"]
+size = Vector3(2, 0.187674, 1.61392)
+[sub_resource type="BoxShape3D" id="sh33"]
+size = Vector3(2, 0.195967, 1.61392)
+[sub_resource type="BoxShape3D" id="sh34"]
+size = Vector3(0.214902, 3.77444, 1.61392)
+[sub_resource type="ConcavePolygonShape3D" id="sh35"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh36"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh37"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh38"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh39"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh40"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh41"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh42"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh43"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh44"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh45"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh46"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh47"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh48"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh49"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh50"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh51"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh52"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh53"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh54"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh55"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh56"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh57"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh58"]
+size = Vector3(15.9097, 13.5064, 20.0157)
+[sub_resource type="BoxShape3D" id="sh59"]
+size = Vector3(1, 1, 1)
+[sub_resource type="ConcavePolygonShape3D" id="sh60"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh61"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh62"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh63"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh64"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh65"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh66"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh67"]
+size = Vector3(1, 1, 1)
+[sub_resource type="ConcavePolygonShape3D" id="sh68"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh69"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh70"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh71"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh72"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh73"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh74"]
+size = Vector3(0.92, 1.18, 1.54)
+[sub_resource type="BoxShape3D" id="sh75"]
+size = Vector3(6.82676, 6.03766, 8.60439)
+[sub_resource type="ConcavePolygonShape3D" id="sh76"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh77"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh78"]
+size = Vector3(1, 1, 1)
+[sub_resource type="ConcavePolygonShape3D" id="sh79"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh80"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh81"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh82"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh83"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh84"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh85"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh86"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh87"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh88"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh89"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh90"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh91"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh92"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh93"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh94"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh95"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh96"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh97"]
+data = PackedVector3Array()
+[sub_resource type="ConcavePolygonShape3D" id="sh98"]
+data = PackedVector3Array()
+[sub_resource type="CapsuleShape3D" id="sh99"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh100"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh101"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh102"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh103"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh104"]
+radius = 0.5
+height = 2
+[sub_resource type="BoxShape3D" id="sh105"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh106"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh107"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh108"]
+size = Vector3(0.4, 0.4, 0.4)
+[sub_resource type="ConcavePolygonShape3D" id="sh109"]
+data = PackedVector3Array()
+[sub_resource type="CapsuleShape3D" id="sh110"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh111"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh112"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh113"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh114"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh115"]
+radius = 0.5
+height = 2
+[sub_resource type="BoxShape3D" id="sh116"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh117"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh118"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh119"]
+radius = 0.27
+height = 0.96
+[sub_resource type="ConcavePolygonShape3D" id="sh120"]
+data = PackedVector3Array()
+[sub_resource type="BoxShape3D" id="sh121"]
+size = Vector3(1, 1, 1)
+[sub_resource type="CapsuleShape3D" id="sh122"]
+radius = 0.5
+height = 2
+[sub_resource type="CapsuleShape3D" id="sh123"]
+radius = 0.5
+height = 2
+
+[node name="KitchenBarn" type="Node3D"]
+
+[node name="KitchenBarn" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Interactives" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Blender" type="Node3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0000, -1.4167, -0.0000, 0.0000, -0.0000, -1.4167, 1.4167, 0.0000, -0.0000, 12.1353, 1.6632, 0.4226)
+[node name="ElectricBlender" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -6918133625324932606}, "m_Name": "", "constructed": 0, "trackedConstructedObjects": [{"m_FileID": 0, "m_PathID": 6202}], "suckZone": {"m_FileID": 0, "m_PathID": 32648}, "suckingIDs": [], "stream": {"m_FileID": 0, "m_PathID": 37041}, "container": {"m_FileID": 0, "m_PathID": 35440}, "poof": {"m_FileID": 0, "m_PathID": 34522}, "grindSound": {"m_FileID": 9, "m_PathID": 3526504885300230306}, "_unityClass": "ElectricBlender"}
+[node name="ElectricBlender" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 1423499007127723111}, "m_Name": "", "startingMaxVolume": 3.40282e+38, "type": 0, "OnChange": {"m_PersistentCalls": {"m_Calls": []}}, "OnFilled": {"m_PersistentCalls": {"m_Calls": []}}, "OnEmpty": {"m_PersistentCalls": {"m_Calls": []}}, "startingReagents": [], "_unityClass": "GenericReagentContainer"}
+[node name="SphereCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Blender"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Blender/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="ElectricBlender" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ElectricBlender"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5545257795924256171}, "m_Name": "", "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"m_FileID": 0, "m_PathID": 35441}, {"m_FileID": 0, "m_PathID": 35440}, {"m_FileID": 0, "m_PathID": 37041}], "sceneViewId": 45, "InstantiationId": 0, "isRuntimeInstantiated": 0, "_unityClass": "PhotonView"}
+[node name="Poof" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.8200)
+[node name="SuckLocation" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.8730)
+[node name="Blender" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+transform = Transform3D(0.2222, 0.0000, -0.0000, 0.0000, 0.2222, -0.0000, -0.0000, -0.0000, 0.2222, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Blender/Blender"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Blender/Blender/MeshCollider"]
+ shape = SubResource("sh2")
+[node name="BlenderPBR" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+transform = Transform3D(0.2200, 0.0000, -0.0000, 0.0000, -0.0000, 0.2200, -0.0000, -0.2200, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="glass_copy_low" type="Node3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR/glass_copy_low"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR/glass_copy_low/MeshCollider"]
+ shape = SubResource("sh3")
+[node name="glass_copy_low_001" type="Node3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR/glass_copy_low_001"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Blender/BlenderPBR/glass_copy_low_001/MeshCollider"]
+ shape = SubResource("sh4")
+[node name="FluidOutputNew" type="Node3D" parent="KitchenBarn/Interactives/Blender"]
+transform = Transform3D(7.3770, -0.0000, 0.0000, -0.0000, -6.9081, -2.5881, 0.0000, 2.5881, -6.9081, 0.0000, 0.4531, -0.0739)
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/Blender/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2514023464519428145}, "m_Name": "", "meshFlipbookData": {"m_FileID": 8, "m_PathID": 816207732048151826}, "_unityClass": "MeshFlipbookDisplay"}
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/Blender/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -449086229571449298}, "m_Name": "", "localRootForward": Vector3(-0, -1, 0), "localRootUp": Vector3(0, 0, 1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 14100}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 21807}, "mask": -1}], "fluidLength": 5, "decalProjector": {"m_FileID": 2, "m_PathID": 1986008788561639186}, "decalProjectorSubtractive": {"m_FileID": 2, "m_PathID": 5990313839384641963}, "splatter": {"m_FileID": 0, "m_PathID": 34622}, "splatterSounds": {"m_FileID": 9, "m_PathID": 5645674767894499310}, "waterSpraySound": {"m_FileID": 9, "m_PathID": 3189574210441155759}, "waterRadiusCollision": 0.25, "body": {"m_FileID": 0, "m_PathID": 0}, "_unityClass": "FluidStream"}
+[node name="Splatter" type="Node3D" parent="KitchenBarn/Interactives/Blender/FluidOutputNew"]
+transform = Transform3D(0.1356, 0.0000, 0.0000, -0.0000, -0.1139, 0.0735, -0.0000, -0.0735, -0.1139, 0.0000, -0.0049, -0.0444)
+[node name="BreedingMount" type="RigidBody3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0000, 0.0000, -1.4167, 0.0000, 1.4167, -0.0000, 1.4167, -0.0000, 0.0000, 2.6405, 0.0496, -6.0248)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/BoxCollider"]
+ shape = SubResource("sh5")
+[node name="ProceduralDeformation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ProceduralDeformation"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -1874898824535055425}, "m_Name": "", "penetrableTargets": [{"m_FileID": 0, "m_PathID": 36080}], "renderTargets": [{"m_FileID": 0, "m_PathID": 33112}], "detailOnly": 0, "_unityClass": "ProceduralDeformation"}
+[node name="ProceduralDeformation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ProceduralDeformation"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -5010246529282604854}, "m_Name": "", "points": [{"m_FileID": 0, "m_PathID": 14178}, {"m_FileID": 0, "m_PathID": 14177}], "listeners": [{"rid": 0}, {"rid": 1}], "actualHoleStartT": 0, "references": {"version": 2, "RefIds": [{"rid": 0, "type": {"class": "LengthwiseBoneDepthPenetrableListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0.285, "targetTransform": {"m_FileID": 0, "m_PathID": 15624}, "girthScaleMultiplier": 10}}, {"rid": 1, "type": {"class": "SimpleBlendshapeListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0.026, "offsetCorrectionBone": {"m_FileID": 0, "m_PathID": 14548}, "targets": [{"skinnedMeshRenderer": {"m_FileID": 0, "m_PathID": 33112}, "blendshapeName": "Entrance", "blendshapeID": 0}], "baseGirthRadius": 0.02, "blendShapeGirthRadius": 0.13, "overdrive": 1}}]}, "_unityClass": "Penetrable"}
+[node name="ProceduralDeformation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ProceduralDeformation"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5943094928966865930}, "m_Name": "", "constructed": 0, "trackedConstructedObjects": [{"m_FileID": 0, "m_PathID": 5980}], "useSprite": {"m_FileID": 5, "m_PathID": -598740298880058731}, "station": {"m_FileID": 0, "m_PathID": 36820}, "stream": {"m_FileID": 0, "m_PathID": 37184}, "_unityClass": "BreedingMount"}
+[node name="ProceduralDeformation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:ProceduralDeformation"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5545257795924256171}, "m_Name": "", "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"m_FileID": 0, "m_PathID": 36237}, {"m_FileID": 0, "m_PathID": 37184}], "sceneViewId": 55, "InstantiationId": 0, "isRuntimeInstantiated": 0, "_unityClass": "PhotonView"}
+[node name="Exit" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0060, 0.8819, -3.9396)
+[node name="Entrance" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0048, 0.8823, -0.3991)
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh6")
+[node name="Cube__1_" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder"]
+transform = Transform3D(0.0902, 0.0000, -0.0000, 0.0000, 0.0843, 0.2885, -0.0000, -0.0321, 0.7572, 0.0000, -0.6630, -0.4000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__1_/BoxCollider"]
+ shape = SubResource("sh7")
+[node name="Cube__3_" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder"]
+transform = Transform3D(0.0142, -0.0826, -0.3325, 0.0832, 0.0243, -0.2477, 0.0318, -0.0269, 0.7961, -0.2660, -1.2000, -0.3670)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__3_/BoxCollider"]
+ shape = SubResource("sh8")
+[node name="Cube__2_" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder"]
+transform = Transform3D(0.0289, -0.0785, 0.3373, 0.0839, 0.0192, -0.2705, 0.0164, 0.0402, 0.7866, 0.2520, -1.1880, -0.4050)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube__2_/BoxCollider"]
+ shape = SubResource("sh9")
+[node name="Cube" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder"]
+transform = Transform3D(0.1936, 0.0000, -0.0000, 0.0000, 0.1936, -0.0000, -0.0000, -0.0000, 0.4170, -0.0090, -1.0230, -0.5840)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/BreedingMount/Cylinder/Cube/BoxCollider"]
+ shape = SubResource("sh10")
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/AnimationStation"]
+ script = ExtResource("2")
+[node name="FluidOutputNew" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(7.3770, -0.0000, -0.0000, 0.0000, -1.9093, -7.1256, 0.0000, 7.1256, -1.9093, 0.0007, 0.5617, -1.3571)
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2514023464519428145}, "m_Name": "", "meshFlipbookData": {"m_FileID": 8, "m_PathID": 816207732048151826}, "_unityClass": "MeshFlipbookDisplay"}
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -449086229571449298}, "m_Name": "", "localRootForward": Vector3(-0, -1, 0), "localRootUp": Vector3(0, 0, 1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 14280}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 21532}, "mask": -1}], "fluidLength": 5, "decalProjector": {"m_FileID": 2, "m_PathID": 1986008788561639186}, "decalProjectorSubtractive": {"m_FileID": 2, "m_PathID": 5990313839384641963}, "splatter": {"m_FileID": 0, "m_PathID": 34573}, "splatterSounds": {"m_FileID": 9, "m_PathID": 5645674767894499310}, "waterSpraySound": {"m_FileID": 9, "m_PathID": 3189574210441155759}, "waterRadiusCollision": 0.25, "body": {"m_FileID": 0, "m_PathID": 0}, "_unityClass": "FluidStream"}
+[node name="Splatter" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/FluidOutputNew"]
+transform = Transform3D(0.1356, 0.0000, 0.0000, -0.0000, -0.1139, 0.0735, -0.0000, -0.0735, -0.1139, 0.0000, -0.0049, -0.0444)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Armature"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Overpenetrate" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Armature/Root"]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0052, 0.8822, -1.4082)
+[node name="Overpenetrate_end" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Armature/Root/Overpenetrate"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2965, -0.0000)
+[node name="Entrance" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Armature/Root"]
+transform = Transform3D(-0.6266, 0.0259, -0.7789, 0.7789, -0.0124, -0.6270, -0.0259, -0.9996, -0.0124, -0.0048, 0.8823, -0.3991)
+[node name="Entrance_end" type="Node3D" parent="KitchenBarn/Interactives/BreedingMount/Armature/Root/Entrance"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2965, -0.0000)
+[node name="MilkingTable" type="Node3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, -0.0000, -1.4167, -1.4167, 0.0000, -0.0000, 1.7380, -0.0156, -2.6567)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/MilkingTable"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/MilkingTable/BoxCollider"]
+ shape = SubResource("sh11")
+[node name="MilkingTable" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MilkingTable"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 1100572514129424140}, "m_Name": "", "constructed": 0, "trackedConstructedObjects": [{"m_FileID": 0, "m_PathID": 7209}], "milkingSprite": {"m_FileID": 5, "m_PathID": 4206299088572217466}, "stations": [{"m_FileID": 0, "m_PathID": 37179}, {"m_FileID": 0, "m_PathID": 37101}], "stream": {"m_FileID": 0, "m_PathID": 36205}, "_unityClass": "MilkingTable"}
+[node name="MilkingTable" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MilkingTable"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 5545257795924256171}, "m_Name": "", "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 1, "observableSearch": 2, "ObservedComponents": [{"m_FileID": 0, "m_PathID": 36927}, {"m_FileID": 0, "m_PathID": 36205}], "sceneViewId": 97, "InstantiationId": 0, "isRuntimeInstantiated": 0, "_unityClass": "PhotonView"}
+[node name="FluidOutputNew" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+transform = Transform3D(7.3770, -0.0000, -0.0000, -0.0000, -6.7316, -3.0175, 0.0000, 3.0175, -6.7316, 0.0090, 2.0930, -0.2030)
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2514023464519428145}, "m_Name": "", "meshFlipbookData": {"m_FileID": 8, "m_PathID": 816207732048151826}, "_unityClass": "MeshFlipbookDisplay"}
+[node name="MeshFlipbookDisplay" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable/FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:MeshFlipbookDisplay"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -449086229571449298}, "m_Name": "", "localRootForward": Vector3(-0, -1, 0), "localRootUp": Vector3(0, 0, 1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15692}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 22477}, "mask": -1}], "fluidLength": 5, "decalProjector": {"m_FileID": 2, "m_PathID": 1986008788561639186}, "decalProjectorSubtractive": {"m_FileID": 2, "m_PathID": 5990313839384641963}, "splatter": {"m_FileID": 0, "m_PathID": 34552}, "splatterSounds": {"m_FileID": 9, "m_PathID": 5645674767894499310}, "waterSpraySound": {"m_FileID": 9, "m_PathID": 3189574210441155759}, "waterRadiusCollision": 0.25, "body": {"m_FileID": 0, "m_PathID": 0}, "_unityClass": "FluidStream"}
+[node name="Splatter" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable/FluidOutputNew"]
+transform = Transform3D(0.1356, 0.0000, 0.0000, -0.0000, -0.1139, 0.0735, -0.0000, -0.0735, -0.1139, 0.0000, -0.0049, -0.0444)
+[node name="LayingStation" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+transform = Transform3D(-1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 0.0000, -1.0000, 0.0000, 0.0000, -1.0090)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable/LayingStation"]
+ script = ExtResource("2")
+[node name="MilkingStation" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+transform = Transform3D(-0.0000, -0.0000, -1.0000, 1.0000, 0.0000, -0.0000, 0.0000, -1.0000, -0.0000, -1.1900, 1.3830, 0.3020)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable/MilkingStation"]
+ script = ExtResource("2")
+[node name="MilkingTable" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+transform = Transform3D(100.0000, 0.0000, -0.0000, 0.0000, 100.0000, -0.0000, -0.0000, -0.0000, 100.0000, 0.0000, 0.0000, -0.0190)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/MilkingTable/MilkingTable"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/MilkingTable/MilkingTable/MeshCollider"]
+ shape = SubResource("sh12")
+[node name="MilkingTable_Variant" type="Node3D" parent="KitchenBarn/Interactives/MilkingTable"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/MilkingTable/MilkingTable_Variant"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/MilkingTable/MilkingTable_Variant/MeshCollider"]
+ shape = SubResource("sh13")
+[node name="SimpleSink" type="Node3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0000, 0.0000, -1.4167, -0.0000, 1.4167, 0.0000, 1.4167, 0.0000, 0.0000, 12.1910, -0.0300, 2.1673)
+[node name="Sink" type="Node3D" parent="KitchenBarn/Interactives/SimpleSink"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleSink/Sink"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleSink/Sink/MeshCollider"]
+ shape = SubResource("sh14")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleSink/Sink"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleSink/Sink/BoxCollider"]
+ shape = SubResource("sh15")
+[node name="Sinkbasin" type="Node3D" parent="KitchenBarn/Interactives/SimpleSink"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin/MeshCollider"]
+ shape = SubResource("sh16")
+[node name="FluidVolume" type="Node3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin"]
+transform = Transform3D(0.0079, 0.0000, -0.0000, 0.0000, -0.0000, 0.0074, -0.0000, -0.0032, -0.0000, 0.0000, 0.0000, -0.0077)
+[node name="GenericFluidVolume" type="Node3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin/FluidVolume"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:GenericFluidVolume"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 70364959664722747}, "m_Name": "", "fillRate": 5, "fluidScaler": {"m_FileID": 0, "m_PathID": 15852}, "fluidRenderers": [{"m_FileID": 0, "m_PathID": 22275}], "decalDipMaterial": {"m_FileID": 2, "m_PathID": -513540187897657451}, "decalClearMaterial": {"m_FileID": 2, "m_PathID": -5464838563795927356}, "fluidHitboxes": [{"m_FileID": 0, "m_PathID": 32066}], "volumeContainer": {"m_FileID": 3, "m_PathID": 2460653980987010104}, "drainStart": {"m_PersistentCalls": {"m_Calls": [{"m_Target": {"m_FileID": 3, "m_PathID": 556477896257743928}, "m_TargetAssemblyTypeName": "UnityEngine.AudioSource, UnityEngine", "m_MethodName": "Play", "m_Mode": 1, "m_Arguments": {"m_ObjectArgument": {"m_FileID": 0, "m_PathID": 0}, "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine", "m_IntArgument": 0, "m_FloatArgument": 0, "m_StringArgument": "", "m_BoolArgument": 0}, "m_CallState": 2}]}}, "drainEnd": {"m_PersistentCalls": {"m_Calls": []}}, "_unityClass": "GenericFluidVolume"}
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin/FluidVolume"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin/FluidVolume/BoxCollider"]
+ shape = SubResource("sh17")
+[node name="Fluid" type="Node3D" parent="KitchenBarn/Interactives/SimpleSink/Sinkbasin/FluidVolume"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="SimpleOven" type="Node3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0204, -0.0012, -1.4166, -0.0089, 1.4167, -0.0013, 1.4165, 0.0089, 0.0204, 12.2510, -0.0300, -1.2527)
+[node name="Door" type="Node3D" parent="KitchenBarn/Interactives/SimpleOven"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.2562, 0.4733)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleOven/Door"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleOven/Door/MeshCollider"]
+ shape = SubResource("sh18")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/SimpleOven/Door"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/SimpleOven/Door"]
+ script = ExtResource("3")
+[node name="OvenFrame" type="Node3D" parent="KitchenBarn/Interactives/SimpleOven"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.0000, 0.0525)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleOven/OvenFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleOven/OvenFrame/MeshCollider"]
+ shape = SubResource("sh19")
+[node name="Grate" type="Node3D" parent="KitchenBarn/Interactives/SimpleOven"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0000, 0.4283, 0.0957)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/SimpleOven/Grate"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/SimpleOven/Grate/MeshCollider"]
+ shape = SubResource("sh20")
+[node name="Fridge" type="Node3D" parent="KitchenBarn/Interactives"]
+transform = Transform3D(0.0143, -0.9916, 0.0009, -0.0062, -0.0009, -0.9917, 0.9916, 0.0143, -0.0062, 12.3110, -0.1200, 5.5872)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Fridge"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Fridge/MeshCollider"]
+ shape = SubResource("sh21")
+[node name="FridgeCold" type="Node3D" parent="KitchenBarn/Interactives/Fridge"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -2.1140)
+[node name="FridgeHumAudio" type="Node3D" parent="KitchenBarn/Interactives/Fridge"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AmbienceAudio" type="Node3D" parent="KitchenBarn/Interactives/Fridge/FridgeHumAudio"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:AmbienceAudio"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -7814706875658332588}, "m_Name": "", "shouldInterruptMusic": 0, "_unityClass": "AmbienceAudio"}
+[node name="BotDoor" type="Node3D" parent="KitchenBarn/Interactives/Fridge"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.7954, 0.8298, -2.1592)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Fridge/BotDoor"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Fridge/BotDoor/MeshCollider"]
+ shape = SubResource("sh22")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/Fridge/BotDoor"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/Fridge/BotDoor"]
+ script = ExtResource("3")
+[node name="TopDoor" type="Node3D" parent="KitchenBarn/Interactives/Fridge"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.7954, 0.8298, -2.1592)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Interactives/Fridge/TopDoor"]
+[node name="CollisionShape3D" parent="KitchenBarn/Interactives/Fridge/TopDoor/MeshCollider"]
+ shape = SubResource("sh23")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/Fridge/TopDoor"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Interactives/Fridge/TopDoor"]
+ script = ExtResource("3")
+[node name="Decor" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 6.7900, 0.0000, -0.0000)
+[node name="Rug" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-0.0158, -2.0628, 0.0000, -0.0000, 0.0000, 0.7527, -2.9594, 0.0110, -0.0000, 3.6180, 0.0250, 2.2073)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Rug"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Rug/MeshCollider"]
+ shape = SubResource("sh24")
+[node name="Shoplight__7_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-99.7239, -6.7350, -3.1291, -6.7495, 99.7713, 0.3617, 3.0975, 0.5719, -99.9504, 0.4400, 9.3710, 5.3475)
+[node name="Shoplight__5_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-99.7239, -6.8319, -2.9115, -6.7495, 99.7316, -2.8376, 3.0975, -2.6332, -99.9174, 0.1450, 10.0840, -2.6150)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Shoplight__5_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Shoplight__5_/MeshCollider"]
+ shape = SubResource("sh25")
+[node name="Shoplight__6_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-99.7541, -6.6857, -2.1030, -6.7275, 99.7538, 1.9841, 1.9651, 2.1207, -99.9582, 0.2970, 9.4230, 0.8170)
+[node name="Shoplight__3_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-91.5743, 40.0709, -2.9115, 40.1475, 91.5430, -2.8376, 1.5282, -3.7674, -99.9173, 5.6310, 5.7793, -2.3780)
+[node name="Shoplight__8_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-95.1439, 30.7518, -1.4030, 30.7462, 95.1541, 0.6059, 1.5214, 0.1451, -99.9883, 5.7280, 5.6487, 6.6028)
+[node name="Shoplight__4_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-91.5742, 40.1152, -2.2189, 40.1475, 91.5784, -1.2559, 1.5282, -2.0409, -99.9674, 5.7060, 5.5722, -6.6288)
+[node name="Shoplight__2_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-91.5743, 40.1765, 0.0000, 40.1475, 91.5080, 3.8038, 1.5282, 3.4833, -99.9276, 5.7280, 5.8117, 2.3784)
+[node name="ChairPrefab__5_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-1.3369, -0.0000, 0.4687, -0.0000, 1.4167, 0.0000, -0.4687, -0.0000, -1.3369, 0.6590, -0.0340, 7.4512)
+[node name="ChairPBR" type="Node3D" parent="KitchenBarn/Decor/ChairPrefab__5_"]
+transform = Transform3D(66.9236, -0.0000, -0.0000, 0.0000, -0.0000, -66.9236, 0.0000, 66.9236, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/ChairPrefab__5_/ChairPBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/ChairPrefab__5_/ChairPBR/MeshCollider"]
+ shape = SubResource("sh26")
+[node name="Chair" type="Node3D" parent="KitchenBarn/Decor/ChairPrefab__5_"]
+transform = Transform3D(0.8400, 0.0000, -0.0000, -0.0000, 0.8400, 0.0000, 0.0000, 0.0000, 0.8400, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="KitchenBarn/Decor/ChairPrefab__5_/Chair"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/ChairPrefab__5_/Chair/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/ChairPrefab__5_/Chair/default/MeshCollider"]
+ shape = SubResource("sh27")
+[node name="KitchenTableRoundPrefab" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -1.1590, 0.0030, 6.6473)
+[node name="KitchenTableRound" type="Node3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab"]
+transform = Transform3D(0.9917, 0.0000, -0.0000, 0.0000, 0.9917, -0.0000, -0.0000, -0.0000, 0.9917, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab/KitchenTableRound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab/KitchenTableRound/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab/KitchenTableRound/default/MeshCollider"]
+ shape = SubResource("sh28")
+[node name="KitchenTable2PBR" type="Node3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab"]
+transform = Transform3D(99.1600, -0.0000, -0.0000, 0.0000, -0.0000, -99.1600, 0.0000, 99.1600, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab/KitchenTable2PBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/KitchenTableRoundPrefab/KitchenTable2PBR/MeshCollider"]
+ shape = SubResource("sh29")
+[node name="Basket__2_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(0.8111, 0.0000, -0.0000, -0.0000, -0.0000, -0.8111, -0.0000, 0.8111, -0.0000, 5.3240, 0.0000, -5.9342)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Basket__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Basket__2_/BoxCollider"]
+ shape = SubResource("sh30")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Basket__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Basket__2_/BoxCollider"]
+ shape = SubResource("sh31")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Basket__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Basket__2_/BoxCollider"]
+ shape = SubResource("sh32")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Basket__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Basket__2_/BoxCollider"]
+ shape = SubResource("sh33")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Decor/Basket__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/Basket__2_/BoxCollider"]
+ shape = SubResource("sh34")
+[node name="SimpleCabinet__2_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-0.0000, 0.0000, -0.9917, 0.0000, 0.9917, 0.0000, 0.9917, -0.0000, -0.0000, 5.3910, -0.0300, 3.8273)
+[node name="CabinetDoorR" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__2_"]
+transform = Transform3D(-100.0000, -0.0000, 0.0000, -0.0000, 0.0000, -100.0000, 0.0000, 100.0000, 0.0000, 0.8275, 0.6038, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh35")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh36")
+[node name="CabinetFrame" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__2_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0042, 0.0000, -0.0007)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh37")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh38")
+[node name="CabinetDoorL" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__2_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, -0.8284, 1.0034, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh39")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__2_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh40")
+[node name="SimpleCabinet__3_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-0.0000, 0.0000, -0.9917, 0.0000, 0.9917, 0.0000, 0.9917, -0.0000, -0.0000, 5.3910, -0.0300, 7.3573)
+[node name="CabinetDoorR" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__3_"]
+transform = Transform3D(-100.0000, -0.0000, 0.0000, -0.0000, 0.0000, -100.0000, 0.0000, 100.0000, 0.0000, 0.8275, 0.6038, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh41")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh42")
+[node name="CabinetFrame" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__3_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0042, 0.0000, -0.0007)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh43")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh44")
+[node name="CabinetDoorL" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__3_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, -0.8284, 1.0034, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh45")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__3_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh46")
+[node name="SimpleCabinet__1_" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-0.0000, 0.0000, -0.9917, 0.0000, 0.9917, 0.0000, 0.9917, -0.0000, -0.0000, 5.4010, -0.0200, 0.4473)
+[node name="CabinetDoorR" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__1_"]
+transform = Transform3D(-100.0000, -0.0000, 0.0000, -0.0000, 0.0000, -100.0000, 0.0000, 100.0000, 0.0000, 0.8275, 0.6038, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh47")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh48")
+[node name="CabinetFrame" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__1_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0042, 0.0000, -0.0007)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh49")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh50")
+[node name="CabinetDoorL" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet__1_"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, -0.8284, 1.0034, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh51")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet__1_/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh52")
+[node name="SimpleCabinet" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(-0.0000, -0.0000, -0.9917, -0.0000, 0.9917, -0.0000, 0.9917, 0.0000, -0.0000, 5.4010, -0.0200, -2.9928)
+[node name="CabinetDoorR" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet"]
+transform = Transform3D(-100.0000, -0.0000, 0.0000, -0.0000, 0.0000, -100.0000, 0.0000, 100.0000, 0.0000, 0.8275, 0.6038, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetDoorR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetDoorR/MeshCollider"]
+ shape = SubResource("sh53")
+[node name="CabinetFrame" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, 0.0042, 0.0000, -0.0007)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetFrame"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetFrame/MeshCollider"]
+ shape = SubResource("sh54")
+[node name="CabinetDoorL" type="Node3D" parent="KitchenBarn/Decor/SimpleCabinet"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, -0.8284, 1.0034, 0.6631)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetDoorL"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/SimpleCabinet/CabinetDoorL/MeshCollider"]
+ shape = SubResource("sh55")
+[node name="BarrelPrefab" type="Node3D" parent="KitchenBarn/Decor"]
+transform = Transform3D(1.4039, 0.0000, -0.0000, 0.0000, 1.4039, -0.0000, -0.0000, -0.0000, 1.4039, -4.6434, -0.0290, 7.2864)
+[node name="BarrelPBR" type="Node3D" parent="KitchenBarn/Decor/BarrelPrefab"]
+transform = Transform3D(100.0000, -0.0000, 0.0000, 0.0000, 0.0000, 100.0000, -0.0000, -100.0000, 0.0000, 0.0000, 0.8690, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/BarrelPrefab/BarrelPBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/BarrelPrefab/BarrelPBR/MeshCollider"]
+ shape = SubResource("sh56")
+[node name="Barrel" type="Node3D" parent="KitchenBarn/Decor/BarrelPrefab"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Decor/BarrelPrefab/Barrel"]
+[node name="CollisionShape3D" parent="KitchenBarn/Decor/BarrelPrefab/Barrel/MeshCollider"]
+ shape = SubResource("sh57")
+[node name="Lighting" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.4167, 0.0000, -0.0000, 0.0000, 1.4167, -0.0000, -0.0000, -0.0000, 1.4167, 7.3638, 0.0000, -0.0000)
+[node name="LightprobeVolume" type="Node3D" parent="KitchenBarn/Lighting"]
+transform = Transform3D(0.7059, 0.0000, -0.0000, 0.0000, 0.7059, -0.0000, -0.0000, -0.0000, 0.7059, -0.2420, 0.0000, 0.0051)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Lighting/LightprobeVolume"]
+[node name="CollisionShape3D" parent="KitchenBarn/Lighting/LightprobeVolume/BoxCollider"]
+ shape = SubResource("sh58")
+[node name="Reflection_Probe" type="Node3D" parent="KitchenBarn/Lighting"]
+transform = Transform3D(0.7059, 0.0000, -0.0000, 0.0000, 0.7059, -0.0000, -0.0000, -0.0000, 0.7059, -0.2420, 3.0730, 0.1320)
+[node name="HungBrazier__6_" type="Node3D" parent="KitchenBarn/Lighting"]
+transform = Transform3D(0.6790, -0.1036, 0.1348, 0.1016, 0.6923, 0.0202, -0.1363, 0.0000, 0.6866, -4.3794, 3.0352, 3.0468)
+[node name="Point_Light" type="Light" parent="KitchenBarn/Lighting/HungBrazier__6_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -1.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.8210, -0.0000)
+[node name="Light" type="Light" parent="KitchenBarn/Lighting/HungBrazier__6_/Point_Light"]
+ light_color = Color(1, 0.96934, 0.938679, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Lighting/HungBrazier__6_/Point_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="default" type="Node3D" parent="KitchenBarn/Lighting/HungBrazier__6_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="HungBrazier__5_" type="Node3D" parent="KitchenBarn/Lighting"]
+transform = Transform3D(0.6790, -0.1036, 0.1348, 0.1016, 0.6923, 0.0202, -0.1363, 0.0000, 0.6866, -4.3808, 3.0352, -3.0779)
+[node name="Point_Light" type="Light" parent="KitchenBarn/Lighting/HungBrazier__5_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -1.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.8210, -0.0000)
+[node name="Light" type="Light" parent="KitchenBarn/Lighting/HungBrazier__5_/Point_Light"]
+ light_color = Color(1, 0.96934, 0.938679, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Lighting/HungBrazier__5_/Point_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="default" type="Node3D" parent="KitchenBarn/Lighting/HungBrazier__5_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="FoundationCollider" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(12.3159, 0.0000, -0.0000, 0.0000, 3.5158, -0.0000, -0.0000, -0.0000, 17.9510, 7.0700, -1.7800, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/FoundationCollider"]
+[node name="CollisionShape3D" parent="KitchenBarn/FoundationCollider/BoxCollider"]
+ shape = SubResource("sh59")
+[node name="Cube__1_" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, 0.0000, -1.4167, -1.4167, -0.0000, 0.0000, 2.8400, 0.2100, 2.4700)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Cube__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__1_/MeshCollider"]
+ shape = SubResource("sh60")
+[node name="Greenhouse" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(-1.4167, 0.0000, -2.8334, 0.0000, 1.4167, -0.0000, 2.8334, -0.0000, -1.4167, -23.5700, 0.5200, 4.1600)
+[node name="Debris" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CardboardBoxLarge__3_" type="Node3D" parent="KitchenBarn/Greenhouse/Debris"]
+transform = Transform3D(0.0347, 0.0000, -0.3514, 0.0000, 0.3681, -0.0000, 0.3959, -0.0000, 0.0308, 2.2227, 0.8788, 0.2580)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__3_/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__3_/default/MeshCollider"]
+ shape = SubResource("sh61")
+[node name="CardboardBoxLarge__2_" type="Node3D" parent="KitchenBarn/Greenhouse/Debris"]
+transform = Transform3D(-0.0053, 0.0000, -0.5104, 0.0000, 0.5326, -0.0000, 1.0000, -0.0000, -0.0027, 2.2071, 0.0368, -0.0864)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__2_/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__2_/default/MeshCollider"]
+ shape = SubResource("sh62")
+[node name="CardboardBoxLarge" type="Node3D" parent="KitchenBarn/Greenhouse/Debris"]
+transform = Transform3D(-0.1416, 0.0000, -0.7811, 0.0000, 0.7852, -0.0000, 1.3703, -0.0000, -0.0807, -1.9180, -0.0005, 0.9919)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge/default/MeshCollider"]
+ shape = SubResource("sh63")
+[node name="CardboardBoxLarge__1_" type="Node3D" parent="KitchenBarn/Greenhouse/Debris"]
+transform = Transform3D(-0.5335, 0.0000, -0.8458, 0.0000, 1.0000, -0.0000, 0.8458, -0.0000, -0.5335, -1.2845, 0.0143, -2.5100)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__1_/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Debris/CardboardBoxLarge__1_/default/MeshCollider"]
+ shape = SubResource("sh64")
+[node name="dild__1_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -205.5380, -17.9930, -274.4450)
+[node name="CarpetStation__2_" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(0.0000, 0.0000, -1.0642, -0.0000, 1.0642, 0.0000, 1.0642, -0.0000, 0.0000, -207.0435, 18.3939, -277.2010)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_/BoxCollider"]
+ shape = SubResource("sh65")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_"]
+ script = ExtResource("3")
+[node name="CarpetAnimationStation2" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_"]
+transform = Transform3D(-0.9972, 0.0193, 0.0719, 0.0297, 0.9888, 0.1462, -0.0683, 0.1479, -0.9866, 0.3610, -0.8480, 0.1370)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_/CarpetAnimationStation2"]
+ script = ExtResource("2")
+[node name="CarpetAnimationStation2" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_"]
+transform = Transform3D(0.9972, -0.0193, -0.0719, 0.0297, 0.9888, 0.1462, 0.0683, -0.1479, 0.9866, 0.4560, -0.8620, 0.5650)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/CarpetStation__2_/CarpetAnimationStation2"]
+ script = ExtResource("2")
+[node name="InflateMachine_Variant" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(-0.0224, 0.0000, 0.9575, 0.0000, 1.3302, -0.0000, -0.9575, -0.0000, -0.0224, -207.2155, 17.5915, -276.7668)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/BoxCollider"]
+ shape = SubResource("sh66")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Tip" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5143, 0.0343)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, 0.0004, 0.0313, 0.0919)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature/Root"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0438, 0.0000)
+[node name="Dick_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature/Root/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.5053, -0.0000)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="InflateMachine_Variant" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(0.0224, 0.0000, -0.9575, -0.0000, 1.3302, 0.0000, 0.9575, -0.0000, 0.0224, -207.6170, 17.5915, -276.7600)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/BoxCollider"]
+ shape = SubResource("sh67")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+ script = ExtResource("4")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Tip" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, -0.0000, 0.5143, 0.0343)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, 0.0004, 0.0313, 0.0919)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature/Root"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0438, 0.0000)
+[node name="Dick_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/InflateMachine_Variant/GameObject/Armature/Root/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.5053, -0.0000)
+[node name="ConcreteFoundation__1_" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(0.0200, 0.0005, -0.0000, 0.0000, -0.0000, -0.2008, -0.0005, 0.0200, -0.0000, -207.6484, 17.4458, -276.7626)
+[node name="ConcreteFoundation__1_" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(-0.0200, -0.0005, -0.0000, 0.0000, -0.0000, -0.2008, 0.0005, -0.0200, -0.0000, -207.1846, 17.4458, -276.7720)
+[node name="dild_1__1_" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(0.0234, 0.0000, -0.9997, -0.0000, 1.0500, 0.0000, 0.9997, -0.0000, 0.0234, -207.6165, 17.5780, -276.7600)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15378}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33133}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/dild__1_/dild_1__1_/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="dild_1" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_"]
+transform = Transform3D(-0.0234, 0.0000, 0.9997, 0.0000, 1.0500, -0.0000, -0.9997, -0.0000, -0.0234, -207.2150, 17.5780, -276.7668)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15377}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33132}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/dild__1_/dild_1/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="TableSet02" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(0.6073, 0.0085, 0.7944, 0.0234, 0.9993, -0.0285, -0.7941, 0.0359, 0.6067, 1.5530, -0.5560, -1.4950)
+[node name="ChairPrefab" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02"]
+transform = Transform3D(0.1947, -0.0000, 0.9809, 0.0000, 1.0000, 0.0000, -0.9809, 0.0000, 0.1947, -6.4288, 0.1673, -0.4319)
+[node name="ChairPBR" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab"]
+transform = Transform3D(66.9236, -0.0000, -0.0000, 0.0000, -0.0000, -66.9236, 0.0000, 66.9236, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab/ChairPBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab/ChairPBR/MeshCollider"]
+ shape = SubResource("sh68")
+[node name="Chair" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab"]
+transform = Transform3D(0.8400, 0.0000, -0.0000, -0.0000, 0.8400, 0.0000, 0.0000, 0.0000, 0.8400, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab/Chair"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab/Chair/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab/Chair/default/MeshCollider"]
+ shape = SubResource("sh69")
+[node name="ChairPrefab__1_" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02"]
+transform = Transform3D(-0.3968, 0.0000, -0.9179, 0.0000, 1.0000, 0.0000, 0.9179, -0.0000, -0.3968, -4.2200, 0.1540, 0.2300)
+[node name="ChairPBR" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_"]
+transform = Transform3D(66.9236, -0.0000, -0.0000, 0.0000, -0.0000, -66.9236, 0.0000, 66.9236, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_/ChairPBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_/ChairPBR/MeshCollider"]
+ shape = SubResource("sh70")
+[node name="Chair" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_"]
+transform = Transform3D(0.8400, 0.0000, -0.0000, -0.0000, 0.8400, 0.0000, 0.0000, 0.0000, 0.8400, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_/Chair"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_/Chair/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/ChairPrefab__1_/Chair/default/MeshCollider"]
+ shape = SubResource("sh71")
+[node name="KitchenTableRoundPrefab" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02"]
+transform = Transform3D(0.1363, -0.0000, 0.6866, 0.0000, 0.7000, 0.0000, -0.6866, 0.0000, 0.1363, -5.3760, 0.1596, -0.2380)
+[node name="KitchenTable2PBR" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab"]
+transform = Transform3D(99.1600, -0.0000, -0.0000, 0.0000, -0.0000, -99.1600, 0.0000, 99.1600, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/KitchenTable2PBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/KitchenTable2PBR/MeshCollider"]
+ shape = SubResource("sh72")
+[node name="KitchenTableRound" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab"]
+transform = Transform3D(0.9917, 0.0000, -0.0000, 0.0000, 0.9917, -0.0000, -0.0000, -0.0000, 0.9917, 0.0000, 0.0000, -0.0000)
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/KitchenTableRound"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/KitchenTableRound/default"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/KitchenTableRound/default/MeshCollider"]
+ shape = SubResource("sh73")
+[node name="TableStation__2_" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab"]
+transform = Transform3D(1.4251, -0.0000, 0.0995, -0.0000, 1.4286, 0.0000, -0.0995, -0.0000, 1.4251, 0.3474, -0.0390, 1.8713)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_/BoxCollider"]
+ shape = SubResource("sh74")
+[node name="TableAnimationStation2" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_"]
+transform = Transform3D(-0.8347, 0.0000, -0.5507, -0.0000, 1.0000, -0.0000, 0.5507, 0.0000, -0.8347, -0.0358, 0.0195, -0.4728)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/TableSet02/KitchenTableRoundPrefab/TableStation__2_/TableAnimationStation2"]
+ script = ExtResource("2")
+[node name="LightprobeVolume" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/LightprobeVolume"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/LightprobeVolume/BoxCollider"]
+ shape = SubResource("sh75")
+[node name="Plane" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-0.7996, 0.0000, -0.0000, 0.0000, 0.7348, 0.0031, 0.0000, 0.0029, -0.7786, 0.0000, -0.4910, 0.3300)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Plane"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Plane/MeshCollider"]
+ shape = SubResource("sh76")
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.7100, -0.6540, -1.2810)
+[node name="InflateMachine_Variant__1_" type="Node3D" parent="KitchenBarn/Greenhouse/dild"]
+transform = Transform3D(0.8391, 0.0000, -0.0000, 0.0000, 1.1654, -0.0000, -0.0000, -0.0000, 0.8391, 1.1577, 0.2410, -0.5959)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/BoxCollider"]
+ shape = SubResource("sh77")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+ script = ExtResource("4")
+[node name="GenericReagentContainer" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+ script = ExtResource("4")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Tip" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5143, 0.0343)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject/Armature"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, 0.0004, 0.0313, 0.0919)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject/Armature/Root"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0438, 0.0000)
+[node name="Dick_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject/Armature/Root/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.5053, -0.0000)
+[node name="Dick" type="Node3D" parent="KitchenBarn/Greenhouse/dild/InflateMachine_Variant__1_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="BathtubStation__1_" type="Node3D" parent="KitchenBarn/Greenhouse/dild"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.1000, 0.9395, -0.2040)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_/BoxCollider"]
+ shape = SubResource("sh78")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_"]
+ script = ExtResource("3")
+[node name="BathtubStation1" type="Node3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_"]
+transform = Transform3D(1.0000, 0.0068, -0.0009, -0.0009, 0.0046, -1.0000, -0.0068, 1.0000, 0.0046, 0.0309, -0.4222, -0.0334)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/dild/BathtubStation__1_/BathtubStation1"]
+ script = ExtResource("2")
+[node name="ConcreteFoundation__2_" type="Node3D" parent="KitchenBarn/Greenhouse/dild"]
+transform = Transform3D(0.0163, -0.0000, -0.0000, 0.0000, -0.0000, -0.0718, 0.0000, 0.0163, -0.0000, 1.1577, 0.1754, -0.5679)
+[node name="dild_1" type="Node3D" parent="KitchenBarn/Greenhouse/dild"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.1577, 0.2410, -0.5959)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15383}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33127}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/dild/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/dild/dild_1/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="Shoplight__3_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(99.9144, 0.0000, -4.1361, -0.0000, 100.0000, -0.0000, 4.1361, 0.0000, 99.9144, 0.1090, 4.3730, -1.9000)
+[node name="Spot_Light" type="Light" parent="KitchenBarn/Greenhouse/Shoplight__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0004, -0.0026, 0.0001)
+[node name="Light" type="Light" parent="KitchenBarn/Greenhouse/Shoplight__3_/Spot_Light"]
+ light_color = Color(1, 0.991374, 0.929245, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Greenhouse/Shoplight__3_/Spot_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="ConcreteFoundation__5_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.4987, 0.0000, -0.0000, -0.0000, -0.0088, -2.0397, -0.0000, 1.6818, -0.0106, -0.0278, -3.0175, 0.4643)
+[node name="Shoplight" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(99.9144, 0.0000, -4.1361, -0.0000, 100.0000, -0.0000, 4.1361, 0.0000, 99.9144, -0.0497, 4.3728, 1.9354)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Shoplight"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Shoplight/MeshCollider"]
+ shape = SubResource("sh79")
+[node name="ConcreteFoundation__4_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.3211, 0.0000, -0.0000, -0.0000, -0.0079, -2.0397, -0.0000, 1.5043, -0.0106, -0.0278, -2.5175, 0.4643)
+[node name="mh" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-0.2500, 0.0000, -0.0000, 0.0000, 0.2500, 0.0000, 0.0000, -0.0000, -0.2500, 1.9990, -0.3510, -1.5120)
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh"]
+transform = Transform3D(0.0091, -0.0163, 3.3565, 3.3527, 0.2185, -0.0085, -0.1573, 4.6565, 0.0121, -0.1050, 1.7570, 0.6790)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh80")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.2826, -0.0000, 0.0004, -0.0000, 0.0504, 0.0000, -0.2824, 0.0310)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh81")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.8720, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh82")
+[node name="dild_1__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15376}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33126}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/mh/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/mh"]
+transform = Transform3D(0.0098, 0.0075, 2.8000, 0.0109, 2.8000, -0.0076, -2.8000, 0.0110, 0.0098, -5.2400, 3.4400, 3.0700)
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject"]
+transform = Transform3D(0.0000, 1.4286, -0.0000, -0.0000, -0.0000, -1.4286, -1.4286, 0.0000, 0.0000, 0.1086, -0.9261, 1.1139)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Cube" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Greenhouse/mh/GameObject/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0420)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh83")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh84")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Cylinder_mesh" parent="KitchenBarn/Greenhouse/mh/Cylinder" instance=ExtResource("8")]
+ surface_material_override/0 = ExtResource("9")
+[node name="Cylinder_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh"]
+transform = Transform3D(0.2676, 0.0000, 0.0000, -0.0000, 0.2672, 0.0257, -0.0000, -0.0136, 0.5051, -0.0000, 1.7230, -0.0603)
+[node name="Cylinder_001_mesh" parent="KitchenBarn/Greenhouse/mh/Cylinder_001" instance=ExtResource("10")]
+ surface_material_override/0 = ExtResource("9")
+[node name="Shoplight__2_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(99.9144, 0.0000, -4.1361, -0.0000, 100.0000, -0.0000, 4.1361, 0.0000, 99.9144, -0.0497, 4.3728, 1.9354)
+[node name="Spot_Light" type="Light" parent="KitchenBarn/Greenhouse/Shoplight__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0004, -0.0026, 0.0001)
+[node name="Light" type="Light" parent="KitchenBarn/Greenhouse/Shoplight__2_/Spot_Light"]
+ light_color = Color(1, 0.991374, 0.929245, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Greenhouse/Shoplight__2_/Spot_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="mh__1_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(0.2500, 0.0000, 0.0000, -0.0000, 0.2500, -0.0000, -0.0000, -0.0000, 0.2500, -1.1460, -0.4100, -2.8000)
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_"]
+transform = Transform3D(0.0052, -0.0192, 3.3565, 3.2514, -1.1569, -0.0085, 0.8330, 4.5157, 0.0121, -0.1000, 1.7760, 0.6680)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh85")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.2826, -0.0000, 0.0004, -0.0000, 0.0504, 0.0000, -0.2824, 0.0310)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh86")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.8720, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh87")
+[node name="dild_1__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15381}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33129}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/mh__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_"]
+transform = Transform3D(-0.0098, 0.0075, -2.8000, -0.0109, 2.8000, 0.0076, 2.8000, 0.0110, -0.0098, -3.9500, 3.4500, 0.6200)
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject"]
+transform = Transform3D(0.0000, 1.4286, -0.0000, -0.0000, -0.0000, -1.4286, -1.4286, 0.0000, 0.0000, 0.1086, -0.9261, 1.1139)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="Cube" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh88")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh89")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, -0.0010, 0.1890, -0.0310)
+[node name="Cylinder_mesh" parent="KitchenBarn/Greenhouse/mh__1_/Cylinder" instance=ExtResource("8")]
+ surface_material_override/0 = ExtResource("9")
+[node name="Cylinder_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh__1_"]
+transform = Transform3D(0.2676, -0.0003, -0.0003, 0.0003, 0.2595, -0.1236, 0.0002, 0.0654, 0.4904, -0.0010, 1.9530, -0.0400)
+[node name="Cylinder_001_mesh" parent="KitchenBarn/Greenhouse/mh__1_/Cylinder_001" instance=ExtResource("10")]
+ surface_material_override/0 = ExtResource("9")
+[node name="DumpsterRoof__2_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-0.0037, -0.0000, 0.7967, -0.0028, 0.7967, 0.0000, -0.7967, -0.0028, -0.0037, -0.0100, -0.8600, 0.1900)
+[node name="Shoplight__1_" type="Node3D" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_"]
+transform = Transform3D(120.8582, 19.0340, -4.5042, -19.0954, 120.9247, -1.3648, 4.2366, 2.0498, 122.3402, 4.4656, 6.8684, -0.3835)
+[node name="Spot_Light" type="Light" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__1_"]
+transform = Transform3D(0.9146, -0.0000, 0.4044, -0.4044, 0.0000, 0.9146, -0.0000, -1.0000, 0.0000, -0.0004, -0.0024, 0.0001)
+[node name="Light" type="Light" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__1_/Spot_Light"]
+ light_color = Color(1, 0.991374, 0.929245, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__1_/Spot_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="Shoplight__2_" type="Node3D" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_"]
+transform = Transform3D(110.8214, 51.8421, -4.5043, -51.9195, 110.8683, -1.3648, 3.5010, 3.1455, 122.3402, 3.6300, 6.4900, -0.4200)
+[node name="Spot_Light" type="Light" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__2_"]
+transform = Transform3D(0.9650, -0.0000, 0.2624, -0.2624, 0.0000, 0.9650, -0.0000, -1.0000, 0.0000, -0.0004, -0.0026, 0.0001)
+[node name="Light" type="Light" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__2_/Spot_Light"]
+ light_color = Color(1, 0.975916, 0.929412, 1)
+[node name="UniversalAdditionalLightData" type="Node3D" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_/Shoplight__2_/Spot_Light"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:UniversalAdditionalLightData"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 9115605940058272407}, "m_Name": "", "m_Version": 1, "m_UsePipelineSettings": 1, "m_AdditionalLightsShadowResolutionTier": 2, "m_LightLayerMask": 1, "m_CustomShadowLayers": 0, "m_ShadowLayerMask": 1, "m_LightCookieSize": {"x": 1, "y": 1}, "m_LightCookieOffset": {"x": 0, "y": 0}, "_unityClass": "UniversalAdditionalLightData"}
+[node name="default" type="Node3D" parent="KitchenBarn/Greenhouse/DumpsterRoof__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="mh__2_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(0.1768, 0.0000, -0.1768, -0.0000, 0.2500, 0.0000, 0.1768, -0.0000, 0.1768, -0.7743, -0.3500, 1.1343)
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_"]
+transform = Transform3D(0.2969, 1.5749, 3.1451, 3.2470, -1.1803, -0.0001, 0.7963, 4.2258, -1.1722, -0.2070, 3.5580, 1.8470)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh90")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.2826, -0.0000, 0.0004, -0.0000, 0.0504, 0.0000, -0.2824, 0.0310)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh91")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.8720, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh92")
+[node name="dild_1__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15382}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33128}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.05, "friction": 2.5, "force": 12, "elasticity": 20}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/mh__2_/GameObject__1_/InflateMachine_Variant__3_/dild_1__1_/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_"]
+transform = Transform3D(-0.0391, 0.0075, 2.7997, 0.0111, 2.8000, -0.0074, -2.7997, 0.0110, -0.0391, -3.9788, 2.2701, 6.1253)
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0420)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh93")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh94")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject"]
+transform = Transform3D(0.0000, 1.4286, -0.0000, -0.0000, -0.0000, -1.4286, -1.4286, 0.0000, 0.0000, 0.1086, -0.9261, 1.1139)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="Cube" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_/GameObject/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_"]
+transform = Transform3D(0.9358, 0.3526, 0.0016, 0.0025, -0.0033, -1.3973, -0.3526, 0.9358, -0.0056, -0.3707, 1.4900, 1.0853)
+[node name="Cylinder_mesh" parent="KitchenBarn/Greenhouse/mh__2_/Cylinder" instance=ExtResource("8")]
+ surface_material_override/0 = ExtResource("9")
+[node name="Cylinder_001" type="Node3D" parent="KitchenBarn/Greenhouse/mh__2_"]
+transform = Transform3D(0.2505, 0.0226, 0.1727, 0.0009, 0.2591, -0.1261, -0.0941, 0.0628, 0.4583, -0.3619, 3.7402, 1.1366)
+[node name="Cylinder_001_mesh" parent="KitchenBarn/Greenhouse/mh__2_/Cylinder_001" instance=ExtResource("10")]
+ surface_material_override/0 = ExtResource("9")
+[node name="ConcreteFoundation__3_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.1560, 0.0000, -0.0000, -0.0000, -0.0069, -2.0397, -0.0000, 1.3268, -0.0106, -0.0278, -2.0175, 0.4669)
+[node name="ConcreteFoundation__2_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(0.9909, 0.0000, -0.0000, -0.0000, -0.0060, -2.0397, -0.0000, 1.1492, -0.0106, -0.0278, -1.5175, 0.4695)
+[node name="ConcreteFoundation__1_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(0.8257, 0.0000, -0.0000, -0.0000, -0.0051, -2.0397, -0.0000, 0.9717, -0.0106, -0.0278, -1.0175, 0.4721)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/ConcreteFoundation__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/ConcreteFoundation__1_/MeshCollider"]
+ shape = SubResource("sh95")
+[node name="CouchPrefab" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-0.0111, -0.0000, -1.1502, 0.0000, 1.1503, -0.0000, 1.1502, -0.0000, -0.0111, 1.2210, -0.5600, -2.7690)
+[node name="Couch" type="Node3D" parent="KitchenBarn/Greenhouse/CouchPrefab"]
+transform = Transform3D(0.7000, -0.0000, -0.0000, 0.0000, 0.7000, 0.0000, -0.0000, -0.0000, 0.7000, 0.0000, 0.0000, -0.0000)
+[node name="Wood" type="Node3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch/Wood"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch/Wood/MeshCollider"]
+ shape = SubResource("sh96")
+[node name="Fabric" type="Node3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch/Fabric"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/CouchPrefab/Couch/Fabric/MeshCollider"]
+ shape = SubResource("sh97")
+[node name="CouchPBR" type="Node3D" parent="KitchenBarn/Greenhouse/CouchPrefab"]
+transform = Transform3D(56.8805, -0.0000, -0.0000, 0.0000, -0.0000, -56.8805, 0.0000, 56.8805, -0.0000, -0.0190, 0.3760, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/CouchPrefab/CouchPBR"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/CouchPrefab/CouchPBR/MeshCollider"]
+ shape = SubResource("sh98")
+[node name="Glass" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Glass_mesh" parent="KitchenBarn/Greenhouse/Glass" instance=ExtResource("11")]
+[node name="Cube__2_" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-0.0000, 1.0000, -0.0000, -0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -2.8350, -0.3000, -0.3600)
+[node name="Cube_mesh" parent="KitchenBarn/Greenhouse/Cube__2_" instance=ExtResource("6")]
+ surface_material_override/0 = ExtResource("12")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_"]
+transform = Transform3D(0.0000, 0.0000, -0.7000, 0.7000, 0.0000, -0.0000, -0.0000, -0.7000, 0.0000, 0.7799, -0.0770, -0.6486)
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh99")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh100")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_"]
+transform = Transform3D(1.1987, -0.0000, -0.0000, 0.0000, 1.6649, -0.0000, -0.0000, -0.0000, 1.1987, 0.0010, -0.7180, 1.0727)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh101")
+[node name="dild_1" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15779}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33100}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.1, "friction": 2.5, "force": 20, "elasticity": 40}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="Armature" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.3431, -0.0000, 0.0004, -0.0000, 0.0504, 0.0004, -0.3740, 0.0314)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh102")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.9783, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh103")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="Cube" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="Cylinder__1_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_"]
+transform = Transform3D(-0.0006, 0.0000, -0.0828, 0.0828, -0.0000, -0.0006, -0.0000, -0.0110, -0.0002, 0.0020, -0.0756, 0.0580)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/Cylinder__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/Cylinder__1_/CapsuleCollider"]
+ shape = SubResource("sh104")
+[node name="BathtubStation__2_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.6190)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_/BoxCollider"]
+ shape = SubResource("sh105")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="AnimationStation__2_" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_"]
+transform = Transform3D(-1.0442, 0.0000, 0.0000, 0.0000, 1.0442, -0.0000, -0.0000, -0.0000, -1.0442, -0.0001, -0.2381, 0.0062)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/Cube__2_/BathtubStation__2_/AnimationStation__2_"]
+ script = ExtResource("2")
+[node name="CouchStation" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-1.2500, 0.0000, -0.0000, -0.0000, 1.2500, 0.0000, 0.0000, 0.0000, -1.2500, 2.0180, 0.1960, -2.4000)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/CouchStation"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/CouchStation"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/CouchStation"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/CouchStation/BoxCollider"]
+ shape = SubResource("sh106")
+[node name="CouchAnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/CouchStation"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.1230, -0.6450, -0.3230)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/CouchStation/CouchAnimationStation"]
+ script = ExtResource("2")
+[node name="FloorStation" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -1.1050, -0.0060, -2.2400)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/FloorStation"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Greenhouse/FloorStation"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/FloorStation"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/FloorStation/BoxCollider"]
+ shape = SubResource("sh107")
+[node name="FloorStation2" type="Node3D" parent="KitchenBarn/Greenhouse/FloorStation"]
+transform = Transform3D(-0.9808, -0.1448, 0.1308, 0.1138, 0.1201, 0.9862, -0.1585, 0.9821, -0.1013, 0.1044, -0.0673, -0.4109)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/FloorStation/FloorStation2"]
+ script = ExtResource("2")
+[node name="GreenhousePipeMesh" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="RockThreesomeStation" type="Node3D" parent="KitchenBarn/Greenhouse"]
+transform = Transform3D(-1.4286, 0.0000, 0.0000, -0.0000, 1.4286, -0.0000, -0.0000, -0.0000, -1.4286, 1.8090, 0.0000, -1.8290)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Greenhouse/RockThreesomeStation"]
+[node name="CollisionShape3D" parent="KitchenBarn/Greenhouse/RockThreesomeStation/BoxCollider"]
+ shape = SubResource("sh108")
+[node name="BreedingStation" type="Node3D" parent="KitchenBarn/Greenhouse/RockThreesomeStation"]
+ script = ExtResource("13")
+[node name="RockThreesomeStation2" type="Node3D" parent="KitchenBarn/Greenhouse/RockThreesomeStation"]
+transform = Transform3D(0.9842, 0.1678, 0.0559, -0.1118, 0.8353, -0.5383, -0.1371, 0.5236, 0.8409, -0.2290, -0.2530, 0.3960)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Greenhouse/RockThreesomeStation/RockThreesomeStation2"]
+ script = ExtResource("2")
+[node name="Blackout" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, -0.0020, 0.0000, -0.0000)
+[node name="ColliderSimple" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/ColliderSimple"]
+[node name="CollisionShape3D" parent="KitchenBarn/ColliderSimple/MeshCollider"]
+ shape = SubResource("sh109")
+[node name="Cube__8_" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, 0.0000, -1.4167, -1.4167, -0.0000, 0.0000, 2.4400, 0.2100, 1.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Cube__8_" instance=ExtResource("6")]
+ surface_material_override/0 = ExtResource("12")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Cube__8_"]
+transform = Transform3D(0.0000, 0.0000, -0.7000, 0.7000, 0.0000, -0.0000, -0.0000, -0.7000, 0.0000, 0.7799, -0.0770, -0.6486)
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh110")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh111")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_"]
+transform = Transform3D(1.1987, -0.0000, -0.0000, 0.0000, 1.6649, -0.0000, -0.0000, -0.0000, 1.1987, 0.0010, -0.7180, 1.0727)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh112")
+[node name="dild_1" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15778}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33101}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.1, "friction": 2.5, "force": 20, "elasticity": 40}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="Armature" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.3431, -0.0000, 0.0004, -0.0000, 0.0504, 0.0004, -0.3740, 0.0314)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh113")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.9783, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh114")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Cube__8_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Cube" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Cube__8_/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="Cylinder__1_" type="Node3D" parent="KitchenBarn/Cube__8_"]
+transform = Transform3D(-0.0006, 0.0000, -0.0828, 0.0828, -0.0000, -0.0006, -0.0000, -0.0110, -0.0002, 0.0020, -0.0756, 0.0580)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/Cylinder__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/Cylinder__1_/CapsuleCollider"]
+ shape = SubResource("sh115")
+[node name="BathtubStation__2_" type="Node3D" parent="KitchenBarn/Cube__8_"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.6190)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_/BoxCollider"]
+ shape = SubResource("sh116")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="AnimationStation__2_" type="Node3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_"]
+transform = Transform3D(-1.0442, 0.0000, 0.0000, 0.0000, 1.0442, -0.0000, -0.0000, -0.0000, -1.0442, -0.0001, -0.2381, 0.0062)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Cube__8_/BathtubStation__2_/AnimationStation__2_"]
+ script = ExtResource("2")
+[node name="Cube__9_" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, 0.0000, -1.4167, -1.4167, -0.0000, 0.0000, 2.4400, 0.2100, 4.2700)
+[node name="Cube_mesh" parent="KitchenBarn/Cube__9_" instance=ExtResource("6")]
+ surface_material_override/0 = ExtResource("12")
+[node name="BathtubStation__2_" type="Node3D" parent="KitchenBarn/Cube__9_"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.6190)
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_/BoxCollider"]
+ shape = SubResource("sh117")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_"]
+ script = ExtResource("3")
+[node name="AnimationStation__2_" type="Node3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_"]
+transform = Transform3D(-1.0442, 0.0000, 0.0000, 0.0000, 1.0442, -0.0000, -0.0000, -0.0000, -1.0442, -0.0001, -0.2381, 0.0062)
+[node name="AnimationStation" type="Node3D" parent="KitchenBarn/Cube__9_/BathtubStation__2_/AnimationStation__2_"]
+ script = ExtResource("2")
+[node name="Cylinder__1_" type="Node3D" parent="KitchenBarn/Cube__9_"]
+transform = Transform3D(-0.0006, 0.0000, -0.0828, 0.0828, -0.0000, -0.0006, -0.0000, -0.0110, -0.0002, 0.0020, -0.0756, 0.0580)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/Cylinder__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/Cylinder__1_/CapsuleCollider"]
+ shape = SubResource("sh118")
+[node name="GameObject" type="Node3D" parent="KitchenBarn/Cube__9_"]
+transform = Transform3D(0.0000, 0.0000, -0.7000, 0.7000, 0.0000, -0.0000, -0.0000, -0.7000, 0.0000, 0.7799, -0.0770, -0.6486)
+[node name="TopDoor__1_" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/CapsuleCollider"]
+ shape = SubResource("sh119")
+[node name="MeshCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/MeshCollider"]
+ shape = SubResource("sh120")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="PhotonView" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_"]
+ script = ExtResource("3")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_"]
+transform = Transform3D(1.1987, -0.0000, -0.0000, 0.0000, 1.6649, -0.0000, -0.0000, -0.0000, 1.1987, 0.0010, -0.7180, 1.0727)
+[node name="InflateMachine_Variant__3_" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/BoxCollider"]
+ shape = SubResource("sh121")
+[node name="dild_1" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.8000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Penetrator" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:Penetrator"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 2528308381433211970}, "m_Name": "", "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"m_FileID": 0, "m_PathID": 15780}, "targetRenderers": [{"renderer": {"m_FileID": 0, "m_PathID": 33105}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": {"m_FileID": 14, "m_PathID": -1643637655066447585}, "penetratedHole": {"m_FileID": 0, "m_PathID": 0}, "penetrationMarginOfError": 1, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 4328848336603316224}, {"rid": 4328848336603316225}, {"rid": 4328848336603316239}], "references": {"version": 2, "RefIds": [{"rid": 4328848336603316224, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.1, "friction": 2.5, "force": 20, "elasticity": 40}}, {"rid": 4328848336603316225, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.796, "pack": {"m_FileID": 9, "m_PathID": 405952932133348661}, "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 4328848336603316239, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": {"m_FileID": 9, "m_PathID": 5265301539147110888}}}]}, "_unityClass": "Penetrator"}
+[node name="dild" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="TaperedMesh" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0314, 0.0387)
+[node name="TaperedMesh_mesh" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/TaperedMesh" instance=ExtResource("5")]
+[node name="Armature" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0013, 0.0001, -0.0005)
+[node name="Bone" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.0000, -0.0000, -1.0000, -0.0013, 0.0288, -0.0312)
+[node name="Bone_001" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, 0.1990, -0.0000)
+[node name="Bone_002" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.2007, -0.0000)
+[node name="Bone_002_end" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/dild_1/dild/Armature/Bone/Bone_001/Bone_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1971, -0.0000)
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_"]
+transform = Transform3D(0.0504, 0.0000, -0.0004, 0.0000, 0.3431, -0.0000, 0.0004, -0.0000, 0.0504, 0.0004, -0.3740, 0.0314)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh122")
+[node name="Cylinder" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder"]
+transform = Transform3D(2.5000, 0.0000, -0.0000, 0.0000, 0.0385, -0.0000, 0.0000, -0.0000, 2.5000, 0.0000, 0.9783, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder"]
+[node name="CollisionShape3D" parent="KitchenBarn/Cube__9_/GameObject/TopDoor__1_/GameObject__1_/InflateMachine_Variant__3_/Cylinder/Cylinder/CapsuleCollider"]
+ shape = SubResource("sh123")
+[node name="GameObject__1_" type="Node3D" parent="KitchenBarn/Cube__9_"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="InflateMachine3" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_"]
+transform = Transform3D(-0.8055, 0.0000, -0.0000, 0.0000, 0.0000, -0.8056, -0.0000, -0.8055, -0.0000, 0.6780, -0.2160, -0.0030)
+[node name="Cube" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 0.2000, -0.0000, -0.0688, 1.1500, -0.1500)
+[node name="Cube_mesh" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3/Cube" instance=ExtResource("6")]
+[node name="Switch" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3/Cube"]
+transform = Transform3D(-0.0000, -0.0000, 0.1200, -0.0000, -0.5000, -0.0000, 0.1200, -0.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SwitchHousing" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Switch" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3/Cube/Switch"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5669, -0.0000)
+[node name="Torus" type="Node3D" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3"]
+transform = Transform3D(0.0000, -0.0000, -1.0000, -1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 1.0000, -0.1500)
+[node name="Torus_mesh" parent="KitchenBarn/Cube__9_/GameObject__1_/InflateMachine3/Torus" instance=ExtResource("7")]
+[node name="Cube" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(0.0000, 1.4167, -0.0000, 0.0000, 0.0000, -1.4167, -1.4167, -0.0000, 0.0000, 2.8400, 0.2100, 2.4700)
+[node name="Cube_mesh" parent="KitchenBarn/Cube" instance=ExtResource("6")]
+ surface_material_override/0 = ExtResource("12")
+[node name="Structure" type="Node3D" parent="KitchenBarn"]
+transform = Transform3D(1.0000, -0.0013, 0.0021, 0.0021, 0.0000, -1.0000, 0.0013, 1.0000, 0.0000, 0.0069, -0.0151, -0.0088)

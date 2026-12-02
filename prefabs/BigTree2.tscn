@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_Willow_LOD0_Willow_LOD0.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_Willow_LOD1_Willow_LOD1.gltf" id="2"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_Willow_LOD3_Willow_LOD3.gltf" id="3"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_Willow_LOD2_Willow_LOD2.gltf" id="4"]
+
+[node name="BigTree2" type="Node3D"]
+
+[node name="BigTree2" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Willow_LOD0" type="Node3D" parent="BigTree2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Willow_LOD0_mesh" parent="BigTree2/Willow_LOD0" instance=ExtResource("1")]
+[node name="Willow_LOD1" type="Node3D" parent="BigTree2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Willow_LOD1_mesh" parent="BigTree2/Willow_LOD1" instance=ExtResource("2")]
+[node name="Willow_LOD3" type="Node3D" parent="BigTree2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Willow_LOD3_mesh" parent="BigTree2/Willow_LOD3" instance=ExtResource("3")]
+[node name="Willow_LOD2" type="Node3D" parent="BigTree2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Willow_LOD2_mesh" parent="BigTree2/Willow_LOD2" instance=ExtResource("4")]

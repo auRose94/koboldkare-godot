@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" uid="uid://c3d76t6rxcjrh" path="res://KoboldKare/Scripts/Utility/RandomAmbientSound.gd" id="1"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1"]
+radius = 8.0
+
+[node name="RandomAmbientSound" type="Area3D"]
+monitoring = true
+script = ExtResource("1")
+sounds = Array[NodePath]([NodePath("Ambience1")])
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_1")
+
+[node name="Ambience1" type="AudioStreamPlayer3D" parent="."]

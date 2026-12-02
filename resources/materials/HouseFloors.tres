@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://j75npnfh73tg"]
+
+[resource]
+resource_name = "HouseFloors"
+cull_mode = 2
+albedo_color = Color(0.86663747, 0.8326494, 0.78524697, 1)
+metadata/extras = {
+"unityMaterial": "HouseFloors",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

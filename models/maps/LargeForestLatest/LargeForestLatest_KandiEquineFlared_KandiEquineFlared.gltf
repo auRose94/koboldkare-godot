@@ -1,0 +1,411 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stuffs/Farm/BreedingPen/KandiDick(Clone)/KandiDildoDisplay/KandiDildo/KandiEquineFlared",
+      "sourceObjectInstanceId": 607002,
+      "sourceMeshInstanceId": 32390,
+      "sourceMeshName": "KandiEquineFlared",
+      "sourceMeshVertexCount": 6092,
+      "sourceBoundsCenter": {
+        "x": 674.5628,
+        "y": 52.07548,
+        "z": 210.9
+      },
+      "sourceBoundsSize": {
+        "x": 0.2610535,
+        "y": 0.1997568,
+        "z": 0.4364732
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        2.936521e-06,
+        -0.9999999,
+        -6.121147e-17,
+        0,
+        7.105423e-15,
+        6.123233e-17,
+        -0.9999998,
+        0,
+        0.9999999,
+        2.93652e-06,
+        7.105423e-15,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Diccu1",
+      "matrix": [
+        -1.768972e-11,
+        1,
+        -3.087517e-06,
+        0,
+        1,
+        8.623159e-12,
+        -2.936522e-06,
+        0,
+        -2.936521e-06,
+        -3.087517e-06,
+        -1,
+        0,
+        -1.006712e-12,
+        -1.490112e-08,
+        -3.428246e-07,
+        1
+      ]
+    },
+    {
+      "name": "ballstretch",
+      "matrix": [
+        -1.441401e-05,
+        5.18643e-06,
+        -0.9999985,
+        0,
+        -0.3626175,
+        -0.9319381,
+        3.933428e-07,
+        0,
+        -0.9319381,
+        0.3626176,
+        1.531368e-05,
+        0,
+        -0.02554298,
+        0.009145394,
+        -2.678171e-07,
+        1
+      ],
+      "children": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "l.nut",
+      "matrix": [
+        0.000206943,
+        -0.09365254,
+        0.9956049,
+        0,
+        -0.1000319,
+        0.9906094,
+        0.09320334,
+        0,
+        -0.9949841,
+        -0.09961127,
+        -0.009163214,
+        0,
+        0.04070622,
+        0.07172416,
+        0.001826098,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "l.nut2",
+      "matrix": [
+        0.9999857,
+        -0.005308189,
+        0.000727809,
+        0,
+        0.004703045,
+        0.9347104,
+        0.3553792,
+        0,
+        -0.002566676,
+        -0.3553696,
+        0.9347222,
+        0,
+        -4.88493e-09,
+        0.07446252,
+        8.902059e-09,
+        1
+      ]
+    },
+    {
+      "name": "r.nut",
+      "matrix": [
+        0.0001817214,
+        0.09365252,
+        -0.9956051,
+        0,
+        0.1000338,
+        0.9906095,
+        0.09320077,
+        0,
+        0.9949842,
+        -0.09961087,
+        -0.009188373,
+        0,
+        -0.04070696,
+        0.07172399,
+        0.001827104,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "r.nut2",
+      "matrix": [
+        0.9999855,
+        0.005308321,
+        -0.0007280495,
+        0,
+        -0.004703085,
+        0.9347103,
+        0.3553784,
+        0,
+        0.002567012,
+        -0.3553692,
+        0.934723,
+        0,
+        -1.919461e-08,
+        0.07446274,
+        -5.342146e-08,
+        1
+      ]
+    },
+    {
+      "name": "KandiEquineFlared",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "KandiEquineFlared",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "KandiDickFlared",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC3",
+      "min": [
+        -0.07824197,
+        -0.4578521,
+        -0.07798607
+      ],
+      "max": [
+        0.07824197,
+        0.1293126,
+        0.1522556
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 6092,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 6092,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 24474,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 7,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 73104,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 73104,
+      "byteLength": 73104,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 146208,
+      "byteLength": 48736,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 194944,
+      "byteLength": 48736,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 243680,
+      "byteLength": 97472,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 341152,
+      "byteLength": 48736,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 389888,
+      "byteLength": 97472,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 487360,
+      "byteLength": 48948,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 536308,
+      "byteLength": 448,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_KandiEquineFlared_KandiEquineFlared.bin",
+      "byteLength": 536756
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/9_diccus_AlbedoTransparency_dec182.png"
+    },
+    {
+      "uri": "textures/9_diccus_Normal_dec184.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "KandiEquineFlared_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

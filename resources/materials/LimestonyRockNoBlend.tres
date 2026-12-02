@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dptg201psb46a"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/rock.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/e22a25e6db77d58250175d1f9b46e078a9a407a0.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/3892b2765f57689215275b91c5c7c365ee8979f3.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/79397b0b111156426393521625a069f5c4b40782.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/95130d14fe6203db64c590285767dce27508a49b.png" id="6_tex"]
+
+[resource]
+resource_name = "LimestonyRockNoBlend"
+shader = ExtResource("1_shader")
+shader_parameter/_Data = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_RockTiling = 0.1
+shader_parameter/_BaseColorMapRock = ExtResource("4_tex")
+shader_parameter/_Normal = ExtResource("5_tex")
+shader_parameter/_MetallicGloss = ExtResource("6_tex")
+shader_parameter/_EdgeStrength = 0.1
+shader_parameter/_SmoothPower = 2.87
+shader_parameter/_BaseColor = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Emissive = 0.0
+shader_parameter/_Data_ST = Vector4(1.0, 1.0, 0.0, 0.0)

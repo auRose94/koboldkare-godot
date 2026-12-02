@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://manjtqlcbhcd"
+
+[deps]
+
+files=["res://resources/localization/StringDatabase.en.translation", "res://resources/localization/StringDatabase.ar.translation", "res://resources/localization/StringDatabase.bg.translation", "res://resources/localization/StringDatabase.cs.translation", "res://resources/localization/StringDatabase.da.translation", "res://resources/localization/StringDatabase.de.translation", "res://resources/localization/StringDatabase.el.translation", "res://resources/localization/StringDatabase.es.translation", "res://resources/localization/StringDatabase.fi.translation", "res://resources/localization/StringDatabase.fr.translation", "res://resources/localization/StringDatabase.hu.translation", "res://resources/localization/StringDatabase.it.translation", "res://resources/localization/StringDatabase.ja.translation", "res://resources/localization/StringDatabase.ko.translation", "res://resources/localization/StringDatabase.nl.translation", "res://resources/localization/StringDatabase.nb.translation", "res://resources/localization/StringDatabase.pl.translation", "res://resources/localization/StringDatabase.pt.translation", "res://resources/localization/StringDatabase.ro.translation", "res://resources/localization/StringDatabase.ru.translation", "res://resources/localization/StringDatabase.th.translation", "res://resources/localization/StringDatabase.uk.translation", "res://resources/localization/StringDatabase.vi.translation", "res://resources/localization/StringDatabase.zh_Hans.translation"]
+
+source_file="res://resources/localization/StringDatabase.csv"
+dest_files=["res://resources/localization/StringDatabase.en.translation", "res://resources/localization/StringDatabase.ar.translation", "res://resources/localization/StringDatabase.bg.translation", "res://resources/localization/StringDatabase.cs.translation", "res://resources/localization/StringDatabase.da.translation", "res://resources/localization/StringDatabase.de.translation", "res://resources/localization/StringDatabase.el.translation", "res://resources/localization/StringDatabase.es.translation", "res://resources/localization/StringDatabase.fi.translation", "res://resources/localization/StringDatabase.fr.translation", "res://resources/localization/StringDatabase.hu.translation", "res://resources/localization/StringDatabase.it.translation", "res://resources/localization/StringDatabase.ja.translation", "res://resources/localization/StringDatabase.ko.translation", "res://resources/localization/StringDatabase.nl.translation", "res://resources/localization/StringDatabase.nb.translation", "res://resources/localization/StringDatabase.pl.translation", "res://resources/localization/StringDatabase.pt.translation", "res://resources/localization/StringDatabase.ro.translation", "res://resources/localization/StringDatabase.ru.translation", "res://resources/localization/StringDatabase.th.translation", "res://resources/localization/StringDatabase.uk.translation", "res://resources/localization/StringDatabase.vi.translation", "res://resources/localization/StringDatabase.zh_Hans.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

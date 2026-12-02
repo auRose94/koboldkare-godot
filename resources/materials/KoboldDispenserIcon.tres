@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://lgdii6oooruk"]
+
+[resource]
+resource_name = "KoboldDispenserIcon"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_color = Color(0.5, 0.5, 0.5, 1)

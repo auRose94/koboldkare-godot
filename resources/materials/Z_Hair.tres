@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bds8d0ttsanpd"]
+
+[resource]
+resource_name = "Z_Hair"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture_channel = 1
+normal_enabled = true
+metadata/extras = {
+"unityMaterial": "Z_Hair",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

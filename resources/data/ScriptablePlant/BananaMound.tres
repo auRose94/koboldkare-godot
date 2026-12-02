@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptablePlant"
+unity_guid = "34b49cb41b826404fbc3be501ccb1196"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "34b49cb41b826404fbc3be501ccb1196", "m_Name": "BananaMound", "m_EditorClassIdentifier": {}, "fluidNeeded": 10, "display": "3e65911d1af010f4793068207a4fd627", "possibleNextGenerations": ["b607ec73bdc85c647a45eab978488141"], "produces": []}

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Rock", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.1, "surfaceType": 0, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 10, "impactSounds": ["a6f70ffd42221a347a842d7fb84d02c1", "694a53fae45622f4c8d2269c4d647399", "037d5049bd713dd448f545820951fe1d", "e5c1f2ea7a813a7408be7faed3e6967e"], "scrapeSound": {"fileID": 0}}, {"impactType": 1, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 10, "impactSounds": ["887f648090ad1814ca29c755e388e761", "e9b2ebc743f64f54e88a6d7b0c22735c", "24d70d8d5dd91ce4788dffa0b8d52499", "5c099903d219d5e4894f2fceb00794c7"], "scrapeSound": {"fileID": 0}}, {"impactType": 2, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0, "maxImpactMagnitude": 20, "impactSounds": ["3f7c8d3bfb8df514b8ab2c70b0fc9e3c", "fbb2065b00925ca4bbd71b9c5486943e", "a51ea454c7f7e34489b27eaa95fb9f41", "eafd4035db4226e4db3362d74c3fba41", "1ab32120f033b09498929b8caff29ece"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["3a6034b7919249640915befa2195166d"]}

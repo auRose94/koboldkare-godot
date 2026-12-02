@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://benku2q0r6s7n"]
+
+[ext_resource type="Texture2D" uid="uid://d0gyvbfu1ekyw" path="res://textures/4dac68cbd14827f85c0cd3b248f9cdac94cce15b.png" id="1_t1wqv"]
+
+[resource]
+resource_name = "icons8-wheat-100"
+transparency = 2
+alpha_scissor_threshold = 0.7
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_t1wqv")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "icons8-wheat-100",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

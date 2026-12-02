@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Scp1471/Mal0/cloth",
+      "sourceObjectInstanceId": 305124,
+      "sourceMeshInstanceId": -11036,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 14869,
+      "sourceBoundsCenter": {
+        "x": 0.01682218,
+        "y": -0.478903,
+        "z": 0.1249552
+      },
+      "sourceBoundsSize": {
+        "x": 1.321384,
+        "y": 1.698441,
+        "z": 1.012908
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "cloth-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Cloth",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 14869,
+      "type": "VEC3",
+      "min": [
+        -0.6243228,
+        -0.1147436,
+        -1.69388
+      ],
+      "max": [
+        0.6243331,
+        0.2629119,
+        -0.2545641
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 14869,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 14869,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 14869,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 84858,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 178428,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 178428,
+      "byteLength": 178428,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 356856,
+      "byteLength": 118952,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 475808,
+      "byteLength": 237904,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 713712,
+      "byteLength": 169716,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Scp1471_cloth_cloth.bin",
+      "byteLength": 883428
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/cloth_Base_color_dec11.png"
+    },
+    {
+      "uri": "textures/cloth_Normal_OpenGL_dec13.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

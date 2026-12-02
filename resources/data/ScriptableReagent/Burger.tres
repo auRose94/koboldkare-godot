@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagent"
+unity_guid = "757ca47f379963246843acce6f01e18f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "757ca47f379963246843acce6f01e18f", "m_Name": "Burger", "m_EditorClassIdentifier": {}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 209952603963445250, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "color": Color(0.877359, 0.726234, 0.393156, 1), "emission": Color(0, 0, 0, 1), "value": 4, "metabolizationHalfLife": 75, "cleaningAgent": 0, "calories": 0.5, "display": "e8bcef6a0b3384b4aacb50de5c1212a7", "consumptionEvent": {"rid": 8920608568533581824}, "references": {"version": 2, "RefIds": [{"rid": 8920608568533581824, "type": {"class": "StrengthGivingConsumption", "ns": "", "asm": "Assembly-CSharp"}, "data": {"requiredCumulativeReagent": 5, "floaterInfoPrefab": {"gameObject": "f19f212c05f978d4ea4196b7b5698849", "photonName": "MuscleFloaters"}}}]}}

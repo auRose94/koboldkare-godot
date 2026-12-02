@@ -1,0 +1,21 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/ClassicIK.gd" id="2"]
+
+[node name="AnimatableKobold" type="Node3D"]
+
+[node name="ButtTargetOut" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0540, -0.2740)
+[node name="ButtTarget1" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0700, -0.0770)
+[node name="ButtPenetrable" type="Node3D" parent="."]
+transform = Transform3D(0.9990, -0.0239, -0.0376, -0.0366, -0.9204, -0.3892, -0.0253, 0.3902, -0.9204, -0.0021, -0.0696, 0.0737)
+[node name="node" type="Node3D" parent="ButtPenetrable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "9e0550636f1faf54ea9fada34b07cd10"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7670224744374256174}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "9e0550636f1faf54ea9fada34b07cd10", "m_Name": {}, "m_EditorClassIdentifier": {}, "points": [{"{fileID": "8367081178292669836}"}, {"{fileID": "3931132596857295150}"}, {"{fileID": "3449188281496926622}"}, {"{fileID": "5142107882924213383}"}], "splineTension": 0.5, "listeners": [{"rid": 0}], "references": {"version": 2, "RefIds": [{"rid": 0, "type": {"class": "PushPullExpandBlendshapeListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0, "offsetCorrectionBone": {"fileID": 1347437243614153463}, "targets": [{"skinnedMeshRenderer": {"fileID": 3449188281508915412}, "expandBlendshapeName": "ButtExpand", "pullBlendshapeName": "ButtTug", "pushBlendshapeName": "ButtPush", "expandBlendshapeID": 35, "pullBlendshapeID": 36, "pushBlendshapeID": 37}], "baseGirthRadius": 0, "blendShapeGirthRadius": 0.05, "pullT": -0.03, "pushT": 0.01, "overdrive": 0}}]}}
+[node name="AnimatableKobold" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -129.8653, 50.9375, 908.3802)
+[node name="ClassicIK" type="Node3D" parent="AnimatableKobold"]
+ script = ExtResource("2")

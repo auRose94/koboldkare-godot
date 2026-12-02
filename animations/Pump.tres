@@ -1,0 +1,12 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 6
+loop_mode = 1
+tracks/0/type = "scale_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:Pumper")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 1, 1, 1, 3, 1, 1, 1, 0.3, 6, 1, 1, 1, 1)

@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Buildings/Kwikekobold (1)/Thicc n' Kwicc",
+      "sourceObjectInstanceId": 601246,
+      "sourceMeshInstanceId": 600608,
+      "sourceMeshName": "Thicc n' Kwicc",
+      "sourceMeshVertexCount": 1662,
+      "sourceBoundsCenter": {
+        "x": 193.7317,
+        "y": 64.5471,
+        "z": 166.8652
+      },
+      "sourceBoundsSize": {
+        "x": 28.03477,
+        "y": 12.20233,
+        "z": 24.76088
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Thicc n' Kwicc-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Thicc n' Kwicc",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tempered_steel",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1662,
+      "type": "VEC3",
+      "min": [
+        -4.364931,
+        -3.444489,
+        -0.04921627
+      ],
+      "max": [
+        4.364932,
+        1.133964,
+        6.660228
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1662,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1662,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1662,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1662,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 4308,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 19944,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19944,
+      "byteLength": 19944,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 39888,
+      "byteLength": 13296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 53184,
+      "byteLength": 13296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 66480,
+      "byteLength": 26592,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 93072,
+      "byteLength": 8616,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_Thicc_n__Kwicc_Thicc_n__Kwicc.bin",
+      "byteLength": 101688
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Tempered_Steel_-_normal_dec77.png"
+    },
+    {
+      "uri": "textures/Tempered_Steel_-_mask_dec76.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

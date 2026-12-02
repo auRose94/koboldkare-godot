@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="HighHeels" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(1.7310, 0.0000, -0.0000, 0.0000, 1.7310, -0.0000, -0.0000, -0.0000, 1.7310, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="HighHeelsDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="booties" type="Node3D" parent="HighHeelsDisplay"]
+transform = Transform3D(1.0549, 0.0000, -0.9946, -0.9946, 0.0007, -1.0542, -0.0000, 1.4493, 0.0007, -0.0610, 0.0180, 0.0840)
+[node name="booties__1_" type="Node3D" parent="HighHeelsDisplay"]
+transform = Transform3D(0.7160, 0.5325, 1.1423, 1.2598, -0.2638, -0.6669, 0.0368, -1.3222, 0.5936, 0.0640, -0.0110, -0.0390)

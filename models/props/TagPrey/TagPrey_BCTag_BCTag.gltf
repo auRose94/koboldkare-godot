@@ -1,0 +1,174 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "TagPrey/TagDisplay/CollarTag_FBX/BCTag",
+      "sourceObjectInstanceId": 53942,
+      "sourceMeshInstanceId": -11126,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 550,
+      "sourceBoundsCenter": {
+        "x": -0.00128442,
+        "y": -0.09266326,
+        "z": 0.1546799
+      },
+      "sourceBoundsSize": {
+        "x": 0.07327686,
+        "y": 0.0918728,
+        "z": 0.01793378
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "BCTag-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tag_prey",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9058824,
+          0.8627451,
+          0.8352941,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC3",
+      "min": [
+        -0.03773133,
+        -0.1379788,
+        -0.1636468
+      ],
+      "max": [
+        0.03479756,
+        -0.04672686,
+        -0.1457131
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1428,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 6600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6600,
+      "byteLength": 6600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13200,
+      "byteLength": 4400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17600,
+      "byteLength": 8800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26400,
+      "byteLength": 2856,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "TagPrey_BCTag_BCTag.bin",
+      "byteLength": 29256
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TAGS_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

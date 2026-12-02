@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "NetworkManager"
+unity_guid = "a0b4445de9be59c4abcb295e34e9a3b6"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "a0b4445de9be59c4abcb295e34e9a3b6", "m_Name": "NetworkManager", "m_EditorClassIdentifier": {}, "selectedMap": "e5bb806c8348428459b804bb5da6b78d", "selectedPlayerPrefab": "95eaa8b7f817151478392ea09909329f", "settings": "ccba35f9efc9e5740af2e3b0f78fa2e9"}

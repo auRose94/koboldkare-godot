@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/characters/KandiDick/KandiDick_KandiEquineFlared_KandiEquineFlared.gltf" id="1"]
+
+[node name="KandiDick" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(2.7620, 0.0000, -0.0000, 0.0000, 2.7620, -0.0000, -0.0000, -0.0000, 2.7620, 0.0000, 0.0190, -0.1230)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="KandiDildoDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 0.1920)
+[node name="KandiDildo" type="Node3D" parent="KandiDildoDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="KandiDildoDisplay/KandiDildo"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="Root" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature"]
+transform = Transform3D(0.0000, 0.0000, 1.0000, -1.0000, 0.0000, -0.0000, -0.0000, -1.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="ballstretch" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root"]
+transform = Transform3D(0.0002, -0.3614, -0.9322, 0.0000, -0.9321, 0.3614, -0.9998, -0.0000, 0.0002, -0.0260, 0.0090, -0.0000)
+[node name="l.nut" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch"]
+transform = Transform3D(0.0003, -0.0990, -0.9952, -0.0933, 0.9907, -0.0986, 0.9957, 0.0929, -0.0089, 0.0410, 0.0720, 0.0020)
+[node name="l.nut2" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch/l.nut"]
+transform = Transform3D(1.0000, 0.0055, -0.0031, -0.0063, 0.9345, -0.3562, 0.0009, 0.3562, 0.9345, 0.0000, 0.0740, -0.0000)
+[node name="l.nut2_end" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch/l.nut/l.nut2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0740, -0.0000)
+[node name="r.nut" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch"]
+transform = Transform3D(0.0003, 0.0990, 0.9952, 0.0933, 0.9907, -0.0986, -0.9957, 0.0929, -0.0089, -0.0410, 0.0720, 0.0020)
+[node name="r.nut2" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch/r.nut"]
+transform = Transform3D(1.0000, -0.0055, 0.0031, 0.0063, 0.9345, -0.3562, -0.0009, 0.3562, 0.9345, 0.0000, 0.0740, -0.0000)
+[node name="r.nut2_end" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/ballstretch/r.nut/r.nut2"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0740, -0.0000)
+[node name="Diccu1" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root"]
+transform = Transform3D(0.0003, 0.9997, -0.0000, 0.9997, 0.0003, -0.0000, -0.0000, -0.0000, -0.9994, 0.0000, 0.0000, -0.0000)
+[node name="Diccu1_end" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/Diccu1"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.4580, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root"]
+transform = Transform3D(0.0088, 0.9997, -0.0000, 0.9997, -0.0082, -0.0000, -0.0000, -0.0000, -0.9994, 0.0000, 0.0000, -0.0000)
+[node name="JiggleMiddle" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/JiggleRoot"]
+transform = Transform3D(1.0000, 0.0000, 0.0028, 0.0028, 0.0003, -0.9997, -0.0000, 0.9997, 0.0003, 0.0000, 0.1940, -0.0000)
+[node name="JiggleTip" type="Node3D" parent="KandiDildoDisplay/KandiDildo/Armature/Root/JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, -0.0000, 0.0040, 0.0000, 1.0000, 0.0000, -0.0040, -0.0000, 1.0000, 0.0000, 0.0000, -0.4060)
+[node name="KandiEquineFlared" type="Node3D" parent="KandiDildoDisplay/KandiDildo"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="KandiEquineFlared_mesh" parent="KandiDildoDisplay/KandiDildo/KandiEquineFlared" instance=ExtResource("1")]
+[node name="ItemParticles" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d1tuvvcrosyij"]
+
+[ext_resource type="Texture2D" uid="uid://c1rqfltag3opf" path="res://textures/fb6b6d7375a4eae829f8d8ef9b1a8f865f815770.png" id="1_34xjf"]
+[ext_resource type="Texture2D" uid="uid://xkypynmiijrw" path="res://textures/d782516043f43e74c635e15574684eb04ccf29b9.png" id="2_kxg8c"]
+
+[resource]
+resource_name = "Bush2Standard"
+transparency = 2
+alpha_scissor_threshold = 0.106
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_color = Color(0, 0.873427, 0.8109359, 1)
+albedo_texture = ExtResource("1_34xjf")
+normal_enabled = true
+normal_texture = ExtResource("2_kxg8c")
+metadata/extras = {
+"unityMaterial": "Bush2Standard",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "0.0"
+}
+metadata/_gltf_primary_texture_coord = 0

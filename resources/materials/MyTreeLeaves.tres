@@ -1,0 +1,24 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://di3h8yahq17x2"]
+
+[ext_resource type="Texture2D" uid="uid://b34xjtonyvdjw" path="res://textures/549beb633c6cbd0a50e429c550501c5c724cf28b.png" id="1_uhxwg"]
+[ext_resource type="Texture2D" uid="uid://df8limrh44kfj" path="res://textures/333b896570d3661656b61f07fd9a24482bcb19c9.png" id="2_4t4mo"]
+
+[resource]
+resource_name = "MyTreeLeaves"
+transparency = 2
+alpha_scissor_threshold = 0.2
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_uhxwg")
+roughness = 0.95
+normal_enabled = true
+normal_texture = ExtResource("2_4t4mo")
+metadata/extras = {
+"unityMaterial": "MyTreeLeaves",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bpkfv8c6q14cy"]
+
+[resource]
+resource_name = "PaperBlack"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0

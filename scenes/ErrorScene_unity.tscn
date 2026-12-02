@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/prefabs/Chest.glb" id="1"]
+[ext_resource type="PackedScene" path="res://models/prefabs/Kobold.glb" id="2"]
+
+[node name="ErrorScene" type="Node3D"]
+
+[node name="Main_Camera" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -10)
+
+[node name="Directional_Light" type="Node3D" parent="."]
+transform = Transform3D(0.866025209, -0.470108211, 0.170289636, 0.383022428, 0.404832184, -0.830304086, 0.321393996, 0.784289062, 0.530656874, 0, 3, 0)
+

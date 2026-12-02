@@ -1,0 +1,53 @@
+[gd_scene load_steps=3]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Background.69fe8680a9.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ObnoxiousRegisterScreen.afa394f704.png" id="tex_2"]
+
+[node name="Canvas" type="Node"]
+
+[node name="Canvas" type="CanvasLayer" parent="."]
+
+[node name="Canvas" type="Control" parent="Canvas"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Panel" type="TextureRect" parent="Canvas/Canvas"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 24
+pivot_offset = Vector2(512, 0)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0.392)
+
+; unity scripts: Text
+[node name="Text" type="Control" parent="Canvas/Canvas/Panel"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80
+offset_top = -15
+offset_right = 80
+offset_bottom = 15
+mouse_filter = 2
+
+[node name="Register" type="TextureRect" parent="Canvas/Canvas"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 24
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+

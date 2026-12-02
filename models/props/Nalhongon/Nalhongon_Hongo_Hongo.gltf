@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Nalhongon/Nalhongon/Hongo",
+      "sourceObjectInstanceId": 311388,
+      "sourceMeshInstanceId": -10918,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3571,
+      "sourceBoundsCenter": {
+        "x": 0.03760325,
+        "y": 0.2702817,
+        "z": -0.04786359
+      },
+      "sourceBoundsSize": {
+        "x": 0.9775104,
+        "y": 1.264543,
+        "z": 1.215505
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hongo-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Kobold",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3571,
+      "type": "VEC3",
+      "min": [
+        -0.4472898,
+        -0.009106814,
+        -0.3925341
+      ],
+      "max": [
+        0.4472898,
+        0.9975069,
+        0.5046027
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3571,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3571,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3571,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 20352,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 42852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 42852,
+      "byteLength": 42852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 85704,
+      "byteLength": 28568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 114272,
+      "byteLength": 57136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 171408,
+      "byteLength": 40704,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Nalhongon_Hongo_Hongo.bin",
+      "byteLength": 212112
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Nalhongon_Nalhongo_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/Nalhongon_Nalhongo_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

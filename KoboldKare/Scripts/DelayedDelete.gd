@@ -1,0 +1,7 @@
+extends Node
+
+@export var delay: float = 1.0
+
+func _ready():
+	await get_tree().create_timer(delay).timeout
+	queue_free()

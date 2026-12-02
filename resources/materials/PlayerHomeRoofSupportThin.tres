@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bkx8hlho01erc"]
+
+[resource]
+resource_name = "PlayerHomeRoofSupportThin"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "PlayerHomeRoofSupportThin",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

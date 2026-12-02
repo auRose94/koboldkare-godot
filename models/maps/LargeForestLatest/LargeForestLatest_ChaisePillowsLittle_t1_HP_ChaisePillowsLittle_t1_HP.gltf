@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/stations/Smexy/Stations/secondlayer/LoungueChair/Chaise_HP_t1/ChaisePillowsLittle_t1_HP",
+      "sourceObjectInstanceId": 604088,
+      "sourceMeshInstanceId": 600584,
+      "sourceMeshName": "ChaisePillowsLittle_t1_HP",
+      "sourceMeshVertexCount": 17908,
+      "sourceBoundsCenter": {
+        "x": 135.9547,
+        "y": 59.99833,
+        "z": 236.6012
+      },
+      "sourceBoundsSize": {
+        "x": 0.7087708,
+        "y": 0.5759735,
+        "z": 0.8062592
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "ChaisePillowsLittle_t1_HP-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "ChaisePillowsLittle_t1_HP",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Fabric",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5471698,
+          0.1574403,
+          0.1574403,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 17908,
+      "type": "VEC3",
+      "min": [
+        -0.3992723,
+        -0.05846924,
+        0.5775021
+      ],
+      "max": [
+        0.4028514,
+        0.5175061,
+        0.9163252
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 17908,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 17908,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 17908,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 102144,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 214896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 214896,
+      "byteLength": 214896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 429792,
+      "byteLength": 143264,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 573056,
+      "byteLength": 286528,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 859584,
+      "byteLength": 204288,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_ChaisePillowsLittle_t1_HP_ChaisePillowsLittle_t1_HP.bin",
+      "byteLength": 1063872
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Carpet_Loop_-_normal_dec13.png"
+    },
+    {
+      "uri": "textures/Carpet_Loop_-_mask_dec12.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

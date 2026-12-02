@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dlakdm6ni1jcm"]
+
+[ext_resource type="Texture2D" uid="uid://brdc2lwdlb1au" path="res://models/maps/mainmap/mainmap_AirVentMedium.001_AirVentMedium_0.png" id="1_lw54y"]
+
+[resource]
+resource_name = "VentCover"
+cull_mode = 2
+albedo_texture = ExtResource("1_lw54y")
+metallic = 1.0
+roughness = 0.15
+metadata/extras = {
+"unityMaterial": "VentCover",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

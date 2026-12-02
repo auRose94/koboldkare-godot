@@ -1,0 +1,46 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MailMachine.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1.53815, 2.25113, 1.48952)
+[sub_resource type="SphereShape3D" id="sh2"]
+radius = 2
+
+[node name="MailATM" type="Node3D"]
+
+[node name="MailATM" type="Node3D" parent="."]
+transform = Transform3D(0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, 0.0000, -148.8100, 17.3230, -277.4000)
+[node name="BoxCollider" type="StaticBody3D" parent="MailATM"]
+[node name="CollisionShape3D" parent="MailATM/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="MailMachine" type="Node3D" parent="MailATM"]
+ script = ExtResource("1")
+[node name="MailMachine" type="Node3D" parent="MailATM"]
+ script = ExtResource("1")
+[node name="SphereCollider" type="StaticBody3D" parent="MailATM"]
+[node name="CollisionShape3D" parent="MailATM/SphereCollider"]
+ shape = SubResource("sh2")
+[node name="Payout" type="Node3D" parent="MailATM"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -1.5180, 0.8290, -0.9430)
+[node name="Stations" type="Node3D" parent="MailATM"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 1.2060, -1.4580)
+[node name="AnimationStation3" type="Node3D" parent="MailATM/Stations"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, 0.2588, -0.9659, 0.0000, 0.9659, 0.2588, 0.0000, 0.0290, -0.0010)
+[node name="AnimationStation" type="Node3D" parent="MailATM/Stations/AnimationStation3"]
+ script = ExtResource("2")
+[node name="AnimationStation2" type="Node3D" parent="MailATM/Stations"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, 0.2588, -0.9659, 0.0000, 0.9659, 0.2588, 0.0000, 0.0290, -0.0010)
+[node name="AnimationStation" type="Node3D" parent="MailATM/Stations/AnimationStation2"]
+ script = ExtResource("2")
+[node name="AnimationStation" type="Node3D" parent="MailATM/Stations"]
+transform = Transform3D(-1.0000, -0.0000, 0.0000, 0.0000, 0.2588, 0.9659, -0.0000, 0.9659, -0.2588, 0.0000, 0.0290, -0.0010)
+[node name="AnimationStation" type="Node3D" parent="MailATM/Stations/AnimationStation"]
+ script = ExtResource("2")
+[node name="SuckLocation" type="Node3D" parent="MailATM"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0070, 1.7160, -0.3400)
+[node name="CirclePoof" type="Node3D" parent="MailATM"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 0.7916, 0.6110, 0.0000, -0.6110, 0.7916, 0.0000, 1.5990, -0.1980)
+[node name="Kobold" type="Node3D" parent="MailATM"]
+transform = Transform3D(-0.7446, 0.0000, -0.0000, -0.0000, 0.7446, -0.0000, 0.0000, 0.0000, -0.7446, 0.0000, 0.9920, -0.8260)
+[node name="MailATMPBR" type="Node3D" parent="MailATM"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

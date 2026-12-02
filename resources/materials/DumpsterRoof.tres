@@ -1,0 +1,24 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bbgpbihfesu7m"]
+
+[ext_resource type="Texture2D" uid="uid://diw61r6tsm5bs" path="res://textures/41ebc7c6a998c5897fd70f0fbf54f48f8cb5798b.png" id="1_theld"]
+[ext_resource type="Texture2D" uid="uid://cg371ww51uph6" path="res://textures/bedc26bca2aa03cedcf13e34b73163f7d06af758.png" id="2_vlu8i"]
+[ext_resource type="Texture2D" uid="uid://bkjs6mi2abuwg" path="res://textures/47b25a85f7019c43a55b518a16702cdb82bfec62.png" id="3_6rgy5"]
+
+[resource]
+resource_name = "DumpsterRoof"
+cull_mode = 2
+albedo_texture = ExtResource("1_theld")
+metallic_texture = ExtResource("2_vlu8i")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_vlu8i")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_6rgy5")
+metadata/extras = {
+"unityMaterial": "DumpsterRoof",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

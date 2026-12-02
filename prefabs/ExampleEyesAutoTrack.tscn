@@ -1,0 +1,10 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="ExampleEyesAutoTrack" type="Node3D"]
+
+[node name="ExampleEyesAutoTrack" type="Node3D" parent="."]
+transform = Transform3D(0.2765, -0.0000, -0.0000, 0.0000, -0.0000, -0.2765, 0.0000, 0.2765, -0.0000, -3.4030, 0.6900, 0.9920)
+[node name="RightEye" type="Node3D" parent="ExampleEyesAutoTrack"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 2.0000, 0.0000, -0.0000)
+[node name="LeftEye" type="Node3D" parent="ExampleEyesAutoTrack"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -2.0000, 0.0000, -0.0000)

@@ -1,0 +1,19 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 8
+loop_mode = 0
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:Hips")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.706983, -0, 0, 0.70723, 1, 1, 0.706983, -0, 0, 0.70723, 6, 1, 0.706983, 8.65805e-17, 8.66107e-17, 0.70723, 6.48333, 1, 0.706983, 8.65805e-17, 8.66107e-17, 0.70723, 8, 1, 0.706983, -0, 0, 0.70723)
+tracks/1/type = "position_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D:Hips")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 5.45808e-09, 2.48507, 4.57111e-09, 1, 1, 5.45808e-09, 2.48507, 4.57111e-09, 6, 1, 0, 0.897, -0, 6.48333, 1, 0, 0.897, -0, 8, 1, 0, 2.48507, -0)

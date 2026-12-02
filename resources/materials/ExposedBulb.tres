@@ -1,0 +1,37 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://eq00xesllwv7"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_sxwth"]
+keep_compressed_buffer = true
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_d1wx3"]
+keep_compressed_buffer = true
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_1vxpu"]
+keep_compressed_buffer = true
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_lvxro"]
+keep_compressed_buffer = true
+
+[resource]
+resource_name = "ExposedBulb"
+cull_mode = 2
+albedo_texture = SubResource("PortableCompressedTexture2D_sxwth")
+metallic_texture = SubResource("PortableCompressedTexture2D_1vxpu")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = SubResource("PortableCompressedTexture2D_1vxpu")
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = SubResource("PortableCompressedTexture2D_d1wx3")
+normal_enabled = true
+normal_texture = SubResource("PortableCompressedTexture2D_lvxro")
+metadata/extras = {
+"unityMaterial": "ExposedBulb",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,414 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Enviroment/New map assets/Novalis_FBX/Teleporter (bridge)",
+      "sourceObjectInstanceId": 398082,
+      "sourceMeshInstanceId": -22978,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 400,
+      "sourceBoundsCenter": {
+        "x": -39.56462,
+        "y": 17.3528,
+        "z": 311.937
+      },
+      "sourceBoundsSize": {
+        "x": 4.239734,
+        "y": 0.3274825,
+        "z": 4.253507
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Teleporter (bridge)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 8,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 9,
+          "material": 5
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "mtl_470",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    },
+    {
+      "name": "mtl_471",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    },
+    {
+      "name": "mtl_602",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    },
+    {
+      "name": "mtl_603",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    },
+    {
+      "name": "mtl_604",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 4
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    },
+    {
+      "name": "mtl_605",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.745283,
+          0.745283,
+          0.745283,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.05131674,
+        "baseColorTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.448,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 400,
+      "type": "VEC3",
+      "min": [
+        -2.384975,
+        -2.380118,
+        -0.1165931
+      ],
+      "max": [
+        1.854758,
+        1.873389,
+        0.2108889
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 400,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 400,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 400,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 546,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 12,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 72,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 18,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 144,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4800,
+      "byteLength": 4800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9600,
+      "byteLength": 3200,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12800,
+      "byteLength": 6400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19200,
+      "byteLength": 1092,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20292,
+      "byteLength": 24,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20316,
+      "byteLength": 144,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20460,
+      "byteLength": 36,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20496,
+      "byteLength": 288,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20784,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Novalis_Teleporter__bridge__Teleporter.bin",
+      "byteLength": 20856
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/470_dec384.png"
+    },
+    {
+      "uri": "textures/471_dec385.png"
+    },
+    {
+      "uri": "textures/602_dec386.png"
+    },
+    {
+      "uri": "textures/603_dec387.png"
+    },
+    {
+      "uri": "textures/604_dec388.png"
+    },
+    {
+      "uri": "textures/605_dec389.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Equipment/DickDescriptor.gd" id="1"]
+
+[node name="KoboldDickEquine" type="Node3D"]
+
+[node name="KoboldDickEquine" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.8740, -0.0820)
+[node name="DickDescriptor" type="Node3D" parent="KoboldDickEquine"]
+ script = ExtResource("1")
+[node name="DickDescriptor" type="Node3D" parent="KoboldDickEquine"]
+ script = ExtResource("1")
+[node name="DickDescriptor" type="Node3D" parent="KoboldDickEquine"]
+ script = ExtResource("1")
+[node name="EquineMesh" type="Node3D" parent="KoboldDickEquine"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, -0.0000, 0.0000)
+[node name="EquineMeshLod1" type="Node3D" parent="KoboldDickEquine"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, -0.0000, 0.0000)
+[node name="EquineArmature" type="Node3D" parent="KoboldDickEquine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, -0.0003, 0.0002)
+[node name="Hips" type="Node3D" parent="KoboldDickEquine/EquineArmature"]
+transform = Transform3D(0.9999, 0.0079, 0.0077, -0.0085, 0.9963, 0.0850, -0.0070, -0.0850, 0.9964, -0.0010, 0.9254, 0.0913)
+[node name="Dick" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips"]
+transform = Transform3D(0.9993, 0.0074, -0.0366, 0.0359, 0.0734, 0.9967, 0.0101, -0.9973, 0.0730, 0.0021, -0.0715, -0.0637)
+[node name="Dick_001" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips/Dick"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1072, -0.0000)
+[node name="Dick_002" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips/Dick/Dick_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, -0.0000, 0.1072, 0.0000)
+[node name="Dick_003" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips/Dick/Dick_001/Dick_002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="Balls_R" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips"]
+transform = Transform3D(-0.9588, 0.2764, -0.0655, -0.2742, -0.9608, -0.0413, -0.0744, -0.0216, 0.9970, 0.0395, -0.1716, -0.0552)
+[node name="JiggleRoot" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips"]
+transform = Transform3D(0.9993, 0.0074, -0.0366, 0.0359, 0.0734, 0.9967, 0.0101, -0.9973, 0.0730, 0.0021, -0.0715, -0.0637)
+[node name="JiggleMiddle" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips/JiggleRoot"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2100, -0.0000)
+[node name="JiggleTip" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips/JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.2310, -0.0000)
+[node name="Balls_L" type="Node3D" parent="KoboldDickEquine/EquineArmature/Hips"]
+transform = Transform3D(-0.9640, -0.2608, 0.0509, 0.2590, -0.9650, -0.0403, 0.0596, -0.0257, 0.9979, -0.0339, -0.1722, -0.0557)

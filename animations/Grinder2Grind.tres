@@ -1,0 +1,26 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 1
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:GrinderCylinder")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, -0.00152425, -0.707105, -0.00151178, 0.707105, 0.5, 1, 0.707101, 0.00285066, 0.707101, -0.00288768, 1, 1, -0.0211858, -0.70679, -0.0211733, 0.706789)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D:GrinderCylinder2")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, -0.00789225, 0.707063, 0.00789212, 0.707063, 0.5, 1, -0.707104, -0.00199932, 0.707104, -0.00203622, 1, 1, -1.23413e-07, 0.707107, 1.08245e-16, 0.707107)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton3D:Switch")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, -0.133377, 0.694414, 0.133377, 0.694414, 1, 1, -0.133377, 0.694414, 0.133377, 0.694414)

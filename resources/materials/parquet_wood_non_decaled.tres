@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c4vdh7wo755d8"]
+
+[ext_resource type="Texture2D" uid="uid://c5hhuplivetg7" path="res://textures/7b14f13119e0913d8b321dd05348e6e0074de519.png" id="1_8m471"]
+[ext_resource type="Texture2D" uid="uid://dx1x3tqb83e0m" path="res://textures/c6219aac7997e877a8cb9503936fc92e93c23ad8.png" id="2_roki4"]
+[ext_resource type="Texture2D" uid="uid://dlyy06k4ai7f8" path="res://textures/a869ebec24113891bf62a064ab8bb76841957a24.png" id="3_a5xg1"]
+
+[resource]
+resource_name = "parquet_wood_non_decaled"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_8m471")
+metallic_texture = ExtResource("2_roki4")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_roki4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_a5xg1")
+metadata/extras = {
+"unityMaterial": "parquet_wood_non_decaled",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

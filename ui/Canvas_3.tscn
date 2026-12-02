@@ -1,0 +1,244 @@
+[gd_scene load_steps=6]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Background.69fe8680a9.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/UIMask.7c5e440e83.png" id="tex_2"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/UISprite.0f1a7f34a7.png" id="tex_3"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_stop.5341e69d6e.png" id="tex_4"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_flask.5f356915fa.png" id="tex_5"]
+
+[node name="Canvas" type="Node"]
+
+[node name="Canvas" type="CanvasLayer" parent="."]
+
+; unity scripts: CanvasScaler, GraphicRaycaster
+[node name="Canvas" type="Control" parent="Canvas"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+visible = false
+mouse_filter = 2
+
+[node name="Panel" type="TextureRect" parent="Canvas/Canvas"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.123, 0.123, 0.123, 0.816)
+
+; unity scripts: ScrollRect
+[node name="Scroll_View" type="TextureRect" parent="Canvas/Canvas/Panel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0)
+
+; unity scripts: Mask
+[node name="Viewport" type="TextureRect" parent="Canvas/Canvas/Panel/Scroll_View"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 502
+offset_top = 278
+offset_right = 485
+offset_bottom = 261
+pivot_offset = Vector2(0, 0)
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+; unity scripts: ContentSizeFitter
+[node name="Content" type="VBoxContainer" parent="Canvas/Canvas/Panel/Scroll_View/Viewport"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 493.5
+offset_top = -0
+offset_right = -469.5
+offset_bottom = -0
+pivot_offset = Vector2(0, 0)
+alignment = BoxContainer.ALIGNMENT_BEGIN
+mouse_filter = 1
+
+; unity scripts: Scrollbar
+[node name="Scrollbar_Horizontal" type="TextureRect" parent="Canvas/Canvas/Panel/Scroll_View"]
+anchor_left = 0
+anchor_top = 1
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 502
+offset_top = -20
+offset_right = 485
+offset_bottom = 0
+pivot_offset = Vector2(0, 20)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.8, 0.8, 0.8, 0)
+
+[node name="Sliding_Area" type="Control" parent="Canvas/Canvas/Panel/Scroll_View/Scrollbar_Horizontal"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+mouse_filter = 2
+
+[node name="Handle" type="TextureRect" parent="Canvas/Canvas/Panel/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -10
+offset_top = -10
+offset_right = 10
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+; unity scripts: Scrollbar
+[node name="Scrollbar_Vertical" type="TextureRect" parent="Canvas/Canvas/Panel/Scroll_View"]
+anchor_left = 1
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -20
+offset_top = 278
+offset_right = 0
+offset_bottom = 261
+pivot_offset = Vector2(20, 0)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0)
+
+[node name="Sliding_Area" type="Control" parent="Canvas/Canvas/Panel/Scroll_View/Scrollbar_Vertical"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+mouse_filter = 2
+
+[node name="Handle" type="TextureRect" parent="Canvas/Canvas/Panel/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -10
+offset_top = -10
+offset_right = 10
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+[node name="NothingFound" type="TextureRect" parent="Canvas/Canvas/Panel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+visible = false
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.896, 0.896, 0.896, 1)
+
+[node name="Image" type="TextureRect" parent="Canvas/Canvas/Panel/NothingFound"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256
+offset_top = -359
+offset_right = 256
+offset_bottom = 153
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+self_modulate = Color(0.651, 0.224, 0.224, 1)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Text__TMP_" type="Label" parent="Canvas/Canvas/Panel/NothingFound"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = 173.86
+offset_right = 0
+offset_bottom = 294.15
+mouse_filter = 2
+text = "No Reagents Found"
+theme_override_font_sizes_normal = 72
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+
+[node name="IdleScreen" type="TextureRect" parent="Canvas/Canvas/Panel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas/Canvas/Panel/IdleScreen"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200
+offset_top = -322
+offset_right = 200
+offset_bottom = 78
+mouse_filter = 0
+texture = ExtResource("tex_5")
+expand_mode = 1
+self_modulate = Color(0.117, 0.604, 0.169, 1)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Text__TMP_" type="Label" parent="Canvas/Canvas/Panel/IdleScreen"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = 114.5
+offset_right = 0
+offset_bottom = 289.5
+mouse_filter = 2
+text = "REAGENT SCANNER"
+theme_override_font_sizes_normal = 89
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+

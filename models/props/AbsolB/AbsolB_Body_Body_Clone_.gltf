@@ -1,0 +1,238 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "AbsolB/Absol/Body",
+      "sourceObjectInstanceId": 44274,
+      "sourceMeshInstanceId": -11282,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 28557,
+      "sourceBoundsCenter": {
+        "x": 7.748604e-08,
+        "y": 0.9820617,
+        "z": -0.2868631
+      },
+      "sourceBoundsSize": {
+        "x": 2.033745,
+        "y": 1.993495,
+        "z": 1.05368
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Eyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC3",
+      "min": [
+        -0.8663524,
+        -0.1113411,
+        -1.978154
+      ],
+      "max": [
+        0.8663523,
+        0.5415499,
+        0.001714738
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 28557,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 1908,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 104694,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 342684,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 342684,
+      "byteLength": 342684,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 685368,
+      "byteLength": 228456,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 913824,
+      "byteLength": 228456,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1142280,
+      "byteLength": 228456,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1370736,
+      "byteLength": 456912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1827648,
+      "byteLength": 3816,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1831464,
+      "byteLength": 209388,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "AbsolB_Body_Body_Clone_.bin",
+      "byteLength": 2040852
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Eyes_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/body_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

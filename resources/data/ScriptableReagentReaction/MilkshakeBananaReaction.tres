@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagentReaction"
+unity_guid = "32869a6bcc471024096a008764badf8f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "32869a6bcc471024096a008764badf8f", "m_Name": "MilkshakeBananaReaction", "m_EditorClassIdentifier": {}, "reactions": [], "reactants": [{"reactant": "dccd6e2b38a616c4daf5b2638ae5ac3a", "coefficient": 1}, {"reactant": "8aea7d57d8982ea448cb144fbf99bcb3", "coefficient": 1}], "products": [{"reactant": "69b89945705013845a519f7f35786bfe", "coefficient": 2}], "references": {"version": 2, "RefIds": []}}

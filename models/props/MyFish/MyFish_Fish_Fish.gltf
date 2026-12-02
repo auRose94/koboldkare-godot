@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "MyFish/Fish/Fish",
+      "sourceObjectInstanceId": 183524,
+      "sourceMeshInstanceId": -10910,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 654,
+      "sourceBoundsCenter": {
+        "x": 1.786592e-05,
+        "y": -0.008826341,
+        "z": 0.004923761
+      },
+      "sourceBoundsSize": {
+        "x": 0.555182,
+        "y": 1.084356,
+        "z": 2.162426
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Fish-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Fish",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 654,
+      "type": "VEC3",
+      "min": [
+        -0.271663,
+        -1.083557,
+        -0.4998109
+      ],
+      "max": [
+        0.271663,
+        1.058849,
+        0.5197117
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 654,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 654,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 654,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2784,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7848,
+      "byteLength": 7848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15696,
+      "byteLength": 5232,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20928,
+      "byteLength": 10464,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31392,
+      "byteLength": 5568,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MyFish_Fish_Fish.bin",
+      "byteLength": 36960
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/fish_Material_AlbedoTransparency_dec1.png"
+    },
+    {
+      "uri": "textures/fish_Material_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/fish_Material_MetallicSmoothness_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

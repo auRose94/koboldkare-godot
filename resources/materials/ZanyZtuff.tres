@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://hlgys73di1h1"]
+
+[resource]
+resource_name = "ZanyZtuff"
+cull_mode = 2
+roughness = 0.15
+emission_enabled = true
+emission = Color(1, 0.76471895, 1, 1)
+metadata/extras = {
+"unityMaterial": "ZanyZtuff",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

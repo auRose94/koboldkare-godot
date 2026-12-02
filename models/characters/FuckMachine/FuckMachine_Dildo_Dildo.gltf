@@ -1,0 +1,493 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "FuckMachine/Fuck Machine/Arm/BlackDildo/Dildo/Dildo",
+      "sourceObjectInstanceId": 312438,
+      "sourceMeshInstanceId": 309242,
+      "sourceMeshName": "Dildo",
+      "sourceMeshVertexCount": 1515,
+      "sourceBoundsCenter": {
+        "x": -165.2252,
+        "y": 18.66304,
+        "z": 314.5806
+      },
+      "sourceBoundsSize": {
+        "x": 0.4274963,
+        "y": 0.641411,
+        "z": 1.010429
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        11
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        0.009994726,
+        -0.0003242275,
+        1.853741e-05,
+        0,
+        -0.0003247365,
+        -0.009971358,
+        0.000683059,
+        0,
+        -3.662345e-06,
+        -0.0006833007,
+        -0.009976628,
+        0,
+        -2.026696e-10,
+        0.0009183081,
+        -0.009254001,
+        1
+      ],
+      "children": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9994725,
+        -0.03247368,
+        -0.000366191,
+        0,
+        0.004834802,
+        0.1599364,
+        -0.9871154,
+        0,
+        0.03211385,
+        0.9865931,
+        0.160009,
+        0,
+        0.003548418,
+        0.1098377,
+        -0.05539567,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Dick_end",
+      "matrix": [
+        1,
+        -8.842423e-15,
+        -2.871851e-15,
+        0,
+        -1.087507e-15,
+        1,
+        -1.802882e-07,
+        0,
+        -1.933861e-16,
+        1.76588e-07,
+        1,
+        0,
+        3.72403e-09,
+        1.488089e-07,
+        0.4295761,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Dick_end_end",
+      "matrix": [
+        1,
+        3.922487e-15,
+        -2.148716e-15,
+        0,
+        -1.087507e-15,
+        1,
+        1.38358e-10,
+        0,
+        -1.933861e-16,
+        -3.838508e-09,
+        1,
+        0,
+        3.724012e-09,
+        -1.006916e-07,
+        0.4295762,
+        1
+      ]
+    },
+    {
+      "name": "BallsRoot",
+      "matrix": [
+        -0.9083458,
+        0.1850677,
+        -0.3750438,
+        0,
+        -0.03014211,
+        -0.9233999,
+        -0.382654,
+        0,
+        -0.4171325,
+        -0.3362776,
+        0.8443444,
+        0,
+        0.003193145,
+        0.09942886,
+        -0.1020907,
+        1
+      ],
+      "children": [
+        5,
+        8
+      ]
+    },
+    {
+      "name": "Balls.L",
+      "matrix": [
+        -0.9785362,
+        0.04039027,
+        -0.2020769,
+        0,
+        0.05003024,
+        0.9978293,
+        -0.04282447,
+        0,
+        0.1999087,
+        -0.05201529,
+        -0.978433,
+        0,
+        0.08087403,
+        0.001561966,
+        -0.06548019,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "Balls.L_end",
+      "matrix": [
+        1,
+        -1.52308e-07,
+        -1.710375e-06,
+        0,
+        1.158445e-07,
+        1,
+        5.267273e-07,
+        0,
+        1.750718e-06,
+        -4.135158e-07,
+        0.9999999,
+        0,
+        -0.03273818,
+        0.0001081472,
+        0.130964,
+        1
+      ],
+      "children": [
+        7
+      ]
+    },
+    {
+      "name": "Balls.L_end_end",
+      "matrix": [
+        1,
+        4.02666e-09,
+        -3.118954e-09,
+        0,
+        -2.856424e-09,
+        0.9999999,
+        -1.089556e-08,
+        0,
+        1.148024e-08,
+        5.364243e-09,
+        1,
+        0,
+        -0.03273846,
+        0.0001082271,
+        0.130964,
+        1
+      ]
+    },
+    {
+      "name": "Balls.R",
+      "matrix": [
+        -0.8055049,
+        -0.04039021,
+        -0.5912107,
+        0,
+        -0.001714623,
+        0.9978291,
+        -0.06583337,
+        0,
+        0.5925864,
+        -0.05201523,
+        -0.803826,
+        0,
+        -0.005552997,
+        0.001561938,
+        -0.1039105,
+        1
+      ],
+      "children": [
+        9
+      ]
+    },
+    {
+      "name": "Balls.R_end",
+      "matrix": [
+        1,
+        -1.066233e-07,
+        -1.17214e-06,
+        0,
+        9.396241e-08,
+        1,
+        -5.751972e-09,
+        0,
+        1.072113e-06,
+        -2.01853e-07,
+        0.9999999,
+        0,
+        0.03273823,
+        0.0001082362,
+        0.1309644,
+        1
+      ],
+      "children": [
+        10
+      ]
+    },
+    {
+      "name": "Balls.R_end_end",
+      "matrix": [
+        1,
+        3.592611e-10,
+        3.103064e-10,
+        0,
+        -4.831252e-09,
+        1,
+        -1.091599e-09,
+        0,
+        -9.96693e-09,
+        -1.505651e-08,
+        0.9999999,
+        0,
+        0.03273804,
+        0.0001081793,
+        0.1309641,
+        1
+      ]
+    },
+    {
+      "name": "Dildo",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dildo",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DildoMat",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC3",
+      "min": [
+        -0.000866339,
+        -0.005043962,
+        -0.009624398
+      ],
+      "max": [
+        0.0008663391,
+        0.0008246899,
+        -0.007602934
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1515,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 8640,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 11,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18180,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18180,
+      "byteLength": 18180,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36360,
+      "byteLength": 12120,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48480,
+      "byteLength": 24240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72720,
+      "byteLength": 12120,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 84840,
+      "byteLength": 24240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 109080,
+      "byteLength": 17280,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 126360,
+      "byteLength": 704,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "FuckMachine_Dildo_Dildo.bin",
+      "byteLength": 127064
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Dildo_Text_BaseMap_dec5.png"
+    },
+    {
+      "uri": "textures/Dildo_Text_Normal_dec7.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "Dildo_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ]
+}

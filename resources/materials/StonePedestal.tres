@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://67uokm6gxnoh"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/3aeb5cfe32b1a1fa15fdbb0c71a52bf32bf663b8.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/12be9a6658f239920bd289cc9b7daf5ec8b3b3fc.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/227260682a212eeb62f89c240aa8cc42c112d64d.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/15b602609d8a58b172728fa236a5ee366a038823.png" id="6_tex"]
+
+[resource]
+resource_name = "StonePedestal"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 1.0
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

@@ -1,0 +1,246 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "DildoSword/Penetrator/DildoSword",
+      "sourceObjectInstanceId": 307060,
+      "sourceMeshInstanceId": 307016,
+      "sourceMeshName": "DildoSword",
+      "sourceMeshVertexCount": 1009,
+      "sourceBoundsCenter": {
+        "x": -67.17,
+        "y": 25.37539,
+        "z": -793.97
+      },
+      "sourceBoundsSize": {
+        "x": 0.1477582,
+        "y": 1.937971,
+        "z": 0.4462517
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DildoSword-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "DildoSword",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "EdgeMat",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "HandleMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 4
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC3",
+      "min": [
+        -0.07387912,
+        -0.2353518,
+        -0.2231258
+      ],
+      "max": [
+        0.07387912,
+        1.702619,
+        0.2231258
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1009,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1056,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 4482,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12108,
+      "byteLength": 12108,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24216,
+      "byteLength": 8072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32288,
+      "byteLength": 16144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48432,
+      "byteLength": 2112,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50544,
+      "byteLength": 8964,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "DildoSword_DildoSword_DildoSword.bin",
+      "byteLength": 59508
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/DildoSword_DildoSwordEdge_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/DildoSword_DildoSwordEdge_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/DildoSword_DildoSwordMat_BaseMap_dec4.png"
+    },
+    {
+      "uri": "textures/DildoSword_DildoSwordMat_Normal_dec6.png"
+    },
+    {
+      "uri": "textures/DildoSword_DildoSwordMat_MaskMap_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

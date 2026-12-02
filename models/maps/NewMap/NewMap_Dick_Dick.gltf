@@ -1,0 +1,240 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/Farm Mechanics/PumpStation/InflateMachine/Dick",
+      "sourceObjectInstanceId": 324452,
+      "sourceMeshInstanceId": 25578,
+      "sourceMeshName": "Dick",
+      "sourceMeshVertexCount": 1055,
+      "sourceBoundsCenter": {
+        "x": -253.0518,
+        "y": 11.22434,
+        "z": 301.5056
+      },
+      "sourceBoundsSize": {
+        "x": 0.1709826,
+        "y": 0.4977107,
+        "z": 0.1718766
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6.123234e-17,
+        -0.9999999,
+        0,
+        0,
+        0.9999999,
+        6.123234e-17,
+        0,
+        0.0004498158,
+        0.03128024,
+        0.09188453,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1.364038e-24,
+        0,
+        0,
+        -1.364038e-24,
+        1,
+        0,
+        0,
+        0.04384907,
+        3.728895e-09,
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dick",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "InflaterMachinePenetrator",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC3",
+      "min": [
+        -0.08438476,
+        -0.05385927,
+        -0.453525
+      ],
+      "max": [
+        0.08440657,
+        0.115622,
+        0.04293879
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1055,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 3276,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12660,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12660,
+      "byteLength": 12660,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25320,
+      "byteLength": 8440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33760,
+      "byteLength": 16880,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50640,
+      "byteLength": 8440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 59080,
+      "byteLength": 16880,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75960,
+      "byteLength": 6552,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 82512,
+      "byteLength": 128,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "NewMap_Dick_Dick.bin",
+      "byteLength": 82640
+    }
+  ],
+  "skins": [
+    {
+      "name": "Dick_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1
+      ]
+    }
+  ]
+}

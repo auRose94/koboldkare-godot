@@ -1,0 +1,6 @@
+[gd_resource type="Environment" format=3 uid="uid://dfcodwssvvwop"]
+
+[resource]
+ambient_light_color = Color(0.212, 0.227, 0.259, 1)
+ambient_light_energy = 0.15
+tonemap_mode = 2

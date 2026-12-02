@@ -1,0 +1,380 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Yorha/Yorha/Body",
+      "sourceObjectInstanceId": 302618,
+      "sourceMeshInstanceId": -11226,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 59145,
+      "sourceBoundsCenter": {
+        "x": -0.0002589909,
+        "y": 0.08631632,
+        "z": -0.5960975
+      },
+      "sourceBoundsSize": {
+        "x": 1.434754,
+        "y": 2.228,
+        "z": 2.295243
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 9,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 10,
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Head",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8585786,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8585786,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Hair",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8585786,
+        "baseColorTexture": {
+          "index": 4
+        },
+        "normalTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Sclera",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Iris",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC3",
+      "min": [
+        -0.7132078,
+        -0.1270128,
+        -1.774503
+      ],
+      "max": [
+        0.7132076,
+        1.549176,
+        0.0002918416
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 59145,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 111294,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 84966,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 38232,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 2400,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5123,
+      "count": 1440,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 709740,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 709740,
+      "byteLength": 709740,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1419480,
+      "byteLength": 473160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1892640,
+      "byteLength": 473160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2365800,
+      "byteLength": 473160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2838960,
+      "byteLength": 946320,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3785280,
+      "byteLength": 222588,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4007868,
+      "byteLength": 169932,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4177800,
+      "byteLength": 76464,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4254264,
+      "byteLength": 4800,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4259064,
+      "byteLength": 2880,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Yorha_Body_Body_Clone_.bin",
+      "byteLength": 4261944
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Yorha2BSPHead_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/Yorha2BSPHead_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/Yorha2BSPBody_BaseColor_dec4.png"
+    },
+    {
+      "uri": "textures/Yorha2BSPBody_Normal_dec6.png"
+    },
+    {
+      "uri": "textures/Yorha2BSPHair_BaseColor_dec7.png"
+    },
+    {
+      "uri": "textures/Yorha2BSPHair_Normal_dec9.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

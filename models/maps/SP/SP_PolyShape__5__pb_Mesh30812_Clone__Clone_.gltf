@@ -1,0 +1,236 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (15)/PolyShape (5)",
+      "sourceObjectInstanceId": 323986,
+      "sourceMeshInstanceId": 317890,
+      "sourceMeshName": "pb_Mesh30812(Clone)(Clone)",
+      "sourceMeshVertexCount": 331,
+      "sourceBoundsCenter": {
+        "x": -63.6215,
+        "y": 3.479234,
+        "z": 379.9487
+      },
+      "sourceBoundsSize": {
+        "x": 7.242996,
+        "y": 5.041534,
+        "z": 7.897461
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (5)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh30812(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "360_F_214731909_HJjnYXsyW9KkoP9S2E61ZqUSjAoXi8bp 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "360_F_214731909_HJjnYXsyW9KkoP9S2E61ZqUSjAoXi8bp",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 331,
+      "type": "VEC3",
+      "min": [
+        1.030153,
+        -0.05652054,
+        -10.24711
+      ],
+      "max": [
+        10.88672,
+        6.804204,
+        0.5000379
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 331,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 331,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 331,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 331,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 654,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3972,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3972,
+      "byteLength": 3972,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7944,
+      "byteLength": 2648,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10592,
+      "byteLength": 2648,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13240,
+      "byteLength": 5296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18536,
+      "byteLength": 1308,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19844,
+      "byteLength": 12,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_PolyShape__5__pb_Mesh30812_Clone__Clone_.bin",
+      "byteLength": 19856
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/360_F_214731909_HJjnYXsyW9KkoP9S2E61ZqUSjAoXi8bp_1_dec38.png"
+    },
+    {
+      "uri": "textures/360_F_214731909_HJjnYXsyW9KkoP9S2E61ZqUSjAoXi8bp_dec39.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/ConcreteFoundation (2)/GameObject/Cube (12)/GameObject/TopDoor (1)/GameObject (1)/InflateMachine Variant (3)/dild 1/dild/TaperedMesh",
+      "sourceObjectInstanceId": 734204,
+      "sourceMeshInstanceId": 729764,
+      "sourceMeshName": "TaperedMesh",
+      "sourceMeshVertexCount": 34487,
+      "sourceBoundsCenter": {
+        "x": -198.2485,
+        "y": 18.36609,
+        "z": 301.1195
+      },
+      "sourceBoundsSize": {
+        "x": 0.1268173,
+        "y": 0.5937111,
+        "z": 0.1161997
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        3
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Bone",
+      "matrix": [
+        1,
+        -9.892644e-15,
+        1.509958e-07,
+        0,
+        9.892645e-15,
+        -1,
+        -1.31032e-07,
+        0,
+        1.509958e-07,
+        1.31032e-07,
+        -1,
+        0,
+        -0.001270648,
+        -0.01041734,
+        9.332223e-05,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Bone.001",
+      "matrix": [
+        1,
+        -9.892644e-15,
+        0,
+        0,
+        9.892644e-15,
+        1,
+        -1.31032e-07,
+        0,
+        0,
+        1.31032e-07,
+        1,
+        0,
+        1.40894e-11,
+        0.1990127,
+        -1.436846e-11,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Bone.002",
+      "matrix": [
+        1,
+        1.694066e-21,
+        0,
+        0,
+        -1.694066e-21,
+        1,
+        -1.265136e-28,
+        0,
+        0,
+        1.292992e-28,
+        1,
+        0,
+        1.408733e-11,
+        0.2007179,
+        -2.687681e-12,
+        1
+      ]
+    },
+    {
+      "name": "TaperedMesh",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TaperedMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "InflaterMachinePenetrator",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 34487,
+      "type": "VEC3",
+      "min": [
+        -0.06989492,
+        -0.6331486,
+        -0.0747829
+      ],
+      "max": [
+        0.06735361,
+        0.002702665,
+        0.07496493
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 34487,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 34487,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 34487,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 34487,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 34487,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 195072,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 3,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 413844,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 413844,
+      "byteLength": 413844,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 827688,
+      "byteLength": 275896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1103584,
+      "byteLength": 551792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1655376,
+      "byteLength": 275896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1931272,
+      "byteLength": 551792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2483064,
+      "byteLength": 390144,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2873208,
+      "byteLength": 192,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap___TaperedMesh_TaperedMesh.bin",
+      "byteLength": 2873400
+    }
+  ],
+  "skins": [
+    {
+      "name": "TaperedMesh_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 2.01667
+loop_mode = 1
+tracks/0/type = "blend_shape"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D/Body:vrc.v_oh")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 73, 0.383333, 1, 77.3971, 0.833333, 1, 43.2683, 2.01667, 1, 73)
+tracks/1/type = "blend_shape"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D/Body:CringeLeftRight")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 58.5, 0.383333, 1, 33.8, 0.833333, 1, 37.1, 2.01667, 1, 58.5)
+tracks/2/type = "blend_shape"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton3D/Body:SurprisedLeftRight")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 23.3, 0.383333, 1, 41.3, 0.833333, 1, 69.5, 2.01667, 1, 23.3)
+tracks/3/type = "blend_shape"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton3D/Body:HappyLeftRight")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 8.2, 0.383333, 1, 18.4, 0.833333, 1, 20.5, 2.01667, 1, 8.2)
+tracks/4/type = "blend_shape"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton3D/Body:SquintLeftRight")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 26.8, 0.383333, 1, 70.6671, 0.833333, 1, 68.7, 2.01667, 1, 26.8)
+tracks/5/type = "blend_shape"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Skeleton3D/Body:vrc.v_aa")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0.383333, 1, 0, 2.01667, 1, 0)

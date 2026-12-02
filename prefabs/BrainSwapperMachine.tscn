@@ -1,0 +1,27 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/BrainSwapperMachine.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/Lightning.tscn" id="3"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1.53654, 4.31963, 3.83521)
+
+[node name="BrainSwapperMachine" type="Node3D"]
+
+[node name="BrainSwapperMachine" type="Node3D" parent="."]
+transform = Transform3D(0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 0.0000, -1.0000, -0.0000, 0.0000, -230.5500, 37.1270, -172.3300)
+[node name="BoxCollider" type="StaticBody3D" parent="BrainSwapperMachine"]
+[node name="CollisionShape3D" parent="BrainSwapperMachine/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="BrainSwapperMachine" type="Node3D" parent="BrainSwapperMachine"]
+ script = ExtResource("1")
+[node name="BrainSwapperMachine" type="Node3D" parent="BrainSwapperMachine"]
+ script = ExtResource("1")
+[node name="AnimationStation__1_" type="Node3D" parent="BrainSwapperMachine"]
+transform = Transform3D(0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.1230, 0.4310, -1.0140)
+[node name="AnimationStation" type="Node3D" parent="BrainSwapperMachine/AnimationStation__1_"]
+ script = ExtResource("2")
+[node name="AnimationStation" type="Node3D" parent="BrainSwapperMachine"]
+transform = Transform3D(0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.1230, 0.4370, 1.0020)
+[node name="AnimationStation" type="Node3D" parent="BrainSwapperMachine/AnimationStation"]
+ script = ExtResource("2")
+[node name="Lightning" parent="BrainSwapperMachine" instance=ExtResource("3")]

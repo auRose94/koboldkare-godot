@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "WearableEquipment"
+unity_guid = "bd92f616eb846994e99a37d339d48784"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "bd92f616eb846994e99a37d339d48784", "m_Name": "GrabbyGloves", "m_EditorClassIdentifier": {}, "sprite": "dbb7c23f47de0e149b0fa1d15aaa36ae", "hideInFirstPersonWhenWorn": 0, "canManuallyUnequip": 1, "slot": 7, "groundPrefab": {"gameObject": "e19ec61e30e580d4480bdd0fc79fb3d3", "photonName": "Gloves"}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 41031671581560832, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "localizedDescription": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 38140087290613760, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "wearables": [{"wearablePrefab": "b701099ced404bf4698d919ef7d82ffc", "attachPoint": 9, "stacks": 0, "stackOffset": Vector3(0, 0, 0)}, {"wearablePrefab": "0e40209a7649f1446ae0313a2dc18c6d", "attachPoint": 10, "stacks": 0, "stackOffset": Vector3(0, 0, 0)}], "references": {"version": 2, "RefIds": []}}

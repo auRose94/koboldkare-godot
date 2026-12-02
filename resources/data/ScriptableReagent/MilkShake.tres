@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagent"
+unity_guid = "757ca47f379963246843acce6f01e18f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "757ca47f379963246843acce6f01e18f", "m_Name": "MilkShake", "m_EditorClassIdentifier": {}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 516099198978, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "color": Color(0.615686, 0.803922, 0.792157, 1), "emission": Color(0, 0, 0, 0), "value": 2, "metabolizationHalfLife": 35, "cleaningAgent": 0, "calories": 0.3, "display": "a1982049a3ca23d45a3a3f05e16c0871", "consumptionEvent": {"rid": 8920608498324865049}, "references": {"version": 2, "RefIds": [{"rid": 8920608498324865049, "type": {"class": "DefaultConsumption", "ns": "", "asm": "Assembly-CSharp"}}]}}

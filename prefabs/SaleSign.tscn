@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="PackedScene" path="res://models/props_recovered/SaleSign.gltf" id="1"]
+
+[node name="SaleSign" type="Node3D"]
+
+[node name="SaleSign" type="Node3D" parent="."]
+transform = Transform3D(0.8232, 0.5678, -0.0000, 0.0000, -0.0000, -1.0000, -0.5678, 0.8232, -0.0000, 35.5660, 4.4710, -445.5660)
+[node name="SaleSign_mesh" parent="SaleSign" instance=ExtResource("1")]

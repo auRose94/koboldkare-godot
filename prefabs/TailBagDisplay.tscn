@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="TailBagDisplay" type="Node3D"]
+
+[node name="TailBagDisplay" type="Node3D" parent="."]
+transform = Transform3D(0.3112, -0.0000, -0.0000, 0.0000, 0.0944, -0.2965, 0.0000, 0.2965, 0.0944, -0.0020, 0.0042, 0.0033)

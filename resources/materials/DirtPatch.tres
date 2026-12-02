@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1ag2c1j8thym"]
+
+[resource]
+resource_name = "DirtPatch"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.88
+metadata/extras = {
+"unityMaterial": "DirtPatch",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

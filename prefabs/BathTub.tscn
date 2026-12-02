@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/GenericReagentContainer.gd" id="1"]
+
+[node name="BathTub" type="Node3D"]
+
+[node name="Fluid" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.1200, -0.0000)
+[node name="BathTub" type="RigidBody3D" parent="."]
+transform = Transform3D(140.0000, 0.0000, -0.0000, 0.0000, 140.0000, -0.0000, -0.0000, -0.0000, 140.0000, 10.5020, 0.4705, 7.4170)
+[node name="GenericReagentContainer" type="Node3D" parent="BathTub"]
+ script = ExtResource("1")
+[node name="GenericReagentContainer" type="Node3D" parent="BathTub"]
+ script = ExtResource("1")

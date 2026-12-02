@@ -1,0 +1,181 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Ancient_Bra",
+      "sourceObjectInstanceId": 46304,
+      "sourceMeshInstanceId": -11322,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1886,
+      "sourceBoundsCenter": {
+        "x": -0.002517805,
+        "y": 0.08079113,
+        "z": -0.5486976
+      },
+      "sourceBoundsSize": {
+        "x": 0.7800047,
+        "y": 0.7615004,
+        "z": 0.7706609
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Ancient_Bra-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Underwear",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1886,
+      "type": "VEC3",
+      "min": [
+        -50297810000000.0,
+        -68.01369,
+        -29.22017
+      ],
+      "max": [
+        383.2545,
+        13.16086,
+        177.4158
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1886,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1886,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1886,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1886,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 8448,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 22632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22632,
+      "byteLength": 22632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 45264,
+      "byteLength": 15088,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60352,
+      "byteLength": 15088,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75440,
+      "byteLength": 30176,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 105616,
+      "byteLength": 16896,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Ancient_Bra_Ancient_Bra_Bra.bin",
+      "byteLength": 122512
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Underwear_Base_Color_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

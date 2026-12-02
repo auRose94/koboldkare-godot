@@ -1,0 +1,7 @@
+# Prefab material cleanup manifest
+# Generated 2026-10-01 17:52:36
+# Each line: <glb>\t<materials>\t<textures>
+# Placeholder = Unity auto-import material or no textures embedded.
+
+
+# Total placeholders needing manual fix: 0

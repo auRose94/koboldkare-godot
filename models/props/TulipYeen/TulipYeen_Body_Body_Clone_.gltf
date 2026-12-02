@@ -1,0 +1,473 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "TulipYeen/TulipYeen/Body",
+      "sourceObjectInstanceId": 295014,
+      "sourceMeshInstanceId": -11186,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 150403,
+      "sourceBoundsCenter": {
+        "x": -2.563e-06,
+        "y": 0.9115969,
+        "z": -0.1695725
+      },
+      "sourceBoundsSize": {
+        "x": 1.766825,
+        "y": 1.910031,
+        "z": 1.116554
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 9,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 10,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 11,
+          "material": 5
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 12,
+          "material": 6
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.78,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Eyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "emissiveFactor": [
+          0.6981132,
+          0.6981132,
+          0.6981132
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "New Material 1",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Silver",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "baseColorTexture": {
+          "index": 4
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "New Material",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Wings",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 6
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "horns",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 7
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC3",
+      "min": [
+        -0.8798686,
+        -0.2015254,
+        -1.797081
+      ],
+      "max": [
+        0.8798686,
+        0.689133,
+        0.002974669
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 150403,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 129228,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 7680,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 16020,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 223950,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 74484,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5125,
+      "count": 8400,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5125,
+      "count": 528,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1804836,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1804836,
+      "byteLength": 1804836,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3609672,
+      "byteLength": 1203224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4812896,
+      "byteLength": 1203224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6016120,
+      "byteLength": 1203224,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7219344,
+      "byteLength": 2406448,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9625792,
+      "byteLength": 516912,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10142704,
+      "byteLength": 30720,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10173424,
+      "byteLength": 64080,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10237504,
+      "byteLength": 895800,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11133304,
+      "byteLength": 297936,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11431240,
+      "byteLength": 33600,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11464840,
+      "byteLength": 2112,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "TulipYeen_Body_Body_Clone_.bin",
+      "byteLength": 11466952
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Body_Mat_Base_colorNSFW_dec1.png"
+    },
+    {
+      "uri": "textures/Body_Mat_Normal_OpenGL_dec3.png"
+    },
+    {
+      "uri": "textures/Eyes_Mat_Base_color_dec4.png"
+    },
+    {
+      "uri": "textures/A1_dec6.png"
+    },
+    {
+      "uri": "textures/gray_dec7.png"
+    },
+    {
+      "uri": "textures/black2_dec5.png"
+    },
+    {
+      "uri": "textures/Dragon_Wings_Victoria_dec9.png"
+    },
+    {
+      "uri": "textures/horns_dec10.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

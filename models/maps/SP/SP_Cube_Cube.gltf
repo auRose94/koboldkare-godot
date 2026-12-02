@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "MailATM/MailATM/Cube",
+      "sourceObjectInstanceId": 333540,
+      "sourceMeshInstanceId": -8994,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 6254,
+      "sourceBoundsCenter": {
+        "x": -58.98,
+        "y": 0.4012008,
+        "z": 375.8253
+      },
+      "sourceBoundsSize": {
+        "x": 1.809126,
+        "y": 2.601291,
+        "z": 1.775919
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Cube-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "BlueChrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4058383,
+          0.4641409,
+          0.9056604,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 6254,
+      "type": "VEC3",
+      "min": [
+        -0.7645991,
+        -0.7881785,
+        -1.761119
+      ],
+      "max": [
+        0.7645991,
+        0.7170502,
+        0.5237479
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 6254,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 6254,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 6254,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 0,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 75048,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75048,
+      "byteLength": 75048,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 150096,
+      "byteLength": 50032,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 200128,
+      "byteLength": 100064,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 300192,
+      "byteLength": 0,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_Cube_Cube.bin",
+      "byteLength": 300192
+    }
+  ]
+}

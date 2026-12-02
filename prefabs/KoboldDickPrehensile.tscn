@@ -1,0 +1,37 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Equipment/DickDescriptor.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="2"]
+
+[node name="KoboldDickPrehensile" type="Node3D"]
+
+[node name="KoboldDickPrehensile" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0510, -0.0000)
+[node name="DickDescriptor" type="Node3D" parent="KoboldDickPrehensile"]
+ script = ExtResource("1")
+[node name="DickDescriptor" type="Node3D" parent="KoboldDickPrehensile"]
+ script = ExtResource("1")
+[node name="PrehensileMeshLOD0" type="Node3D" parent="KoboldDickPrehensile"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 919.1949, 0.1010, -880.1310)
+[node name="PrehensileArmature" type="Node3D" parent="KoboldDickPrehensile"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 0.9974, 0.0724, 0.0000, -0.0724, 0.9974, -0.0000, 0.9253, 0.0916)
+[node name="Dick" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips"]
+transform = Transform3D(0.9996, 0.0004, -0.0282, 0.0281, 0.0607, 0.9978, 0.0021, -0.9982, 0.0607, 0.0000, -0.0722, -0.0631)
+[node name="node" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/Dick"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "23a7e8f42d640dd4e9bb9648a7e6b732"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1247520966715411271}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "23a7e8f42d640dd4e9bb9648a7e6b732", "m_Name": {}, "m_EditorClassIdentifier": {}, "localRootForward": Vector3(0, 1, 0), "localRootUp": Vector3(0, 0, -1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"fileID": 3777924259032078885}, "targetRenderers": [{"renderer": {"fileID": 6657213065359517696}, "mask": -1}], "virtualSquashAndStretch": 1, "girthUnwrapShader": "14e0a43a18459694a816fde3a7abd01a", "penetratedHole": {"fileID": 0}, "penetrationMarginOfError": 0.5, "autoPenetrate": 3, "ignorePenetrables": [], "listeners": [{"rid": 7826749907349012484}, {"rid": 7826749907349012485}, {"rid": 7826749919382208512}, {"rid": 7826749907349012487}], "middlePoseTarget": {"fileID": 496773463999334952}, "tipTarget": {"fileID": 8865736945803242884}, "references": {"version": 2, "RefIds": [{"rid": 7826749907349012484, "type": {"class": "PenetratorKnotSquisher", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"knotForceFactor": 0.25, "friction": 2.5, "force": 12, "elasticity": 30}}, {"rid": 7826749907349012485, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.657, "pack": "348362a85013f4b46b98a806ae70841f", "activateOnEnter": 1, "activateOnExit": 0}}, {"rid": 7826749907349012487, "type": {"class": "PenetratorPassiveAudioPack", "ns": "", "asm": "Assembly-CSharp"}, "data": {"pack": "75b4e370e721eca448d7f6745d7889aa"}}, {"rid": 7826749919382208512, "type": {"class": "PenetratorAudioPackListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"localDistanceFromTipOfDick": 0.666, "pack": "d035a4d1ac446f4469be99a8da0d16ff", "activateOnEnter": 0, "activateOnExit": 1}}]}}
+[node name="Dick_001" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/Dick"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.1072, -0.0000)
+[node name="Dick_002" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/Dick/Dick_001"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="Dick_003" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/Dick/Dick_001/Dick_002"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1072, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips"]
+transform = Transform3D(0.9996, 0.0004, -0.0282, 0.0281, 0.0607, 0.9978, 0.0021, -0.9982, 0.0607, 0.0000, -0.0722, -0.0631)
+[node name="JiggleMiddle" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/JiggleRoot"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2280, -0.0000)
+[node name="JiggleTip" type="Node3D" parent="KoboldDickPrehensile/PrehensileArmature/Hips/JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.2044, 0.0037)

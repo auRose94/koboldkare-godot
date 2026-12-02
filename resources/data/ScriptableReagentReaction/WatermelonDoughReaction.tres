@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagentReaction"
+unity_guid = "32869a6bcc471024096a008764badf8f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "32869a6bcc471024096a008764badf8f", "m_Name": "WatermelonDoughReaction", "m_EditorClassIdentifier": {}, "reactions": [], "reactants": [{"reactant": "0011764867947d84bb1166d2d7886105", "coefficient": 1}, {"reactant": "ab6a14994d81d1246858260c00038968", "coefficient": 1}], "products": [{"reactant": "47768886bcb27df4996e55c86ddcf089", "coefficient": 2}], "references": {"version": 2, "RefIds": []}}

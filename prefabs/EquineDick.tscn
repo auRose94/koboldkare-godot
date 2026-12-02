@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="PackedScene" path="res://models/characters/EquineDick/EquineDick_EquineMesh_EquineMesh.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://models/characters/EquineDick/EquineDick_EquineMeshLod1_EquineMeshLod1.gltf" id="2"]
+
+[node name="EquineDick" type="Node3D"]
+[node name="EquineDildoDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.5410, 0.0000, -0.0000, 0.0000, 1.5410, -0.0000, -0.0000, -0.0000, 1.5410, -0.0010, -1.2920, 0.2490)
+[node name="EquineArmature" type="Node3D" parent="EquineDildoDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="EquineDildoDisplay/EquineArmature"]
+transform = Transform3D(0.9999, 0.0076, 0.0083, -0.0083, 0.9963, 0.0859, -0.0076, -0.0859, 0.9963, -0.0010, 0.9250, 0.0910)
+[node name="Balls.L" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips"]
+transform = Transform3D(-0.9647, -0.2606, 0.0510, 0.2587, -0.9657, -0.0410, 0.0600, -0.0264, 0.9979, -0.0340, -0.1720, -0.0560)
+[node name="Balls.R" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips"]
+transform = Transform3D(-0.9607, 0.2763, -0.0649, -0.2741, -0.9627, -0.0414, -0.0737, -0.0219, 0.9970, 0.0390, -0.1720, -0.0550)
+[node name="Dick" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips"]
+transform = Transform3D(0.9993, 0.0072, -0.0370, 0.0364, 0.0723, 0.9967, 0.0098, -0.9973, 0.0720, 0.0020, -0.0710, -0.0640)
+[node name="Dick.001" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1070, -0.0000)
+[node name="Dick.002" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips/Dick/Dick.001"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1070, -0.0000)
+[node name="Dick.003" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips/Dick/Dick.001/Dick.002"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.1070, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips"]
+transform = Transform3D(0.9993, 0.0073, -0.0370, 0.0365, 0.0668, 0.9969, 0.0097, -0.9975, 0.0665, 0.0020, -0.0710, -0.0640)
+[node name="JiggleMiddle" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips/JiggleRoot"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0080, -0.0000, -0.0080, 1.0000, 0.0000, 0.2250, -0.0000)
+[node name="JiggleTip" type="Node3D" parent="EquineDildoDisplay/EquineArmature/Hips/JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, 0.0060, -0.0000, -0.0060, 1.0000, 0.0000, 0.2270, -0.0000)
+[node name="EquineMesh" type="Node3D" parent="EquineDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="EquineMesh_mesh" parent="EquineDildoDisplay/EquineMesh" instance=ExtResource("1")]
+[node name="EquineMeshLod1" type="Node3D" parent="EquineDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="EquineMeshLod1_mesh" parent="EquineDildoDisplay/EquineMeshLod1" instance=ExtResource("2")]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(2.4860, 0.0000, -0.0000, 0.0000, 2.4860, -0.0000, -0.0000, -0.0000, 2.4860, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ItemParticles" type="Node3D" parent="."]
+transform = Transform3D(0.8330, 0.0000, -0.0000, 0.0000, 0.8330, -0.0000, -0.0000, -0.0000, 0.8330, 0.0000, 0.0000, -0.0000)

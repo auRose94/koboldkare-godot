@@ -1,0 +1,38 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/kobold.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/471942c719b950bc353d56470431ba5be2c94b98.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="6_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="7_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/gray.png" id="8_tex"]
+
+[resource]
+resource_name = "NipplePiercingMaterials"
+shader = ExtResource("1_shader")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.0, 0.5, 0.5, 0.5)
+shader_parameter/_BaseColorMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_NormalMap = ExtResource("5_tex")
+shader_parameter/_DetailNormalMap = ExtResource("6_tex")
+shader_parameter/_DetailMaskMap = ExtResource("7_tex")
+shader_parameter/_ThicknessMap = ExtResource("8_tex")
+shader_parameter/_Head = 1.0
+shader_parameter/_SubsurfaceColor = Vector4(0.8396226, 0.6059541, 0.6059541, 1.0)
+shader_parameter/_BoobLerp = 0.0
+shader_parameter/_DetailTiling = 3.0
+shader_parameter/_DetailAlpha = 1.0
+shader_parameter/_CompressibleDistance = 0.0
+shader_parameter/_DetailNormalScale = 1.0
+shader_parameter/_Smoothness = 0.817
+shader_parameter/_TransmissionShadow = 0.5
+shader_parameter/_TransStrength = 1.0
+shader_parameter/_TransNormal = 0.5
+shader_parameter/_TransScattering = 2.0
+shader_parameter/_TransDirect = 0.9
+shader_parameter/_TransAmbient = 0.1
+shader_parameter/_TransShadow = 0.5
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

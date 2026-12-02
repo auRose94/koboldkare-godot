@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://drdx3mwdh4yxb"]
+
+[ext_resource type="PackedScene" uid="uid://cc7o12l8y6k6" path="res://models/maps/AC/AC_Body_Body.gltf" id="1_body"]
+[ext_resource type="Script" uid="uid://444rnxhllh0e" path="res://KoboldKare/Scripts/KoboldCharacterController.gd" id="2_ctrl"]
+[ext_resource type="Script" uid="uid://cr1m1hgut124a" path="res://KoboldKare/Scripts/ThirdPersonCamera.gd" id="3_cam"]
+[ext_resource type="Script" uid="uid://bcauedj5iqr0b" path="res://KoboldKare/Scripts/Grabber.gd" id="4_grab"]
+[ext_resource type="Environment" uid="uid://cewycendo3gvj" path="res://resources/environments/MainMap.tres" id="4_tuyoq"]
+[ext_resource type="Script" uid="uid://d3wm2ou504xxi" path="res://KoboldKare/Scripts/PlayerCameraController.gd" id="5_fpcam"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.18
+height = 1.781377
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_qlg0r"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1640384383]
+script = ExtResource("2_ctrl")
+step_height = 1.4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1935312589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.891, 0.002)
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="Body" parent="." unique_id=1141488769 instance=ExtResource("1_body")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+
+[node name="Camera" type="Camera3D" parent="." unique_id=820823481]
+transform = Transform3D(-1, 0, 0, 0, 0.34, -0.94, 0, -0.94, -0.34, -0.6, 2.1, -3.2)
+script = ExtResource("3_cam")
+
+[node name="FirstPersonCamera" type="Camera3D" parent="." unique_id=975624239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, -0.25)
+environment = ExtResource("4_tuyoq")
+attributes = SubResource("CameraAttributesPractical_qlg0r")
+doppler_tracking = 2
+current = true
+script = ExtResource("5_fpcam")
+
+[node name="Grabber" type="Node3D" parent="." unique_id=1046553882]
+script = ExtResource("4_grab")

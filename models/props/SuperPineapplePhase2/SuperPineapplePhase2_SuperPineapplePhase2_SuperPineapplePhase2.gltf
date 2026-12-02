@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "SuperPineapplePhase2/BigAssGuns/The Big Ass Guns/SuperPineapplePhase2",
+      "sourceObjectInstanceId": 307860,
+      "sourceMeshInstanceId": -11096,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3630,
+      "sourceBoundsCenter": {
+        "x": -164.4616,
+        "y": 19.73974,
+        "z": 290.9554
+      },
+      "sourceBoundsSize": {
+        "x": 0.4963679,
+        "y": 0.9787075,
+        "z": 0.8109071
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "SuperPineapplePhase2-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "BigAssGunsMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3630,
+      "type": "VEC3",
+      "min": [
+        -0.248184,
+        0.7772528,
+        -0.1517789
+      ],
+      "max": [
+        0.248184,
+        1.595118,
+        0.3331594
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3630,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3630,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3630,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 13341,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 43560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43560,
+      "byteLength": 43560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 87120,
+      "byteLength": 29040,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 116160,
+      "byteLength": 58080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 174240,
+      "byteLength": 26682,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SuperPineapplePhase2_SuperPineapplePhase2_SuperPineapplePhase2.bin",
+      "byteLength": 200922
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/The_Big_Ass_Guns_BigAssMaterial_MaskMap_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

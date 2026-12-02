@@ -1,0 +1,571 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "motel/largeroom (5)/PolyShape (10)",
+      "sourceObjectInstanceId": 330206,
+      "sourceMeshInstanceId": 322472,
+      "sourceMeshName": "pb_Mesh35098",
+      "sourceMeshVertexCount": 1785,
+      "sourceBoundsCenter": {
+        "x": -302.9987,
+        "y": 2.738841,
+        "z": 129.6906
+      },
+      "sourceBoundsSize": {
+        "x": 30.00269,
+        "y": 3.624324,
+        "z": 37.12662
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (10)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh35098",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 7,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 8,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 9,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 10,
+          "material": 5
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 11,
+          "material": 6
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "bricks",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "accents 3",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1468623,
+          0.05629223,
+          0.216981,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 4
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    },
+    {
+      "name": "Wooden Boards 3",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 5
+        },
+        "normalTexture": {
+          "index": 6
+        },
+        "metallicRoughnessTexture": {
+          "index": 7
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "ad8a20bc-8d95-41ad-9197-43d2f6cb16df",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5660378,
+          0.5660378,
+          0.5660378,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 8
+        },
+        "emissiveTexture": {
+          "index": 9
+        },
+        "emissiveFactor": [
+          1,
+          0,
+          0.5916629
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "ad8a20bc-8d95-41ad-9197-43d2f6cb16df",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5660378,
+          0.5660378,
+          0.5660378,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 10
+        },
+        "emissiveTexture": {
+          "index": 11
+        },
+        "emissiveFactor": [
+          1,
+          0,
+          0.5916629
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "rugtest",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.505523,
+          0.3224012,
+          0.6509434,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 12
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "accents",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1468623,
+          0.05629223,
+          0.216981,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 13
+        },
+        "metallicRoughnessTexture": {
+          "index": 14
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1785,
+      "type": "VEC3",
+      "min": [
+        -10.41005,
+        -0.4000003,
+        -25.2
+      ],
+      "max": [
+        16.08002,
+        2.800004,
+        7.580002
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1785,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1785,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1785,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1785,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1800,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 2100,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5123,
+      "count": 330,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5123,
+      "count": 18,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 21420,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21420,
+      "byteLength": 21420,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 42840,
+      "byteLength": 14280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 57120,
+      "byteLength": 14280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 71400,
+      "byteLength": 28560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 99960,
+      "byteLength": 3600,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 103560,
+      "byteLength": 4200,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 107760,
+      "byteLength": 12,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 107772,
+      "byteLength": 12,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 107784,
+      "byteLength": 660,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108444,
+      "byteLength": 12,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108456,
+      "byteLength": 36,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__10__pb_Mesh35098.bin",
+      "byteLength": 108492
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    },
+    {
+      "sampler": 0,
+      "source": 8
+    },
+    {
+      "sampler": 0,
+      "source": 9
+    },
+    {
+      "sampler": 0,
+      "source": 10
+    },
+    {
+      "sampler": 0,
+      "source": 11
+    },
+    {
+      "sampler": 0,
+      "source": 12
+    },
+    {
+      "sampler": 0,
+      "source": 13
+    },
+    {
+      "sampler": 0,
+      "source": 14
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Brick10_dec39.png"
+    },
+    {
+      "uri": "textures/Brick_10_Normals_dec41.png"
+    },
+    {
+      "uri": "textures/metallic_map__1__dec40.png"
+    },
+    {
+      "uri": "textures/ROUGHTESTNORM_dec11.png"
+    },
+    {
+      "uri": "textures/ROUGHTTEST_dec10.png"
+    },
+    {
+      "uri": "textures/Wooden_Boards_3_dec47.png"
+    },
+    {
+      "uri": "textures/Wooden_Boards_3_Normals_dec48.png"
+    },
+    {
+      "uri": "textures/Wooden_Boards_3_dec47.png"
+    },
+    {
+      "uri": "textures/starpaper_dec45.png"
+    },
+    {
+      "uri": "textures/ad8a20bc-8d95-41ad-9197-43d2f6cb16df_1_dec46.png"
+    },
+    {
+      "uri": "textures/starpaper_dec45.png"
+    },
+    {
+      "uri": "textures/ad8a20bc-8d95-41ad-9197-43d2f6cb16df_1_dec46.png"
+    },
+    {
+      "uri": "textures/Carpet_1_bump_dec27.png"
+    },
+    {
+      "uri": "textures/ROUGHTESTNORM_dec11.png"
+    },
+    {
+      "uri": "textures/ROUGHTTEST_dec10.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

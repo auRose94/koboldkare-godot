@@ -1,0 +1,1300 @@
+[gd_scene load_steps=1 format=3]
+
+[node name="errorscene" type="Node3D"]
+
+[node name="Main_Camera" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 10)
+
+[node name="Directional_Light" type="Node3D" parent="."]
+transform = Transform3D(0.866025209, -0.383022428, 0.321393996, 0.470108211, 0.404832184, -0.784289062, 0.170289636, 0.830304086, 0.530656874, 0, 3, 0)
+
+[node name="GameManager" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Canvas_-_MasterCanvas" type="Node3D" parent="GameManager"]
+transform = Transform3D(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="View_-_MasterView" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_MainMenu" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background1" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background2" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background3" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="KoboldKareLogo" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="LOADING" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1.80000007, 0, 0, 0, 1.80000007, 0, 0, 0, 1.80000007, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Resume" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Resume"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Resume"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Play" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Save_Load" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Save_Load"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Save_Load"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Multiplayer" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Multiplayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Multiplayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Options" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Options"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Options"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Mods" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ErrorPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Mods/ErrorPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Credits" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Quit" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Quit"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/Panel/Button_-_Quit"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="VersionNumberPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="VersionNumber" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MainMenu/VersionNumberPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_MultiplayerTab" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ServerBrowserChunk" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="LeftPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Button_-_Back"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Buttons" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Quick_Play" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Quick_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Quick_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Custom_Game" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Custom_Game"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Custom_Game"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Join_Private_Game" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Join_Private_Game"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Join_Private_Game"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Create_from_Save" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Create_from_Save"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Panel/Buttons/Button_-_Create_from_Save"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/LeftPanel/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="RightPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HeaderLabel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header2" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Name" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Header2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Info" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/Header2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="DropDownPrefab" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Dropdown" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="OtherLabel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Arrow" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Template" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Item" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Item_Background" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Item_Checkmark" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Item_Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Viewport/Content/Item"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Scrollbar"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MultiplayerTab/ServerBrowserChunk/RightPanel/DropDownPrefab/Dropdown/Template/Scrollbar/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Modding" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SpecialButtons__1_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Save_Mod_Configuration" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons__1_"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons__1_/Button_-_Save_Mod_Configuration"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons__1_/Button_-_Save_Mod_Configuration"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SpecialButtons" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Enable_mods" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons/Button_-_Enable_mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons/Button_-_Enable_mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Disable_mods" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons/Button_-_Disable_mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport/Content/SpecialButtons/Button_-_Disable_mods"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="No_mods_found" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HeaderPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/HeaderPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/HeaderPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/HeaderPanel/Button_-_Back"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ModdingPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/HeaderPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HeaderLabel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Modding/HeaderPanel/ModdingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Options" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HeaderPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Title" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Header/HeaderPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Header/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Header/Button_-_Back"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Body" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ButtonPanelBG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ButtonPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Gameplay" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Controls" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Controls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Controls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Audio" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Audio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Audio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Graphics" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Graphics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Graphics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Analytics" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Multiplayer" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Multiplayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/ButtonPanel/Button_-_Multiplayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Save_Changes" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Save_Changes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Save_Changes"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Gameplay" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Viewport/Content/Button"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Gameplay/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Controls" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Controls/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Audio" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Viewport/Content/Button"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Audio/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Graphics" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Viewport/Content/Button"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Graphics/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Analytics" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="DataPrivacyButton" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Viewport/Content/DataPrivacyButton"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Viewport/Content/DataPrivacyButton"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Analytics/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Multiplayer" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Viewport/Content/Button"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Options/Body/Panel/View_-_Multiplayer/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_Credits" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background1" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background2" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background3" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Credits" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BackGround" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MajorContributors" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Role" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/MajorContributors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Name" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/MajorContributors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Drawings__1_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/MajorContributors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Attributions" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="AssetName" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Attributions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="User" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Attributions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="AssetName__1_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Attributions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="User__1_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Attributions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Special_Thanks" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersOne" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersTwo" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersThree" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersFour" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersFive" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UsersSix" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UserSeven" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="UserEight" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Special_Thanks"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Technology" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="AssetName" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="User" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image__1_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image__2_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits/Technology/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Thanks!" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Ignore" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_Credits/Button_-_Back"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_SavePanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SavePanelBg" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SavePanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="NoSaves" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Scroll_View/NoSaves"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SaveImage" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Checkbox" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Header/SaveImage"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="FailCross" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Header/SaveImage"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BackButton" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_NewSave" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Button_-_NewSave"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_SavePanel/SavePanel/Button_-_NewSave"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_MapSelect" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Header" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Header/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Header/Button_-_Back"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SelectMapLabel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Header"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Multiplayer" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Header/SelectMapLabel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Body" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="RightPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="TopPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/TopPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MapTitle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/TopPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MapDescription" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/TopPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BottomPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MultiplayerHeader" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Multiplayer" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerHeader"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="MultiplayerBody" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="TextInputPrefab" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="TextInput" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Placeholder" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput/Text_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/TextInputPrefab/TextInput/Text_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SliderPrefab" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Slider" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Min" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Max" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Fill_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Fill" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Fill_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle_Slide_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area/Handle"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Amount" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/SliderPrefab/Slider/Handle_Slide_Area/Handle/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Toggle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Toggle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle/Toggle"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Checkmark" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/RightPanel/BottomPanel/MultiplayerBody/Toggle/Toggle/Background"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Play" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body"]
+transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Button_-_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/Button_-_Play"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ModLoadingPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/ModLoadingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_MapSelect/Body/ModLoadingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_EquipmentPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.240170076)
+
+[node name="LeftPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PaperdollDisplay" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="StatusEffects" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Panel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="EquipSlots" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HatSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Hat" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/HatSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="NecklaceSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Necklace" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/NecklaceSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ChestSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Chest" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/ChestSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="CrotchSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Crotch" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlots/CrotchSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Kobold" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="EquipSlotsR" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ButtSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Butt" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/ButtSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="HandsSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Hands" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/HandsSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="TailSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Tail" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/TailSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="FeetSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Feet" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/PaperdollDisplay/Panel/EquipSlotsR/FeetSlot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="InventoryScroll" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Horizontal" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Horizontal"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Horizontal/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/LeftPanel/InventoryScroll/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="RightPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="DescriptionPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Title" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Description" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Statblock" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel/Statblock"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="CrotchSlot" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/RightPanel/DescriptionPanel/Statblock/Image"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_EquipmentPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_ChatPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="LeftPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="TopPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ChatLabel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/TopPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Button_-_Back" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/TopPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Label" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/TopPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Icon" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/TopPanel/Button_-_Back"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scroll_View" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View/Viewport/Content"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Scroll_View/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BottomPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="PlayerName" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="InputField" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/BottomPanel/InputField"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Placeholder" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/BottomPanel/InputField/Text_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/BottomPanel/InputField/Text_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Autocomplete_Container" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Autocomplete" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Viewport" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Content" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Viewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Scrollbar_Vertical" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Sliding_Area" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Scrollbar_Vertical"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Handle" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container/Autocomplete/Scrollbar_Vertical/Sliding_Area"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Autocomplete_Template" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_ChatPanel/LeftPanel/Autocomplete_Container"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="View_-_LoadingPanel" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="BG" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_LoadingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="LoadingText" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_LoadingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="LoadingKobold" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/View_-_MasterView/View_-_LoadingPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ModdingStatus" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas"]
+transform = Transform3D(1.6848675, 0, 0, 0, 1.6848675, 0, 0, 0, 1.6848675, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/ModdingStatus"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Image" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/ModdingStatus"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="RebindOverlay" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="RebindPrompt" type="Node3D" parent="GameManager/Canvas_-_MasterCanvas/RebindOverlay"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SteamWorkshopCanvas" type="Node3D" parent="GameManager"]
+transform = Transform3D(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+
+[node name="BottomPanel" type="Node3D" parent="GameManager/SteamWorkshopCanvas"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ProgressBarParent" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Background" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ProgressBar" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="ProgressBarOutline" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="Text__TMP_" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="SteamIcon" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[node name="NoSteam" type="Node3D" parent="GameManager/SteamWorkshopCanvas/BottomPanel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+

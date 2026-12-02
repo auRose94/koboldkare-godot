@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://brv20cegm1nc6"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/fluid_stream.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/9e8eef2797af24fce48e2ae10142492cae51fb1e.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/5025e99e4870eac7341cae683a37b99635e83a20.png" id="3_tex"]
+
+[resource]
+resource_name = "FluidStream"
+shader = ExtResource("1_shader")
+shader_parameter/_FluidColor = Vector4(0.3915091, 0.6161468, 1.0, 1.0)
+shader_parameter/_Bias = 0.0
+shader_parameter/_Scale = 3.0
+shader_parameter/_Power = 8.0
+shader_parameter/_Length = 0.73
+shader_parameter/_StartClip = 0.0
+shader_parameter/_EndClip = 1.0
+shader_parameter/_TextureSample0 = ExtResource("2_tex")
+shader_parameter/_Matcap = ExtResource("3_tex")

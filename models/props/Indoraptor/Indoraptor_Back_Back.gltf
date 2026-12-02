@@ -1,0 +1,201 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Indoraptor/Raptors_FBX/Back",
+      "sourceObjectInstanceId": 171798,
+      "sourceMeshInstanceId": -11898,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1337,
+      "sourceBoundsCenter": {
+        "x": -5.305519e-05,
+        "y": -0.02468109,
+        "z": -0.37254
+      },
+      "sourceBoundsSize": {
+        "x": 0.1198996,
+        "y": 0.5568564,
+        "z": 0.7914488
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Back-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "IndoBack",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "roughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1337,
+      "type": "VEC3",
+      "min": [
+        -0.04892526,
+        1.011883,
+        0.05118361
+      ],
+      "max": [
+        0.04892525,
+        1.464384,
+        0.7168192
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1337,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1337,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1337,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1337,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 4476,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 16044,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16044,
+      "byteLength": 16044,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32088,
+      "byteLength": 10696,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 42784,
+      "byteLength": 10696,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 53480,
+      "byteLength": 21392,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74872,
+      "byteLength": 8952,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Indoraptor_Back_Back.bin",
+      "byteLength": 83824
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/C_Back_dec1.png"
+    },
+    {
+      "uri": "textures/N_Back_dec3.png"
+    },
+    {
+      "uri": "textures/R_Back_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

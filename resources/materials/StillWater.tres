@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cfai2hwqijquk"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/water_sample.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/bump.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/white.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="5_tex"]
+
+[resource]
+resource_name = "StillWater"
+shader = ExtResource("1_shader")
+shader_parameter/_WaterNormal = ExtResource("2_tex")
+shader_parameter/_NormalScale = 0.34
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_WaterDepth = 1.0
+shader_parameter/_WaterFalloff = -2.24
+shader_parameter/_WaterSpecular = 0.05
+shader_parameter/_WaterSmoothness = 0.9
+shader_parameter/_Distortion = 0.2
+shader_parameter/_Foam = ExtResource("3_tex")
+shader_parameter/_FoamDepth = 0.89
+shader_parameter/_FoamFalloff = -10.17
+shader_parameter/_FoamSpecular = 0.0
+shader_parameter/_FoamSmoothness = 0.0
+shader_parameter/_WaterSpeed = Vector4(1.2, 1.3, 0.0, 0.0)
+shader_parameter/_FoamSpeed = Vector4(0.25, 0.25, 0.0, 0.0)
+shader_parameter/_WaterSpeedAlso = Vector4(1.0, -0.5, 0.0, 0.0)
+shader_parameter/_WaterNormal_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_Foam_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/depth_texture = ExtResource("4_tex")
+shader_parameter/screen_texture = ExtResource("5_tex")

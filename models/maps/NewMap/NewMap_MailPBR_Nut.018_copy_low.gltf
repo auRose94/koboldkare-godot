@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/MailBoxes/CasinoMailBox/MailATMPBR/MailPBR",
+      "sourceObjectInstanceId": 323356,
+      "sourceMeshInstanceId": -14070,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3596,
+      "sourceBoundsCenter": {
+        "x": 52.59352,
+        "y": 4.033129,
+        "z": 481.852
+      },
+      "sourceBoundsSize": {
+        "x": 2.000003,
+        "y": 1.962073,
+        "z": 2.000003
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "MailPBR-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "MailPBRMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC3",
+      "min": [
+        -0.01,
+        -0.01036537,
+        -0.01814645
+      ],
+      "max": [
+        0.01,
+        0.009634626,
+        0.0001087955
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 0,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 43152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43152,
+      "byteLength": 43152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 86304,
+      "byteLength": 28768,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115072,
+      "byteLength": 57536,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 172608,
+      "byteLength": 0,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "NewMap_MailPBR_Nut.018_copy_low.bin",
+      "byteLength": 172608
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/MailPBR_Base_Normal_dec367.png"
+    },
+    {
+      "uri": "textures/MailPBR_Base_MetallicSmoothness_dec365.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

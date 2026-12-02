@@ -1,0 +1,191 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "scarf",
+      "sourceObjectInstanceId": 123910,
+      "sourceMeshInstanceId": -11028,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 729,
+      "sourceBoundsCenter": {
+        "x": 0.004144762,
+        "y": -0.4743681,
+        "z": -0.5356454
+      },
+      "sourceBoundsSize": {
+        "x": 0.2434931,
+        "y": 1.415322,
+        "z": 0.3795059
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "scarf-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Cosmetics",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 729,
+      "type": "VEC3",
+      "min": [
+        -1.692626e+36,
+        0,
+        -2.229902e+35
+      ],
+      "max": [
+        8.465787e+22,
+        2048,
+        1.543893e+36
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 729,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 729,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 729,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 729,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 3648,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 8748,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8748,
+      "byteLength": 8748,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17496,
+      "byteLength": 5832,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23328,
+      "byteLength": 5832,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29160,
+      "byteLength": 11664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 40824,
+      "byteLength": 7296,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "scarf_scarf_scarf.bin",
+      "byteLength": 48120
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Cosmetics_Base_color_dec1.png"
+    },
+    {
+      "uri": "textures/Cosmetics_Normal_OpenGL_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

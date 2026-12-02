@@ -1,0 +1,26 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 1
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:MachineLid")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, -0.707107, 0.00036407, -0.00036407, 0.707107, 0.0833333, 1, 0, -0, 0, 1, 0.166667, 1, 0, -0, 0, 1, 0.25, 1, 0, -0, 0, 1, 0.333333, 1, 0, -0, 0, 1, 0.416667, 1, 0, -0, 0, 1, 0.5, 1, 0, -0, 0, 1, 0.583333, 1, 0, -0, 0, 1, 0.666667, 1, 0, -0, 0, 1, 0.75, 1, 0, -0, 0, 1, 0.833333, 1, 0, -0, 0, 1, 0.916667, 1, 0, -0, 0, 1, 1, 1, -0.707107, 0.00036407, -0.00036407, 0.707107)
+tracks/1/type = "position_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D:MachineLid")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 1.55698, 3.64068, 0.160652, 0.0833333, 1, 1.53, 3.68, 0.16, 0.166667, 1, 1.6, 3.62, 0.16, 0.25, 1, 1.53, 3.68, 0.16, 0.333333, 1, 1.53, 3.68, 0.16, 0.416667, 1, 1.6, 3.62, 0.16, 0.5, 1, 1.53, 3.68, 0.16, 0.583333, 1, 1.6, 3.62, 0.16, 0.666667, 1, 1.53, 3.68, 0.16, 0.75, 1, 1.6, 3.62, 0.16, 0.833333, 1, 1.53, 3.68, 0.16, 0.916667, 1, 1.6, 3.62, 0.16, 1, 1, 0, 0, -0)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton3D:MachineGrinder")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0.707107, -0, 0, 0.707107, 1, 1, 0.707107, 1.73191e-16, 1.73191e-16, 0.707107)

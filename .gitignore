@@ -1,0 +1,22 @@
+captures/
+references/
+audit.log
+state.json
+agent_config.json
+capture_autoload.gd
+*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.godot/
+# Native extension binaries are built, not committed (see KodotKareExtension/README.md)
+addons/kodotkare_native/bin/
+
+# Mod exports: track text (scenes, imports, credits), ignore binaries
+mods/**/models/**/*.glb
+mods/**/*.png
+mods/**/export.log
+mods/**/*.bin
+mods/**/audio/
+textures/

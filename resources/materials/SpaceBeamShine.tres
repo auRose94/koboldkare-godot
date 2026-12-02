@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://2pa6q2o24ekf"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/space_beam.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/dc89d5fcee7e98f2ebf60181036febdf9b607dc7.png" id="2_tex"]
+
+[resource]
+resource_name = "SpaceBeamShine"
+shader = ExtResource("1_shader")
+shader_parameter/_TextureSample0 = ExtResource("2_tex")
+shader_parameter/_BeamColor = Vector4(0.49056602, 0.4461578, 0.15503736, 1.0)
+shader_parameter/_FlashColor = Vector4(2.0, 1.9058824, 1.2941177, 1.0)
+shader_parameter/_Visibility = 1.0

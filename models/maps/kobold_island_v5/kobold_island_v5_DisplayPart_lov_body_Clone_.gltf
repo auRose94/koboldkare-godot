@@ -1,0 +1,420 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "1AllMyMain/1GamePrefabs/KoboldShops (1)/Purchasable (22)/Display/DisplayPart",
+      "sourceObjectInstanceId": -42208,
+      "sourceMeshInstanceId": 210614,
+      "sourceMeshName": "lov_body(Clone)",
+      "sourceMeshVertexCount": 70714,
+      "sourceBoundsCenter": {
+        "x": 17.52642,
+        "y": -1.505945,
+        "z": 68.33137
+      },
+      "sourceBoundsSize": {
+        "x": 1.127117,
+        "y": 2.189826,
+        "z": 1.857782
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "lov_body(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 9,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 10,
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "LovBody(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "LovHead(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "LovEyes(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 4
+        },
+        "normalTexture": {
+          "index": 5
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "LovEyesS(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 6
+        },
+        "normalTexture": {
+          "index": 7
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "LovHair(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 8
+        },
+        "normalTexture": {
+          "index": 9
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC3",
+      "min": [
+        -0.9081056,
+        -0.4776056,
+        -2.127155
+      ],
+      "max": [
+        0.9081056,
+        0.5110601,
+        -0.01865671
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 70714,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 234612,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 65730,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 2880,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 2880,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 18990,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 848568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 848568,
+      "byteLength": 848568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1697136,
+      "byteLength": 565712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2262848,
+      "byteLength": 565712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2828560,
+      "byteLength": 565712,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3394272,
+      "byteLength": 1131424,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4525696,
+      "byteLength": 938448,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5464144,
+      "byteLength": 262920,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5727064,
+      "byteLength": 11520,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5738584,
+      "byteLength": 11520,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5750104,
+      "byteLength": 75960,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kobold_island_v5_DisplayPart_lov_body_Clone_.bin",
+      "byteLength": 5826064
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    },
+    {
+      "sampler": 0,
+      "source": 7
+    },
+    {
+      "sampler": 0,
+      "source": 8
+    },
+    {
+      "sampler": 0,
+      "source": 9
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/lov_body_BaseColor_dec225.png"
+    },
+    {
+      "uri": "textures/lov_body_Normal_dec227.png"
+    },
+    {
+      "uri": "textures/lov_head_BaseColor_dec228.png"
+    },
+    {
+      "uri": "textures/lov_head_Normal_dec230.png"
+    },
+    {
+      "uri": "textures/lov_eyes_BaseColor_dec231.png"
+    },
+    {
+      "uri": "textures/lov_eyes_Normal_dec232.png"
+    },
+    {
+      "uri": "textures/lov_eyes_BaseColor_dec231.png"
+    },
+    {
+      "uri": "textures/lov_eyes_Normal_dec232.png"
+    },
+    {
+      "uri": "textures/lov_hair_BaseColor_dec315.png"
+    },
+    {
+      "uri": "textures/lov_hair_Normal_dec317.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Expie/Expie/tail",
+      "sourceObjectInstanceId": 125160,
+      "sourceMeshInstanceId": -11804,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2187,
+      "sourceBoundsCenter": {
+        "x": 2.082956e-10,
+        "y": 1.00954,
+        "z": -0.550497
+      },
+      "sourceBoundsSize": {
+        "x": 0.4786302,
+        "y": 0.9071898,
+        "z": 1.284261
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tail-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC3",
+      "min": [
+        -0.239315,
+        0.0244687,
+        -1.264622
+      ],
+      "max": [
+        0.239315,
+        1.143238,
+        -0.8017156
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2187,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 6078,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 26244,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26244,
+      "byteLength": 26244,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 52488,
+      "byteLength": 17496,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 69984,
+      "byteLength": 17496,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 87480,
+      "byteLength": 17496,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 104976,
+      "byteLength": 34992,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 139968,
+      "byteLength": 12156,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Expie_tail_tail_Clone_.bin",
+      "byteLength": 152124
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Body_Base_color_dec1.png"
+    },
+    {
+      "uri": "textures/Body_Normal_OpenGL_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

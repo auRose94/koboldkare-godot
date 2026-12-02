@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b31rbdr2rvvtm"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/fog_scroller.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/a7ed86e14a10d7bb83e3ec63a46bd49569a7c1d3.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/289bacdb284e52d4431f5e8543efff844ad2bcab.png" id="3_tex"]
+
+[resource]
+resource_name = "Fog"
+shader = ExtResource("1_shader")
+shader_parameter/_Mask = ExtResource("2_tex")
+shader_parameter/_FogTexture = ExtResource("3_tex")
+shader_parameter/_UVScroll = Vector4(0.0, -0.1, 0.0, 0.0)
+shader_parameter/_Intensity = 4.0
+shader_parameter/_Mask_ST = Vector4(1.0, 1.0, 0.0, 0.0)

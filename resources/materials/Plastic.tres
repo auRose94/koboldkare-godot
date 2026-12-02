@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://23e17l8h88hr"]
+
+[resource]
+resource_name = "Plastic"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.15
+metadata/extras = {
+"unityMaterial": "Plastic",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

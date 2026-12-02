@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b1htbfoufu823"]
+
+[ext_resource type="Texture2D" uid="uid://crmap81adp70e" path="res://textures/1ccbec769072b17bf74beb76d6f7b438eb18d742.png" id="1_hivcg"]
+[ext_resource type="Texture2D" uid="uid://bk4b7h8r5n6bl" path="res://textures/f41cd822f3a0144c5bc8b47ff682d0a2cb8dab3f.png" id="2_g10ju"]
+[ext_resource type="Texture2D" uid="uid://cmllu3euiuf06" path="res://textures/bc90ad2a062cbff9c9d4ebfce478a5b93bbb76dc.png" id="3_cphxy"]
+
+[resource]
+resource_name = "GrinderTwo"
+cull_mode = 2
+albedo_texture = ExtResource("1_hivcg")
+metallic = 1.0
+metallic_texture = ExtResource("2_g10ju")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_g10ju")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_cphxy")
+metadata/extras = {
+"unityMaterial": "GrinderTwo",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

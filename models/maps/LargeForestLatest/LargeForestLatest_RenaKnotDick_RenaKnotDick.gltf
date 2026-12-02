@@ -1,0 +1,397 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Stuffs/Kobold/KoboldModel/Armature/Hips/DickAttachPoint/RenaKnotLowContrastDarker(Clone)/RenaKnot/RenaKnotDick",
+      "sourceObjectInstanceId": -73502,
+      "sourceMeshInstanceId": 257388,
+      "sourceMeshName": "RenaKnotDick",
+      "sourceMeshVertexCount": 2614,
+      "sourceBoundsCenter": {
+        "x": 180.0333,
+        "y": 59.653,
+        "z": 170.0045
+      },
+      "sourceBoundsSize": {
+        "x": 0.2107919,
+        "y": 0.4060887,
+        "z": 0.6729613
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        1,
+        -2.384185e-07,
+        -1.638719e-17,
+        0,
+        -1.638717e-17,
+        6.123234e-17,
+        -0.9999999,
+        0,
+        2.384185e-07,
+        0.9999999,
+        6.123233e-17,
+        0,
+        -9.498936e-22,
+        6.123234e-17,
+        -1,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Dick Base",
+      "matrix": [
+        -1,
+        8.633829e-07,
+        -1.679772e-07,
+        0,
+        2.376291e-07,
+        0.08131754,
+        -0.9966888,
+        0,
+        -8.468642e-07,
+        -0.9966884,
+        -0.08131751,
+        0,
+        2.919702e-08,
+        -0.1173541,
+        -0.1222162,
+        1
+      ]
+    },
+    {
+      "name": "Balls",
+      "matrix": [
+        1,
+        -3.872468e-13,
+        2.384266e-07,
+        0,
+        2.162981e-08,
+        -0.9958764,
+        -0.09072057,
+        0,
+        2.374474e-07,
+        0.09072211,
+        -0.9958932,
+        0,
+        1.489368e-08,
+        -0.1685796,
+        -0.06246866,
+        1
+      ],
+      "children": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Ball.L",
+      "matrix": [
+        0.9984383,
+        0.03573841,
+        -0.04293638,
+        0,
+        -0.03951717,
+        0.9950982,
+        -0.09064827,
+        0,
+        0.03948761,
+        0.09220656,
+        0.9949567,
+        0,
+        -0.03935583,
+        0.08542037,
+        0.002136068,
+        1
+      ]
+    },
+    {
+      "name": "Ball.R",
+      "matrix": [
+        0.9984383,
+        -0.03573841,
+        0.04293638,
+        0,
+        0.03951717,
+        0.9950982,
+        -0.09064827,
+        0,
+        -0.03948761,
+        0.09220656,
+        0.9949567,
+        0,
+        0.03935583,
+        0.08542037,
+        0.002136068,
+        1
+      ]
+    },
+    {
+      "name": "RenaKnotDick",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "RenaKnotDick",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "RenaKnotDickDarker (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "RenaKnotSheathLowContrastTwisted (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2614,
+      "type": "VEC3",
+      "min": [
+        -0.07845592,
+        -0.5823672,
+        -0.9479846
+      ],
+      "max": [
+        0.07845592,
+        0.03803747,
+        -0.6560557
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2614,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2614,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2614,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2614,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2614,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 8250,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 4416,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 5,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 31368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31368,
+      "byteLength": 31368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 62736,
+      "byteLength": 20912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 83648,
+      "byteLength": 41824,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 125472,
+      "byteLength": 20912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 146384,
+      "byteLength": 41824,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 188208,
+      "byteLength": 16500,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 204708,
+      "byteLength": 8832,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 213540,
+      "byteLength": 320,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_RenaKnotDick_RenaKnotDick.bin",
+      "byteLength": 213860
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/RenaKnotDiffuseDarker_dec250.png"
+    },
+    {
+      "uri": "textures/RenaKnotNormal_dec252.png"
+    },
+    {
+      "uri": "textures/RenaKnotDiffuseLowContrast_dec253.png"
+    },
+    {
+      "uri": "textures/RenaKnotNormal_dec252.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "RenaKnotDick_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

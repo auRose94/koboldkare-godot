@@ -1,0 +1,246 @@
+[gd_scene format=3 load_steps=27]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Kobold.gd" id="2"]
+[sub_resource type="CapsuleShape3D" id="sh1"]
+radius = 0.053
+height = 0.200046
+[sub_resource type="CapsuleShape3D" id="sh2"]
+radius = 0.053
+height = 0.394397
+[sub_resource type="CapsuleShape3D" id="sh3"]
+radius = 0.0525
+height = 0.390584
+[sub_resource type="CapsuleShape3D" id="sh4"]
+radius = 0.07
+height = 0.51784
+[sub_resource type="CapsuleShape3D" id="sh5"]
+radius = 0.035
+height = 0.376002
+[sub_resource type="BoxShape3D" id="sh6"]
+size = Vector3(0.303739, 0.184147, 0.157876)
+[sub_resource type="CapsuleShape3D" id="sh7"]
+radius = 0.07
+height = 0.348684
+[sub_resource type="BoxShape3D" id="sh8"]
+size = Vector3(0.1928, 0.0964, 0.21)
+[sub_resource type="BoxShape3D" id="sh9"]
+size = Vector3(0.14, 0.105, 0.2)
+[sub_resource type="CapsuleShape3D" id="sh10"]
+radius = 0.07
+height = 0.51784
+[sub_resource type="CapsuleShape3D" id="sh11"]
+radius = 0.07
+height = 0.339088
+[sub_resource type="CapsuleShape3D" id="sh12"]
+radius = 0.07
+height = 0.348683
+[sub_resource type="BoxShape3D" id="sh13"]
+size = Vector3(0.318701, 0.204474, 0.157964)
+[sub_resource type="CapsuleShape3D" id="sh14"]
+radius = 0.0404687
+height = 0.386939
+[sub_resource type="CapsuleShape3D" id="sh15"]
+radius = 0.053
+height = 0.394397
+[sub_resource type="CapsuleShape3D" id="sh16"]
+radius = 0.0482
+height = 0.371134
+[sub_resource type="BoxShape3D" id="sh17"]
+size = Vector3(0.14, 0.105001, 0.2)
+[sub_resource type="CapsuleShape3D" id="sh18"]
+radius = 0.117
+height = 0.58165
+[sub_resource type="CapsuleShape3D" id="sh19"]
+radius = 0.0482
+height = 0.371133
+[sub_resource type="CapsuleShape3D" id="sh20"]
+radius = 0.079
+height = 0.285
+[sub_resource type="BoxShape3D" id="sh21"]
+size = Vector3(0.330259, 0.172443, 0.168934)
+[sub_resource type="BoxShape3D" id="sh22"]
+size = Vector3(0.1928, 0.0964001, 0.21)
+[sub_resource type="CapsuleShape3D" id="sh23"]
+radius = 0.0645312
+height = 0.383551
+[sub_resource type="CapsuleShape3D" id="sh24"]
+radius = 0.117
+height = 0.581649
+
+[node name="Kobold" type="Node3D"]
+
+[node name="neckRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, 1.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="neckRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="neckRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh1")
+[node name="ButtPath1" type="Node3D" parent="."]
+transform = Transform3D(0.9998, -0.0212, -0.0025, 0.0214, 0.9933, 0.1135, 0.0001, -0.1135, 0.9935, 0.0040, 0.0350, -0.0270)
+[node name="leftUpperArmRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="leftUpperArmRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="leftUpperArmRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh2")
+[node name="tail2RagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="tail2RagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="tail2RagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh3")
+[node name="DickAttachPoint" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 0.9966, -0.0828, 0.0000, 0.0828, 0.9966, 0.0000, -0.0440, -0.0563)
+[node name="MouthPath2" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.9752, 0.2213, 0.0000, -0.2213, 0.9752, 0.0001, 0.1951, -0.5058)
+[node name="MouthPenetrablePathStart" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.9774, 0.2115, 0.0000, -0.2115, 0.9774, 0.0000, 0.0170, -0.1210)
+[node name="rightLowerLegRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-1.0000, -0.0001, -0.0002, 0.0000, 0.9198, -0.3925, 0.0003, -0.3925, -0.9198, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="rightLowerLegRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="rightLowerLegRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh4")
+[node name="tailEndRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.9989, 0.0031, 0.0471, -0.0000, 0.9978, -0.0667, -0.0472, -0.0667, -0.9967, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="tailEndRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="tailEndRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh5")
+[node name="chestRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0022, 0.0000, 0.0022, 1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="chestRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="chestRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh6")
+[node name="rightLowerLegDigitigradeRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0002, 0.0002, 0.0000, 0.7035, -0.7106, -0.0003, 0.7107, 0.7035, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="rightLowerLegDigitigradeRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="rightLowerLegDigitigradeRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh7")
+[node name="VagPath1" type="Node3D" parent="."]
+transform = Transform3D(0.9998, -0.0212, -0.0025, 0.0214, 0.9933, 0.1135, 0.0001, -0.1135, 0.9935, 0.0000, -0.1301, -0.0194)
+[node name="rightHandRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0066, 0.9989, -0.0456, 0.0562, -0.0452, -0.9974, -0.9984, -0.0092, -0.0559, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="rightHandRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="rightHandRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh8")
+[node name="rightFootRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(0.9959, -0.0758, 0.0495, 0.0495, -0.0018, -0.9988, 0.0758, 0.9971, 0.0019, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="rightFootRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="rightFootRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh9")
+[node name="leftLowerLegRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-1.0000, 0.0001, 0.0003, 0.0000, 0.9198, -0.3925, -0.0003, -0.3925, -0.9198, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="leftLowerLegRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="leftLowerLegRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh10")
+[node name="ButtPenetrable" type="Node3D" parent="."]
+transform = Transform3D(0.9990, -0.0239, -0.0376, -0.0366, -0.9204, -0.3892, -0.0253, 0.3902, -0.9204, -0.0021, -0.0696, 0.0738)
+[node name="node" type="Node3D" parent="ButtPenetrable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "9e0550636f1faf54ea9fada34b07cd10"
+[node name="VagPath3" type="Node3D" parent="."]
+transform = Transform3D(0.9998, -0.0212, -0.0025, 0.0214, 0.9933, 0.1135, 0.0001, -0.1135, 0.9935, -0.0020, 0.4540, -0.8430)
+[node name="MouthPath" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0001, 0.0200, -0.0489)
+[node name="tail0RagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="tail0RagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="tail0RagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh11")
+[node name="leftLowerLegDigitigradeRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0002, -0.0002, -0.0000, 0.7035, -0.7107, 0.0003, 0.7106, 0.7036, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="leftLowerLegDigitigradeRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="leftLowerLegDigitigradeRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh12")
+[node name="spineRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(0.9998, -0.0214, -0.0001, 0.0214, 0.9998, 0.0000, 0.0001, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="spineRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="spineRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh13")
+[node name="tail3RagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0033, -0.0000, -0.0033, -1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="tail3RagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="tail3RagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh14")
+[node name="rightUpperArmRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, 1.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="rightUpperArmRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="rightUpperArmRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh15")
+[node name="rightLowerArmRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, 1.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="rightLowerArmRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="rightLowerArmRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh16")
+[node name="leftFootRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(0.9959, 0.0758, -0.0495, -0.0495, -0.0018, -0.9988, -0.0758, 0.9971, 0.0019, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="leftFootRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="leftFootRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh17")
+[node name="leftUpperLegRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="leftUpperLegRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="leftUpperLegRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh18")
+[node name="leftLowerArmRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="leftLowerArmRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="leftLowerArmRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh19")
+[node name="VagPath2" type="Node3D" parent="."]
+transform = Transform3D(0.9998, -0.0212, -0.0025, 0.0214, 0.9933, 0.1135, 0.0001, -0.1135, 0.9935, 0.0000, 0.0230, -0.1360)
+[node name="headRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-1.0000, -0.0000, -0.0000, -0.0000, 0.0000, -1.0000, 0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="headRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="headRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh20")
+[node name="MouthPenetrable" type="Node3D" parent="."]
+transform = Transform3D(0.9995, 0.0284, 0.0153, -0.0323, 0.8859, 0.4627, -0.0004, -0.4630, 0.8864, 0.0220, 0.6762, -0.0674)
+[node name="node" type="Node3D" parent="MouthPenetrable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "9e0550636f1faf54ea9fada34b07cd10"
+[node name="Ignore" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.0000, 0.0459, -0.0347)
+[node name="Breath" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, 0.0000, 0.0720, -0.1920)
+[node name="VagPenetrable" type="Node3D" parent="."]
+transform = Transform3D(0.9877, -0.0322, -0.1533, -0.0091, -0.9888, 0.1490, -0.1564, -0.1457, -0.9769, -0.0024, -0.0741, -0.0543)
+[node name="node" type="Node3D" parent="VagPenetrable"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "9e0550636f1faf54ea9fada34b07cd10"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7737240646915803206}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "9e0550636f1faf54ea9fada34b07cd10", "m_Name": {}, "m_EditorClassIdentifier": {}, "points": [{"{fileID": "3449703265763953718}"}, {"{fileID": "615628336786005644}"}, {"{fileID": "8632167451197018564}"}, {"{fileID": "1606155469873694204}"}], "listeners": [{"rid": 0}, {"rid": 1}, {"rid": 2}, {"rid": 5882124739971907585}], "actualHoleStartT": 0, "references": {"version": 2, "RefIds": [{"rid": 0, "type": {"class": "ClipListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0.231, "allowForAllTheWayThrough": 0, "endT": 1}}, {"rid": 1, "type": {"class": "PushPullExpandBlendshapeListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0, "offsetCorrectionBone": {"fileID": 7317939080208423621}, "targets": [{"skinnedMeshRenderer": {"fileID": 6506915555087688956}, "expandBlendshapeName": "VagExpand", "pullBlendshapeName": "VagPull", "pushBlendshapeName": "VagPush", "expandBlendshapeID": 41, "pullBlendshapeID": 42, "pushBlendshapeID": 43}], "baseGirthRadius": 0.005, "blendShapeGirthRadius": 0.055, "pullT": -0.03, "pushT": 0.03, "overdrive": 1}}, {"rid": 2, "type": {"class": "LengthwiseBoneDepthPenetrableListener", "ns": "PenetrationTech", "asm": "Naelstrof.PenetrationTech"}, "data": {"t": 0.633, "targetTransform": {"fileID": 5449752281887230005}, "girthScaleMultiplier": 4}}, {"rid": 5882124739971907585, "type": {"class": "KoboldPenetrableListener", "ns": "", "asm": "Assembly-CSharp"}, "data": {"t": 0, "targetKobold": {"fileID": 3498030196438502570}}}]}}
+[node name="hipRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(0.9995, 0.0325, -0.0006, -0.0325, 0.9990, -0.0291, -0.0004, 0.0291, 0.9996, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="hipRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="hipRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh21")
+[node name="leftHandRagdollBoxCollider" type="Node3D" parent="."]
+transform = Transform3D(0.0066, 0.9989, 0.0456, 0.0562, 0.0452, -0.9974, -0.9984, 0.0092, -0.0559, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="leftHandRagdollBoxCollider"]
+[node name="CollisionShape3D" parent="leftHandRagdollBoxCollider/BoxCollider"]
+ shape = SubResource("sh22")
+[node name="Kobold" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="Kobold" type="Node3D" parent="Kobold"]
+ script = ExtResource("2")
+[node name="tail1RagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, -0.0000, 1.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="tail1RagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="tail1RagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh23")
+[node name="rightUpperLegRagdollCapsuleCollider" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, 1.0000, 0.0000, 1.0000, -0.0000, -1.0000, 0.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="rightUpperLegRagdollCapsuleCollider"]
+[node name="CollisionShape3D" parent="rightUpperLegRagdollCapsuleCollider/CapsuleCollider"]
+ shape = SubResource("sh24")

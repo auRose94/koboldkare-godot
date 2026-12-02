@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "EquipmentSkinnedMesh"
+unity_guid = "bbf0211cb51a94a4cacc7882e34fb98e"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "bbf0211cb51a94a4cacc7882e34fb98e", "m_Name": "NippleBarbells", "m_EditorClassIdentifier": {}, "sprite": "d22bacff5e06cbf4ca30f3144fb67fb8", "hideInFirstPersonWhenWorn": 0, "canManuallyUnequip": 1, "slot": 3, "groundPrefab": {"gameObject": "b3cc9a25c97302d4eb8f89f2edd85aa2", "optionalDatabase": {"fileID": 0}}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 35594366247030784, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "localizedDescription": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 38135240696844291, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "prefabContainingSkinnedMeshRenderers": "4269f5ab0e73a144ba5005642644f9f9", "references": {"version": 2, "RefIds": []}}

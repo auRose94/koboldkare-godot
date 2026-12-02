@@ -1,0 +1,184 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "VibratingEgg/VibratingEgg",
+      "sourceObjectInstanceId": 308714,
+      "sourceMeshInstanceId": 308722,
+      "sourceMeshName": "VibratingEgg",
+      "sourceMeshVertexCount": 508,
+      "sourceBoundsCenter": {
+        "x": 0.00489392,
+        "y": 0.05788676,
+        "z": -0.001550541
+      },
+      "sourceBoundsSize": {
+        "x": 0.1389665,
+        "y": 0.1188885,
+        "z": 0.1643054
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "VibratingEgg-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "VibratingEgg",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dildos 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 508,
+      "type": "VEC3",
+      "min": [
+        -0.06948326,
+        -0.05944426,
+        -0.08215268
+      ],
+      "max": [
+        0.06948326,
+        0.05944426,
+        0.08215268
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 508,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 508,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 508,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2112,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 6096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6096,
+      "byteLength": 6096,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12192,
+      "byteLength": 4064,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16256,
+      "byteLength": 8128,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24384,
+      "byteLength": 4224,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "VibratingEgg_VibratingEgg_VibratingEgg.bin",
+      "byteLength": 28608
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Dildos_DildoMat_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/Dildos_DildoMat_MaskMap_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

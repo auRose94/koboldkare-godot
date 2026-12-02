@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 0.5
+
+[node name="Decal" type="Node3D"]
+
+[node name="Decal" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -5.9500)
+[node name="SphereCollider" type="StaticBody3D" parent="Decal"]
+[node name="CollisionShape3D" parent="Decal/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="Projector" type="Node3D" parent="Decal"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 0.4000)

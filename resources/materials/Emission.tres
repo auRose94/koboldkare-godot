@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ktrnuvt2jbft"]
+
+[resource]
+resource_name = "Emission"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.79968876, 0.52192634, 0.7800722, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Emission",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

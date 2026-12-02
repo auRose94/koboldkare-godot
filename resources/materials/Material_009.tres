@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://chpncmju46res"]
+
+[resource]
+resource_name = "Material_009"
+transparency = 2
+alpha_scissor_threshold = 0.499
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.17575954, 0.19084373, 0.4466603, 0.3)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Material.009",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

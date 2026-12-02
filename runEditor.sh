@@ -1,0 +1,1 @@
+godot --editor ./project.godot

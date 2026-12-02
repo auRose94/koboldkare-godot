@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="DiePrefab" type="Node3D"]
+
+[node name="DiePrefab" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="node" type="Node3D" parent="DiePrefab"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "62899f850307741f2a39c98a8b639597"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2324341566642796016}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "62899f850307741f2a39c98a8b639597", "m_Name": {}, "m_EditorClassIdentifier": {}, "m_Actions": "b80237a58ac8c22458251d7c9dcacf88", "m_NotificationBehavior": 2, "m_UIInputModule": {"fileID": 0}, "m_DeviceLostEvent": {"m_PersistentCalls": {"m_Calls": []}}, "m_DeviceRegainedEvent": {"m_PersistentCalls": {"m_Calls": []}}, "m_ControlsChangedEvent": {"m_PersistentCalls": {"m_Calls": []}}, "m_ActionEvents": [{"m_PersistentCalls": {}}]}
+[node name="node" type="Node3D" parent="DiePrefab"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "62899f850307741f2a39c98a8b639597"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2324341566642796016}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "f7cefe60a1e61d44f982b3a8c1d1d259", "m_Name": {}, "m_EditorClassIdentifier": {}, "screenOffset": {"x": 0.5, "y": 0.5}, "desiredDistanceFromPivot": 1}
+[node name="node" type="Node3D" parent="DiePrefab"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "62899f850307741f2a39c98a8b639597"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2324341566642796016}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "61768245414cfd24e8f0fec49f2db16a", "m_Name": {}, "m_EditorClassIdentifier": {}, "dieConfig": {"rid": 1602997839558606865}, "references": {"version": 2, "RefIds": [{"rid": 1602997839558606865, "type": {"class": "OrbitCameraBasicConfiguration", "ns": "", "asm": "com.naelstrof.orbitcam"}, "data": {"pivot": {"fileID": 7663342198273234778}, "cullingMask": {"serializedVersion": 2, "m_Bits": 3867115319}}}]}}

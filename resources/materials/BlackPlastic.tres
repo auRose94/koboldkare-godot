@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://byvgs0f0lr0an"]
+
+[resource]
+resource_name = "BlackPlastic"
+cull_mode = 2
+albedo_color = Color(0.39886674, 0.39886674, 0.39886674, 1)
+roughness = 0.337
+metadata/extras = {
+"unityMaterial": "BlackPlastic",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

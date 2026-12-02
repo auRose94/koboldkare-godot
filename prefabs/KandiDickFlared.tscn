@@ -1,0 +1,12 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="KandiDickFlared" type="Node3D"]
+
+[node name="JiggleStart" type="Node3D" parent="."]
+transform = Transform3D(-1.0000, -0.0000, 0.0000, -0.0000, 0.4619, -0.8870, -0.0000, -0.8870, -0.4619, 0.0000, -0.1038, -0.1183)
+[node name="JiggleMiddle" type="Node3D" parent="JiggleStart"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 0.2089, -0.9779, -0.0000, 0.9779, 0.2089, 0.0000, 0.1963, 0.0382)
+[node name="JiggleTip" type="Node3D" parent="JiggleStart/JiggleMiddle"]
+transform = Transform3D(1.0000, 0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0960, -0.2960)
+[node name="KandiDickFlared" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

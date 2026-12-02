@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "AudioPack"
+unity_guid = "2d6f9b7d146f27a4198eefc8b2871596"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2d6f9b7d146f27a4198eefc8b2871596", "m_Name": "GruffVoice", "m_EditorClassIdentifier": {}, "clips": ["0715ac2d73a7e9a48aae0c398483e03b", "28b7ab4af94f69e45bc9d07d0ea078ed", "c26bd8bf0255cd045b2a1fe7d4be04fe", "c39d6f35cc4a0934c96b2646b1e26d1b", "daddc3f1b0b1bf640aac591906718198", "a640e75692c8496448d6815386e7abf5"], "volume": 1, "group": "bc155dfdccec1be4780029a8bd542de5"}

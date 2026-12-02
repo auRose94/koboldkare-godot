@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://nokxjrq00avp"
+
+[deps]
+
+files=["res://resources/localization/InputTexturesTable.en.translation", "res://resources/localization/InputTexturesTable.ar.translation", "res://resources/localization/InputTexturesTable.bg.translation", "res://resources/localization/InputTexturesTable.cs.translation", "res://resources/localization/InputTexturesTable.da.translation", "res://resources/localization/InputTexturesTable.de.translation", "res://resources/localization/InputTexturesTable.el.translation", "res://resources/localization/InputTexturesTable.es.translation", "res://resources/localization/InputTexturesTable.fi.translation", "res://resources/localization/InputTexturesTable.fr.translation", "res://resources/localization/InputTexturesTable.hu.translation", "res://resources/localization/InputTexturesTable.it.translation", "res://resources/localization/InputTexturesTable.ja.translation", "res://resources/localization/InputTexturesTable.ko.translation", "res://resources/localization/InputTexturesTable.nl.translation", "res://resources/localization/InputTexturesTable.nb.translation", "res://resources/localization/InputTexturesTable.pl.translation", "res://resources/localization/InputTexturesTable.pt.translation", "res://resources/localization/InputTexturesTable.rm.translation", "res://resources/localization/InputTexturesTable.ro.translation", "res://resources/localization/InputTexturesTable.ru.translation", "res://resources/localization/InputTexturesTable.th.translation", "res://resources/localization/InputTexturesTable.uk.translation", "res://resources/localization/InputTexturesTable.vi.translation", "res://resources/localization/InputTexturesTable.zh_Hans.translation"]
+
+source_file="res://resources/localization/InputTexturesTable.csv"
+dest_files=["res://resources/localization/InputTexturesTable.en.translation", "res://resources/localization/InputTexturesTable.ar.translation", "res://resources/localization/InputTexturesTable.bg.translation", "res://resources/localization/InputTexturesTable.cs.translation", "res://resources/localization/InputTexturesTable.da.translation", "res://resources/localization/InputTexturesTable.de.translation", "res://resources/localization/InputTexturesTable.el.translation", "res://resources/localization/InputTexturesTable.es.translation", "res://resources/localization/InputTexturesTable.fi.translation", "res://resources/localization/InputTexturesTable.fr.translation", "res://resources/localization/InputTexturesTable.hu.translation", "res://resources/localization/InputTexturesTable.it.translation", "res://resources/localization/InputTexturesTable.ja.translation", "res://resources/localization/InputTexturesTable.ko.translation", "res://resources/localization/InputTexturesTable.nl.translation", "res://resources/localization/InputTexturesTable.nb.translation", "res://resources/localization/InputTexturesTable.pl.translation", "res://resources/localization/InputTexturesTable.pt.translation", "res://resources/localization/InputTexturesTable.rm.translation", "res://resources/localization/InputTexturesTable.ro.translation", "res://resources/localization/InputTexturesTable.ru.translation", "res://resources/localization/InputTexturesTable.th.translation", "res://resources/localization/InputTexturesTable.uk.translation", "res://resources/localization/InputTexturesTable.vi.translation", "res://resources/localization/InputTexturesTable.zh_Hans.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

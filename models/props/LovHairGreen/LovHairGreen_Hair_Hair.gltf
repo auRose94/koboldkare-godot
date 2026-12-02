@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "LovHairGreen/Lov_Hair/Hair",
+      "sourceObjectInstanceId": 208242,
+      "sourceMeshInstanceId": -10834,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 4484,
+      "sourceBoundsCenter": {
+        "x": 7.205836e-08,
+        "y": -0.1643267,
+        "z": -0.1661134
+      },
+      "sourceBoundsSize": {
+        "x": 0.9341847,
+        "y": 0.8331938,
+        "z": 0.5833326
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hair-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "LovHairGreen",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4484,
+      "type": "VEC3",
+      "min": [
+        -0.4209371,
+        -0.1516064,
+        -0.1781512
+      ],
+      "max": [
+        0.4213093,
+        0.3696953,
+        0.5514396
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4484,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4484,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4484,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 18990,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 53808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 53808,
+      "byteLength": 53808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 107616,
+      "byteLength": 35872,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 143488,
+      "byteLength": 71744,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 215232,
+      "byteLength": 37980,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LovHairGreen_Hair_Hair.bin",
+      "byteLength": 253212
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/lov_hair_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/lov_hair_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "WearableEquipment"
+unity_guid = "bd92f616eb846994e99a37d339d48784"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "bd92f616eb846994e99a37d339d48784", "m_Name": "ChestPiece", "m_EditorClassIdentifier": {}, "sprite": "88683833f4308384aac8e0dbf4adc88c", "hideInFirstPersonWhenWorn": 0, "canManuallyUnequip": 1, "slot": 8, "groundPrefab": {"gameObject": "605a8a9893df4824fa39c399fbc0ead0", "photonName": "ChestArm01"}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 35653807596163072, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "localizedDescription": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 38135240696844288, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "wearables": [{"wearablePrefab": "80547d0166858144ca36a0600008dea2", "attachPoint": 3, "stacks": 0, "stackOffset": Vector3(0, 0, 0)}], "references": {"version": 2, "RefIds": []}}

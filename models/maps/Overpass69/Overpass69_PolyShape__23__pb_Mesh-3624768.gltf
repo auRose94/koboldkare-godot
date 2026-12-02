@@ -1,0 +1,330 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Loverssuite/GameObject (27)/PolyShape (23)",
+      "sourceObjectInstanceId": 330640,
+      "sourceMeshInstanceId": 322964,
+      "sourceMeshName": "pb_Mesh-3624768",
+      "sourceMeshVertexCount": 937,
+      "sourceBoundsCenter": {
+        "x": -302.7867,
+        "y": 6.4755,
+        "z": 129.65
+      },
+      "sourceBoundsSize": {
+        "x": 30.02649,
+        "y": 3.849002,
+        "z": 37.3
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (23)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-3624768",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 7,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ad8a20bc-8d95-41ad-9197-43d2f6cb16df",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5660378,
+          0.5660378,
+          0.5660378,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "emissiveTexture": {
+          "index": 1
+        },
+        "emissiveFactor": [
+          1,
+          0,
+          0.5916629
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "accents",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1468623,
+          0.05629223,
+          0.216981,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 2
+        },
+        "metallicRoughnessTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    },
+    {
+      "name": "bricks",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 4
+        },
+        "normalTexture": {
+          "index": 5
+        },
+        "metallicRoughnessTexture": {
+          "index": 6
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 937,
+      "type": "VEC3",
+      "min": [
+        -2.600006,
+        -0.04900122,
+        -8.600003
+      ],
+      "max": [
+        27.42651,
+        3.8,
+        28.7
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 937,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 937,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 937,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 937,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1212,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 966,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 222,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 11244,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11244,
+      "byteLength": 11244,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22488,
+      "byteLength": 7496,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29984,
+      "byteLength": 7496,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37480,
+      "byteLength": 14992,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 52472,
+      "byteLength": 2424,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 54896,
+      "byteLength": 1932,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 56828,
+      "byteLength": 444,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__23__pb_Mesh-3624768.bin",
+      "byteLength": 57272
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    },
+    {
+      "sampler": 0,
+      "source": 4
+    },
+    {
+      "sampler": 0,
+      "source": 5
+    },
+    {
+      "sampler": 0,
+      "source": 6
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/starpaper_dec45.png"
+    },
+    {
+      "uri": "textures/ad8a20bc-8d95-41ad-9197-43d2f6cb16df_1_dec46.png"
+    },
+    {
+      "uri": "textures/ROUGHTESTNORM_dec11.png"
+    },
+    {
+      "uri": "textures/ROUGHTTEST_dec10.png"
+    },
+    {
+      "uri": "textures/Brick10_dec39.png"
+    },
+    {
+      "uri": "textures/Brick_10_Normals_dec41.png"
+    },
+    {
+      "uri": "textures/metallic_map__1__dec40.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dcnql13ulbnlq"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/d4f9076a1b66924b84767a84a9f41f7c453eef65.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/b891c2691ad6c0f38ac5952bd388b872528f3f46.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/97b7d9af45bdc549cfcd4b3c6a188e5e3824ebfa.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/6cc866829ce569f8616931c9ae1ba7b6d0bc0058.png" id="6_tex"]
+
+[resource]
+resource_name = "HexaDoorPBRMat"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 0.5
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

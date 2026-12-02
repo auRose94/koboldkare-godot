@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Carpet", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.06, "surfaceType": 0, "impactGroups": [{"impactType": 2, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0, "maxImpactMagnitude": 20, "impactSounds": ["06270b358cde4dc4b92c7dec95997d93", "b0c63eb9c5744d14fb4670f6c01bcc9d", "19ec4d75410f4cb43b36de730edfa7e9", "813852ae2def90944baecbe94596ca28", "4f52202567e5f5642848b4f7b4e4eb21"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["2fd9d85c73456ce44abf01332d5af513"]}

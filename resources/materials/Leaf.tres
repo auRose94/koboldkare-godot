@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://btxfet1lpo3cn"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/leafs_urp.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/8dc7cf669d0cf39a9956c61c8da966f3c55ee2a2.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/37331b5fc820171f600feea220469117a487123b.png" id="3_tex"]
+
+[resource]
+resource_name = "Leaf"
+shader = ExtResource("1_shader")
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_Cutoff = 0.5
+shader_parameter/_BumpMap = ExtResource("3_tex")
+shader_parameter/_BumpScale = 1.0
+shader_parameter/_Hue = 0.176
+shader_parameter/_Value = 1.0
+shader_parameter/_Saturation = 1.4
+shader_parameter/_ColorVariation = 0.1
+shader_parameter/_OcclusionStrength = 0.97
+shader_parameter/_Metallic = 0.0
+shader_parameter/_Glossiness = 0.0
+shader_parameter/_ColorShifting = 1.0
+shader_parameter/_GlobalWindInfluence = 1.0
+shader_parameter/_GlobalTurbulenceInfluence = 1.0
+shader_parameter/_WindModeLeaves = 0.0
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

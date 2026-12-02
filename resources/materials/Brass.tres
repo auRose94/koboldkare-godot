@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cxy2xc8o1kycc"]
+
+[resource]
+resource_name = "Brass"
+cull_mode = 2
+metallic = 1.0

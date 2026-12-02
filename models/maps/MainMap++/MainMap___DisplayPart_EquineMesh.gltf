@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CityRegion/Shops/Pawnshop/BasementPawnShop_Export/Purchasable (31)/Display/DisplayPart",
+      "sourceObjectInstanceId": -94680,
+      "sourceMeshInstanceId": 19670,
+      "sourceMeshName": "EquineMesh",
+      "sourceMeshVertexCount": 2527,
+      "sourceBoundsCenter": {
+        "x": -4.977474,
+        "y": -4.973888,
+        "z": 392.278
+      },
+      "sourceBoundsSize": {
+        "x": 1.006522,
+        "y": 0.4933785,
+        "z": 0.3864311
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "EquineMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "EquineDildo(Clone)",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2527,
+      "type": "VEC3",
+      "min": [
+        -0.07330128,
+        -0.4141549,
+        -0.9094214
+      ],
+      "max": [
+        0.07330127,
+        0.09723876,
+        -0.7006003
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2527,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2527,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2527,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2527,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 8364,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 30324,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30324,
+      "byteLength": 30324,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60648,
+      "byteLength": 20216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 80864,
+      "byteLength": 20216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 101080,
+      "byteLength": 40432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 141512,
+      "byteLength": 16728,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap___DisplayPart_EquineMesh.bin",
+      "byteLength": 158240
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/equine_dildo_EquineDick_Normal_dec258.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

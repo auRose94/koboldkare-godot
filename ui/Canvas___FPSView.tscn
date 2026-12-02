@@ -1,0 +1,1183 @@
+[gd_scene format=3 uid="uid://dypvp2wia28xv"]
+
+[ext_resource type="Texture2D" uid="uid://dxjf73u6gygtn" path="res://models/textures/ico_hand_grab.png" id="5_sx5ph"]
+[ext_resource type="Texture2D" uid="uid://bvupfewvn8tp6" path="res://models/textures/ico_star.png" id="6_svcch"]
+[ext_resource type="Texture2D" uid="uid://dsrig14qba4fd" path="res://models/textures/ico_lightning.png" id="16_sbfuy"]
+[ext_resource type="Texture2D" uid="uid://dgtsbodhyns46" path="res://models/textures/ico_bubbles.png" id="18_i6i7c"]
+[ext_resource type="Texture2D" uid="uid://v4sa7gningo5" path="res://ui/textures/Background.69fe8680a9.png" id="tex_1"]
+[ext_resource type="Texture2D" uid="uid://b2pkne2k81h0r" path="res://ui/textures/foreshortenedArrows.30b39f2ac4.png" id="tex_2"]
+[ext_resource type="Texture2D" uid="uid://dsnshsxvs8ov2" path="res://ui/textures/rotate.fef5ddaf02.png" id="tex_3"]
+[ext_resource type="Texture2D" uid="uid://b3yyxeya56mdl" path="res://ui/textures/pin.b476c138c5.png" id="tex_4"]
+[ext_resource type="Texture2D" uid="uid://4qrm3ls2qm8q" path="res://ui/textures/throw.da272793ed.png" id="tex_5"]
+[ext_resource type="Texture2D" uid="uid://tkhetbg3ftv4" path="res://ui/textures/ico_erection.0bda8f56cc.png" id="tex_6"]
+[ext_resource type="Texture2D" uid="uid://fsa20nyqdkdi" path="res://ui/textures/koboldslip.fa745bc702.png" id="tex_7"]
+[ext_resource type="Texture2D" uid="uid://jjcst73qwtxg" path="res://ui/textures/ico_unlock.1425846961.png" id="tex_8"]
+[ext_resource type="Texture2D" uid="uid://bepfys0x10nph" path="res://ui/textures/Vive_Hand_Left.09c6bc1a27.png" id="tex_9"]
+[ext_resource type="Texture2D" uid="uid://cdl5p0tkjftwh" path="res://ui/textures/ico_muscle.74e614b8af.png" id="tex_10"]
+[ext_resource type="Texture2D" uid="uid://u4tifuqqxri2" path="res://ui/textures/ico_firstperson.0ac9d796cd.png" id="tex_11"]
+[ext_resource type="Texture2D" uid="uid://tpotq5qy7qjl" path="res://ui/textures/ico_thirdperson.2b3e48fdbc.png" id="tex_12"]
+[ext_resource type="Texture2D" uid="uid://rmbmfrvjlv3r" path="res://ui/textures/ico_hulahoop.f2e53ffb12.png" id="tex_13"]
+[ext_resource type="Texture2D" uid="uid://duaw4n5t1m3m1" path="res://ui/textures/scribble_0.d07228b192.png" id="tex_14"]
+[ext_resource type="Texture2D" uid="uid://ciylghvweiy3e" path="res://ui/textures/ico_stomach.b5ea28933c.png" id="tex_15"]
+[ext_resource type="Texture2D" uid="uid://bcxl7coaem67m" path="res://ui/textures/scroll_1.ef62db66a2.png" id="tex_16"]
+[ext_resource type="Texture2D" uid="uid://tm2srokvvhhl" path="res://ui/textures/scroll_2.deb2377be4.png" id="tex_17"]
+[ext_resource type="Texture2D" uid="uid://xurhxwg1kltc" path="res://ui/textures/scroll_0.76a6545bae.png" id="tex_18"]
+
+[sub_resource type="SystemFont" id="SystemFont_bbgue"]
+subpixel_positioning = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_g13e2"]
+line_spacing = 1.0
+font = SubResource("SystemFont_bbgue")
+font_size = 24
+font_color = Color(1, 0.99215686, 0.46666667, 1)
+shadow_size = 2
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_i6i7c"]
+font_size = 22
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_bbgue"]
+font_size = 10
+
+[node name="Canvas___FPSView" type="Node" unique_id=1829716804]
+
+[node name="Canvas___FPSView" type="CanvasLayer" parent="." unique_id=301868422]
+
+[node name="Canvas___FPSView" type="Control" parent="Canvas___FPSView" unique_id=714580403]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Cursor" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView" unique_id=555315408]
+self_modulate = Color(1, 1, 1, 0.294)
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1.5
+offset_top = -1.5
+offset_right = 1.5
+offset_bottom = 1.5
+
+[node name="RightPanel" type="HBoxContainer" parent="Canvas___FPSView/Canvas___FPSView" unique_id=1981509738]
+custom_minimum_size = Vector2(450, 32)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -450.0
+offset_top = -90.0
+offset_bottom = -26.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset = Vector2(0, 60)
+alignment = 2
+
+[node name="PushPullPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=824352225]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(42, 42)
+propagate_maximum_size = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PushPullPanel" unique_id=884672609]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -28.0
+offset_bottom = -28.0
+texture = ExtResource("tex_2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PushPullPanel" unique_id=1915453178]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = 11.000023
+offset_bottom = 23.99997
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PushPullPanel" unique_id=488155940]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RotatePanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=436388315]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/RotatePanel" unique_id=601133997]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -28.0
+offset_bottom = -28.0
+texture = ExtResource("tex_3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/RotatePanel" unique_id=1813778101]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_top = 1.0
+offset_right = 12.000023
+offset_bottom = 24.99997
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/RotatePanel" unique_id=1445448106]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="PinPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=1527685165]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PinPanel" unique_id=1420276356]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -28.0
+offset_bottom = -28.0
+texture = ExtResource("tex_4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PinPanel" unique_id=258362884]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -14.0
+offset_top = 1.0
+offset_right = 10.000023
+offset_bottom = 24.99997
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/PinPanel" unique_id=1919362330]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="Activate" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=1246256467]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Activate" unique_id=784555333]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -28.0
+offset_bottom = -28.0
+texture = ExtResource("5_sx5ph")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Activate" unique_id=980561841]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -11.0
+offset_right = 13.000023
+offset_bottom = 23.99997
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Activate" unique_id=818838482]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="Throw" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=1303472315]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Throw" unique_id=1966478621]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -28.0
+offset_bottom = -28.0
+texture = ExtResource("tex_5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Throw" unique_id=298589571]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = 1.0
+offset_right = 11.000023
+offset_bottom = 24.99997
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/Throw" unique_id=1789142422]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="StarPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel" unique_id=1815205758]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 42)
+propagate_maximum_size = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 12
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/StarPanel" unique_id=1443181938]
+self_modulate = Color(1, 0.994, 0.467, 1)
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = -17.0
+offset_right = 36.0
+offset_bottom = 15.0
+grow_vertical = 2
+pivot_offset = Vector2(0, 12)
+texture = ExtResource("6_svcch")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/RightPanel/StarPanel" unique_id=1081063164]
+custom_minimum_size = Vector2(32, 18)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_right = 0.984
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_right = 0.02399826
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "0
+"
+label_settings = SubResource("LabelSettings_g13e2")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftPanel" type="HBoxContainer" parent="Canvas___FPSView/Canvas___FPSView" unique_id=1451442752]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -86.0
+offset_right = 604.0
+offset_bottom = -26.0
+grow_vertical = 0
+pivot_offset = Vector2(0, 60)
+
+[node name="MoneyPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=170084893]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(120, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MoneyPanel" unique_id=1978730885]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "$59900"
+label_settings = SubResource("LabelSettings_i6i7c")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="ErectionPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=1175706646]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/ErectionPanel" unique_id=917978550]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 8.0
+offset_right = -11.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RightImage" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/ErectionPanel" unique_id=408830485]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -23.0
+offset_right = 1.0
+offset_bottom = 24.0
+grow_horizontal = 0
+grow_vertical = 0
+pivot_offset = Vector2(24, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/ErectionPanel" unique_id=1023724038]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 24.0
+pivot_offset = Vector2(12, 0)
+
+[node name="LeftImage" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/ErectionPanel" unique_id=1022583566]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_right = 24.0
+offset_bottom = 24.0
+grow_vertical = 0
+
+[node name="Text__TMP___1_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/ErectionPanel" unique_id=2013820527]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_bottom = 24.0
+pivot_offset = Vector2(12, 0)
+
+[node name="RagdollPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=54229684]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/RagdollPanel" unique_id=1747666181]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 8.0
+offset_right = -11.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_7")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/RagdollPanel" unique_id=337829000]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/RagdollPanel" unique_id=2138695184]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -56.0
+offset_bottom = -32.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="UnPinPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=1369014612]
+visible = false
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/UnPinPanel" unique_id=1445606508]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -18.0
+offset_bottom = 10.0
+texture = ExtResource("tex_8")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/UnPinPanel" unique_id=717449973]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/UnPinPanel" unique_id=1029418666]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 16.0
+pivot_offset = Vector2(20, 0)
+
+[node name="GrabPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=1588849798]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/GrabPanel" unique_id=701432220]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 8.0
+offset_right = -11.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_9")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/GrabPanel" unique_id=23863071]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/GrabPanel" unique_id=385529358]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="MultiGrabPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=936202654]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="TapBackground" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel" unique_id=614545030]
+self_modulate = Color(0, 0, 0, 0.392)
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 10.0
+offset_top = -9.0
+offset_right = 30.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Tap_Text" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel/TapBackground" unique_id=1759113402]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 9.0
+offset_bottom = 8.0
+pivot_offset = Vector2(8, 0)
+text = "Tap"
+label_settings = SubResource("LabelSettings_bbgue")
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel" unique_id=22866535]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 8.0
+offset_right = -11.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_10")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel" unique_id=272462485]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel" unique_id=330093276]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_bottom = 49.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+text = "
+"
+
+[node name="SingleImage" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/MultiGrabPanel" unique_id=41043850]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+
+[node name="CameraPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=1586049819]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="SliderView" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel" unique_id=1103811017]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -15.0
+offset_top = 4.0
+offset_right = 15.0
+offset_bottom = -4.0
+
+[node name="Slider" type="Control" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel/SliderView" unique_id=228354490]
+anchors_preset = 0
+anchor_bottom = 1.0
+offset_right = 120.4
+pivot_offset = Vector2(0, -4)
+
+[node name="FirstPerson" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel/SliderView/Slider" unique_id=128021226]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -48.0
+offset_right = 36.0
+offset_bottom = -6.0
+grow_vertical = 0
+texture = ExtResource("tex_11")
+expand_mode = 1
+
+[node name="ThirdPerson" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel/SliderView/Slider" unique_id=1338491093]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -48.0
+offset_right = 36.0
+offset_bottom = -6.0
+grow_vertical = 0
+texture = ExtResource("tex_12")
+expand_mode = 1
+
+[node name="FreeCam" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel/SliderView/Slider" unique_id=1885081715]
+custom_minimum_size = Vector2(42, 42)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = -48.0
+offset_right = 36.0
+offset_bottom = -6.0
+grow_vertical = 0
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel" unique_id=997850594]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -15.0
+offset_top = 1.0
+offset_right = 9.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/CameraPanel" unique_id=1758512680]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 1.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 0
+pivot_offset = Vector2(20, 0)
+
+[node name="HipControlPanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel" unique_id=1091277499]
+self_modulate = Color(0, 0, 0, 0.392)
+custom_minimum_size = Vector2(64, 60)
+layout_mode = 2
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/HipControlPanel" unique_id=814545372]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 8.0
+offset_right = -11.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_13")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/HipControlPanel" unique_id=355603396]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/LeftPanel/HipControlPanel" unique_id=268334570]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 24.0
+pivot_offset = Vector2(20, 0)
+
+[node name="CenterPanel" type="Control" parent="Canvas___FPSView/Canvas___FPSView" unique_id=645419769]
+anchors_preset = 0
+anchor_left = 0.45
+anchor_top = 0.55
+anchor_right = 0.55
+anchor_bottom = 0.65
+offset_top = 28.8
+offset_bottom = 28.8
+pivot_offset = Vector2(51.2, 0)
+
+[node name="UsePanel" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/CenterPanel" unique_id=925479385]
+self_modulate = Color(0, 0, 0, 0.392)
+layout_mode = 0
+anchor_right = 1.0
+offset_bottom = 32.0
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/CenterPanel/UsePanel" unique_id=1764794387]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+
+[node name="Image_2" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/CenterPanel/UsePanel" unique_id=1429413213]
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_right = 12.0
+offset_bottom = 24.0
+pivot_offset = Vector2(12, 0)
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/CenterPanel/UsePanel" unique_id=345237408]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 24.0
+pivot_offset = Vector2(51.2, 0)
+
+[node name="Fadeout" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView" unique_id=1787869974]
+self_modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Speedometer" type="Label" parent="Canvas___FPSView/Canvas___FPSView" unique_id=125858407]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+offset_left = -502.0
+offset_top = 10.0
+offset_right = -522.0
+offset_bottom = 45.0
+pivot_offset = Vector2(1004, 0)
+text = "||||||]"
+
+[node name="Speedometer__1_" type="Label" parent="Canvas___FPSView/Canvas___FPSView" unique_id=2145259103]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+offset_left = -502.0
+offset_top = 48.0
+offset_right = -522.0
+offset_bottom = 83.0
+pivot_offset = Vector2(1004, 0)
+text = "||||||]"
+
+[node name="StatsPanel" type="Control" parent="Canvas___FPSView/Canvas___FPSView" unique_id=332333823]
+anchors_preset = 0
+offset_right = 134.9
+offset_bottom = 92.7
+
+[node name="Scribbles" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel" unique_id=1898180675]
+self_modulate = Color(0, 0, 0, 0.957)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("tex_14")
+expand_mode = 1
+
+[node name="Panel" type="Control" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel" unique_id=1445216185]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EnergyBar" type="Control" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel" unique_id=1867453472]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -82.7
+offset_bottom = -68.7
+grow_vertical = 0
+
+[node name="Image" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/EnergyBar" unique_id=1550717163]
+self_modulate = Color(0.264, 0.264, 0.264, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_right = 113.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Filled" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/EnergyBar" unique_id=861814124]
+self_modulate = Color(0.915, 0.789, 0.186, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_left = 18.0
+offset_right = 113.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Icon" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/EnergyBar" unique_id=258373614]
+self_modulate = Color(0.981, 0.818, 0.375, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_right = 24.0
+offset_bottom = 5.0
+pivot_offset = Vector2(0, 12)
+texture = ExtResource("16_sbfuy")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BellyBar" type="Control" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel" unique_id=732590579]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -61.699997
+offset_bottom = -47.699997
+grow_vertical = 0
+
+[node name="StomachSize" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/BellyBar" unique_id=839223031]
+self_modulate = Color(0.264, 0.264, 0.264, 1)
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 18.0
+offset_top = -7.0
+offset_right = 113.0
+offset_bottom = 7.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Image" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/BellyBar" unique_id=1263000872]
+self_modulate = Color(0.264, 0.264, 0.264, 1)
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 18.0
+offset_top = -7.0
+offset_right = 113.0
+offset_bottom = 7.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Icon" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/BellyBar" unique_id=621609909]
+self_modulate = Color(0.887, 0.498, 0.866, 1)
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -1.0
+offset_right = 21.0
+offset_bottom = 3.0
+grow_vertical = 2
+pivot_offset = Vector2(0, 12)
+texture = ExtResource("tex_15")
+expand_mode = 1
+
+[node name="MetabolizeBar" type="Control" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel" unique_id=1351168743]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.699997
+offset_bottom = -26.699997
+grow_vertical = 0
+
+[node name="StomachSize" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/MetabolizeBar" unique_id=994083242]
+self_modulate = Color(0.264, 0.264, 0.264, 1)
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 18.0
+offset_top = -7.0
+offset_right = 113.0
+offset_bottom = 7.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+
+[node name="Image" type="NinePatchRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/MetabolizeBar" unique_id=1911432133]
+self_modulate = Color(0.264, 0.264, 0.264, 1)
+layout_mode = 0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 18.0
+offset_top = -7.0
+offset_right = 113.0
+offset_bottom = 7.0
+pivot_offset = Vector2(0, 7)
+texture = ExtResource("tex_1")
+region_rect = Rect2(11, 11, 11, 11)
+
+[node name="Icon" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/StatsPanel/Panel/MetabolizeBar" unique_id=1523774535]
+self_modulate = Color(0.109, 0.491, 0.165, 1)
+layout_mode = 0
+anchor_bottom = 1.0
+offset_top = -5.0
+offset_right = 24.0
+offset_bottom = 5.0
+pivot_offset = Vector2(0, 12)
+texture = ExtResource("18_i6i7c")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ObjectivePanel" type="Control" parent="Canvas___FPSView/Canvas___FPSView" unique_id=1504851041]
+anchors_preset = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -212.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = 142.0
+pivot_offset = Vector2(200, 0)
+
+[node name="BG" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel" unique_id=1928492718]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 40.0
+offset_bottom = -20.0
+texture = ExtResource("tex_16")
+expand_mode = 1
+
+[node name="Bottom" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel" unique_id=1434906134]
+layout_mode = 0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -20.0
+pivot_offset = Vector2(100, 20)
+texture = ExtResource("tex_17")
+expand_mode = 1
+
+[node name="Masker" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel" unique_id=1931894775]
+self_modulate = Color(0, 0, 0, 0.012)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.2
+offset_right = -12.18
+offset_bottom = -3.46
+
+[node name="TextDescription" type="Control" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel/Masker" unique_id=742966630]
+anchors_preset = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -74.23
+offset_top = 36.4
+offset_right = 77.87
+offset_bottom = 125.81
+pivot_offset = Vector2(76.05, 0)
+
+[node name="Text" type="Label" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel/Masker/TextDescription" unique_id=1817223763]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+text = "New Text"
+
+[node name="TitleRoll" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel" unique_id=458130572]
+layout_mode = 0
+anchor_right = 1.0
+offset_bottom = 40.0
+pivot_offset = Vector2(100, 0)
+texture = ExtResource("tex_18")
+expand_mode = 1
+
+[node name="Image" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel/TitleRoll" unique_id=1359625825]
+self_modulate = Color(0.255, 0.255, 0.255, 1)
+layout_mode = 0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -30.0
+offset_right = 20.0
+offset_bottom = -10.0
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/ObjectivePanel/TitleRoll" unique_id=386322606]
+custom_minimum_size = Vector2(160, 32)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = -36.0
+offset_right = 152.46
+offset_bottom = 13.0
+grow_vertical = 0
+text = "New Text
+"
+
+[node name="ChatPanel" type="Control" parent="Canvas___FPSView/Canvas___FPSView" unique_id=412332638]
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 95.29
+offset_right = 305.0
+offset_bottom = 295.29
+pivot_offset = Vector2(0, 200)
+
+[node name="Mask" type="TextureRect" parent="Canvas___FPSView/Canvas___FPSView/ChatPanel" unique_id=196451077]
+self_modulate = Color(0.198, 0.198, 0.198, 0.051)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Text__TMP_" type="Label" parent="Canvas___FPSView/Canvas___FPSView/ChatPanel/Mask" unique_id=459951487]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+pivot_offset = Vector2(150, 200)
+text = "
+
+"

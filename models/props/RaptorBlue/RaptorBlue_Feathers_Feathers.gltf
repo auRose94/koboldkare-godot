@@ -1,0 +1,191 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "RaptorBlue/Raptors_FBX/Feathers",
+      "sourceObjectInstanceId": 174858,
+      "sourceMeshInstanceId": -10972,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1215,
+      "sourceBoundsCenter": {
+        "x": 0.0005478501,
+        "y": 0.1210093,
+        "z": -0.09142114
+      },
+      "sourceBoundsSize": {
+        "x": 0.8727142,
+        "y": 0.7535669,
+        "z": 0.2882301
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Feathers-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "IndoFeathers",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "roughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1215,
+      "type": "VEC3",
+      "min": [
+        -0.422138,
+        1.019339,
+        -0.03710392
+      ],
+      "max": [
+        0.4221379,
+        1.742158,
+        0.2017671
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1215,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1215,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1215,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1215,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 3888,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 14580,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14580,
+      "byteLength": 14580,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29160,
+      "byteLength": 9720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38880,
+      "byteLength": 9720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48600,
+      "byteLength": 19440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68040,
+      "byteLength": 7776,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "RaptorBlue_Feathers_Feathers.bin",
+      "byteLength": 75816
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/C_Feathers_dec19.png"
+    },
+    {
+      "uri": "textures/SsC_Feathers_dec20.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

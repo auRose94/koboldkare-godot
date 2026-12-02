@@ -1,0 +1,168 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "1AllMyMain/1GamePrefabs/KoboldShops/Purchasable (24)/Display/DisplayPart",
+      "sourceObjectInstanceId": -44348,
+      "sourceMeshInstanceId": 225232,
+      "sourceMeshName": "TasqueHead",
+      "sourceMeshVertexCount": 7576,
+      "sourceBoundsCenter": {
+        "x": 18.99224,
+        "y": -1.074491,
+        "z": 73.02969
+      },
+      "sourceBoundsSize": {
+        "x": 0.3873349,
+        "y": 0.3375221,
+        "z": 0.3575056
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TasqueHead",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "NT_Head(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 7576,
+      "type": "VEC3",
+      "min": [
+        -0.1868203,
+        1.649749,
+        -0.1915008
+      ],
+      "max": [
+        0.1868203,
+        1.962786,
+        0.1486586
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 7576,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 7576,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 7576,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 33042,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 90912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 90912,
+      "byteLength": 90912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 181824,
+      "byteLength": 60608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 242432,
+      "byteLength": 121216,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 363648,
+      "byteLength": 66084,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kobold_island_v5_DisplayPart_TasqueHead.bin",
+      "byteLength": 429732
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Tasque_Manager_Texture_dec254.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

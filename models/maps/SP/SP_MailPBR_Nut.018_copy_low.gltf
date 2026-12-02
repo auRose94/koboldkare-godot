@@ -1,0 +1,157 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "MailATM/MailATMPBR/MailPBR",
+      "sourceObjectInstanceId": 334890,
+      "sourceMeshInstanceId": -8992,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3596,
+      "sourceBoundsCenter": {
+        "x": -58.98,
+        "y": 0.7261284,
+        "z": 375.8025
+      },
+      "sourceBoundsSize": {
+        "x": 2,
+        "y": 1.962073,
+        "z": 2
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "MailPBR-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Invisible",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC3",
+      "min": [
+        -0.01,
+        -0.01036537,
+        -0.01814645
+      ],
+      "max": [
+        0.01,
+        0.009634626,
+        0.0001087955
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3596,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 0,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 43152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 43152,
+      "byteLength": 43152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 86304,
+      "byteLength": 28768,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115072,
+      "byteLength": 57536,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 172608,
+      "byteLength": 0,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "SP_MailPBR_Nut.018_copy_low.bin",
+      "byteLength": 172608
+    }
+  ]
+}

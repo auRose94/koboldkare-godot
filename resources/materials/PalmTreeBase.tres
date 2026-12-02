@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b3f5f3sfo8r71"]
+
+[resource]
+resource_name = "PalmTreeBase"
+cull_mode = 2
+albedo_color = Color(1, 0.8679587, 0.73921806, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "PalmTreeBase",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

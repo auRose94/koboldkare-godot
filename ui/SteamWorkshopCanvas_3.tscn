@@ -1,0 +1,126 @@
+[gd_scene load_steps=5]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Substance_graph_CustomBackground.16566a5214.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Background.69fe8680a9.png" id="tex_2"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/steam_logo_transparent.bb7a9bebc3.png" id="tex_3"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_x_out.45bfd1234e.png" id="tex_4"]
+
+[node name="SteamWorkshopCanvas" type="Node"]
+
+[node name="SteamWorkshopCanvas" type="CanvasLayer" parent="."]
+
+; unity scripts: CanvasScaler, GraphicRaycaster
+[node name="SteamWorkshopCanvas" type="Control" parent="SteamWorkshopCanvas"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="BottomPanel" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas"]
+anchor_left = 0.3
+anchor_top = 1
+anchor_right = 0.7
+anchor_bottom = 1
+offset_left = 0
+offset_top = -53.8
+offset_right = 0
+offset_bottom = 6.2
+pivot_offset = Vector2(204.8, 60)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.406, 0.406, 0.406, 1)
+
+; unity scripts: ProgressBar
+[node name="ProgressBarParent" type="Control" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 80
+offset_top = 5.1
+offset_right = -30
+offset_bottom = 25.1
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+self_modulate = Color(0.553, 0.184, 0.149, 1)
+
+[node name="ProgressBar" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = -10
+offset_right = 0
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+self_modulate = Color(0.062, 0.528, 0.106, 1)
+
+[node name="ProgressBarOutline" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel/ProgressBarParent"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = -10
+offset_right = 0
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+[node name="Text__TMP_" type="Label" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 80
+offset_top = 26
+offset_right = -30
+offset_bottom = 54
+mouse_filter = 2
+text = "Loading..."
+theme_override_font_sizes_normal = 20
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+
+[node name="SteamIcon" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 16.3
+offset_top = -25
+offset_right = 66.3
+offset_bottom = 25
+mouse_filter = 0
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+[node name="NoSteam" type="TextureRect" parent="SteamWorkshopCanvas/SteamWorkshopCanvas/BottomPanel"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 11
+offset_top = -35
+offset_right = 81
+offset_bottom = 35
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+self_modulate = Color(0.821, 0, 0, 0)
+

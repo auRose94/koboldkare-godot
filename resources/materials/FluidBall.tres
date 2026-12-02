@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/water_blob.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/9e8eef2797af24fce48e2ae10142492cae51fb1e.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/5025e99e4870eac7341cae683a37b99635e83a20.png" id="3_tex"]
+
+[resource]
+resource_name = "FluidBall"
+shader = ExtResource("1_shader")
+shader_parameter/_FluidColor = Vector4(0.0, 0.4007219, 1.0, 1.0)
+shader_parameter/_TextureSample0 = ExtResource("2_tex")
+shader_parameter/_Power = 9.2
+shader_parameter/_Scale = 41.1
+shader_parameter/_Matcap = ExtResource("3_tex")

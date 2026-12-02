@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+
+[node name="Debris" type="Node3D"]
+
+[node name="Debris" type="Node3D" parent="."]
+transform = Transform3D(-1.4902, -0.0673, 0.5413, 0.0420, -1.5843, -0.0814, 0.5438, -0.0621, 1.4895, -7.7600, 1.0100, -19.1700)
+[node name="PhotonView" type="Node3D" parent="Debris"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Debris"]
+ script = ExtResource("1")
+[node name="Rock" type="Node3D" parent="Debris"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, -0.2500, -0.0000)

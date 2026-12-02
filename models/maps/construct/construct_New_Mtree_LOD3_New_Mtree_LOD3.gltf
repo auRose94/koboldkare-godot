@@ -1,0 +1,228 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Plants/BigTree5/New Mtree_LOD3",
+      "sourceObjectInstanceId": 474236,
+      "sourceMeshInstanceId": 463322,
+      "sourceMeshName": "New Mtree_LOD3",
+      "sourceMeshVertexCount": 886,
+      "sourceBoundsCenter": {
+        "x": -15.2803,
+        "y": 9.09944,
+        "z": 84.89604
+      },
+      "sourceBoundsSize": {
+        "x": 19.06149,
+        "y": 24.14933,
+        "z": 20.89116
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "New Mtree_LOD3-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "New Mtree_LOD3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Bark",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.736,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Leaf",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 886,
+      "type": "VEC3",
+      "min": [
+        -7.761048,
+        -1.485225,
+        -9.596754
+      ],
+      "max": [
+        11.30044,
+        22.6641,
+        11.29441
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 886,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 886,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 234,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 810,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 10632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10632,
+      "byteLength": 10632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21264,
+      "byteLength": 7088,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28352,
+      "byteLength": 468,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28820,
+      "byteLength": 1620,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "construct_New_Mtree_LOD3_New_Mtree_LOD3.bin",
+      "byteLength": 30440
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Bark_-_baseColor_dec308.png"
+    },
+    {
+      "uri": "textures/Bark_-_normal_dec309.png"
+    },
+    {
+      "uri": "textures/Leave_-_baseColor_dec310.png"
+    },
+    {
+      "uri": "textures/Leave_-_normal_dec311.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

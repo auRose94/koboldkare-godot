@@ -1,0 +1,368 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Trophy/Trophy",
+      "sourceObjectInstanceId": 309378,
+      "sourceMeshInstanceId": 309348,
+      "sourceMeshName": "Trophy",
+      "sourceMeshVertexCount": 2898,
+      "sourceBoundsCenter": {
+        "x": 0,
+        "y": 0.366732,
+        "z": 0.0478111
+      },
+      "sourceBoundsSize": {
+        "x": 0.2660676,
+        "y": 0.7446488,
+        "z": 0.3917127
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        6
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "matrix": [
+        6.122425e-17,
+        -0.999868,
+        0.01625802,
+        0,
+        6.023684e-17,
+        0.01625802,
+        0.999868,
+        0,
+        -1,
+        -6.023683e-17,
+        6.122425e-17,
+        0,
+        0,
+        0.08627306,
+        -0.005096606,
+        1
+      ],
+      "children": [
+        1,
+        3
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9992979,
+        -0.0374589,
+        -2.293705e-18,
+        0,
+        -0.0374589,
+        -0.9992979,
+        -1.224217e-16,
+        0,
+        2.293711e-18,
+        1.224217e-16,
+        -1,
+        0,
+        -0.1700684,
+        1.603791e-09,
+        -1.041231e-17,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Tip",
+      "matrix": [
+        6.121857e-17,
+        -6.253091e-17,
+        1,
+        0,
+        -0.9997751,
+        0.02120735,
+        6.253091e-17,
+        0,
+        -0.02120735,
+        -0.9997751,
+        -6.121856e-17,
+        0,
+        -0.4563236,
+        2.652675e-09,
+        2.793548e-17,
+        1
+      ]
+    },
+    {
+      "name": "Ball",
+      "matrix": [
+        -0.1449255,
+        0.9894422,
+        2.196078e-16,
+        0,
+        -0.9894422,
+        -0.1449255,
+        -8.299119e-17,
+        0,
+        -5.028825e-17,
+        -2.293168e-16,
+        1,
+        0,
+        -0.1706508,
+        -0.04096786,
+        -1.291574e-17,
+        1
+      ],
+      "children": [
+        4,
+        5
+      ]
+    },
+    {
+      "name": "BallL",
+      "matrix": [
+        1.070608e-14,
+        -2.279157e-15,
+        -1,
+        0,
+        0.1609928,
+        0.9869556,
+        1.045868e-16,
+        0,
+        0.9869558,
+        -0.1609928,
+        1.093335e-14,
+        0,
+        -0.1247463,
+        -0.006987326,
+        0.04892603,
+        1
+      ]
+    },
+    {
+      "name": "BallR",
+      "matrix": [
+        1.070608e-14,
+        -2.279157e-15,
+        -1,
+        0,
+        -0.1609928,
+        -0.9869556,
+        -1.939554e-16,
+        0,
+        -0.9869558,
+        0.1609928,
+        1.127111e-14,
+        0,
+        -0.1247466,
+        -0.006987082,
+        -0.048926,
+        1
+      ]
+    },
+    {
+      "name": "Trophy",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Trophy",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Trophy",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2898,
+      "type": "VEC3",
+      "min": [
+        -0.1330338,
+        -3.885269e-05,
+        -0.2257785
+      ],
+      "max": [
+        0.1330338,
+        0.7281479,
+        0.1291876
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2898,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2898,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2898,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2898,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2898,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 13956,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 6,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 34776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34776,
+      "byteLength": 34776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 69552,
+      "byteLength": 23184,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 92736,
+      "byteLength": 46368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 139104,
+      "byteLength": 23184,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 162288,
+      "byteLength": 46368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 208656,
+      "byteLength": 27912,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 236568,
+      "byteLength": 384,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Trophy_Trophy_Trophy.bin",
+      "byteLength": 236952
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Trophy_TrophyAward_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/Trophy_TrophyAward_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "Trophy_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://maps/LargeForestLatest/LargeForestLatest_PlatedDick_PlatedDick.gltf" id="1"]
+
+[node name="KDPFuta" type="Node3D"]
+[node name="PlatedDickFutaV3" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature_001" type="Node3D" parent="PlatedDickFutaV3"]
+transform = Transform3D(100.0000, 0.0000, -0.0000, 0.0000, 100.0000, -0.0000, -0.0000, -0.0000, 100.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="PlatedDickFutaV3/Armature_001"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.9977, 0.0679, -0.0000, -0.0679, 0.9977, 0.0000, 0.0100, 0.0010)
+[node name="BallJoint" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips"]
+transform = Transform3D(1.0540, 0.0003, 0.0021, -0.0003, -1.0162, 0.2862, 0.0021, -0.2862, -1.0162, 0.0000, -0.0010, -0.0010)
+[node name="Ball_L" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips/BallJoint"]
+transform = Transform3D(1.0000, 0.0000, -0.0020, 0.0000, 1.0000, -0.0000, 0.0020, -0.0000, 1.0000, -0.0010, 0.0010, -0.0000)
+[node name="Ball_R" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips/BallJoint"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0010, 0.0010, -0.0000)
+[node name="Dick" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips"]
+transform = Transform3D(1.0220, 0.0014, 0.0014, -0.0015, 0.0726, 1.0187, 0.0014, -0.9290, 0.0796, 0.0000, -0.0010, -0.0010)
+[node name="Dick_end" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0060, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips"]
+transform = Transform3D(0.0100, -0.0000, 0.0000, -0.0000, -0.0001, 0.0100, -0.0000, -0.0100, -0.0001, 0.0000, -0.0010, -0.0020)
+[node name="JiggleMiddle" type="Node3D" parent="PlatedDickFutaV3/Armature_001/Hips/JiggleRoot"]
+transform = Transform3D(1.0000, -0.0040, -0.0002, 0.0040, 0.9958, 0.0919, -0.0002, -0.0919, 0.9958, 0.0000, 0.2540, 0.0010)
+[node name="PlatedDick" type="Node3D" parent="PlatedDickFutaV3"]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, 0.0302, -99.9698, 0.0000, 99.9698, 0.0302, 0.0000, 0.0000, -0.0000)
+[node name="PlatedDick_mesh" parent="PlatedDickFutaV3/PlatedDick" instance=ExtResource("1")]

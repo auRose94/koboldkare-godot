@@ -1,0 +1,238 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Jenny/Jenny/JennyBelle_NSFWBreasts.dmx",
+      "sourceObjectInstanceId": 179828,
+      "sourceMeshInstanceId": -11940,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2040,
+      "sourceBoundsCenter": {
+        "x": -0.01133151,
+        "y": 0.9181978,
+        "z": 0.150933
+      },
+      "sourceBoundsSize": {
+        "x": 0.8427087,
+        "y": 0.7015248,
+        "z": 0.7011382
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "JennyBelle_NSFWBreasts.dmx-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "JennyBelle_SkinPrivates",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "JennyBelle_Skin",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.4,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC3",
+      "min": [
+        -0.2245256,
+        -0.2672251,
+        -1.172878
+      ],
+      "max": [
+        0.2245304,
+        -0.00290332,
+        -0.8627982
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2040,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 3828,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 4608,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 24480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24480,
+      "byteLength": 24480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48960,
+      "byteLength": 16320,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65280,
+      "byteLength": 16320,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 81600,
+      "byteLength": 16320,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 97920,
+      "byteLength": 32640,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 130560,
+      "byteLength": 7656,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 138216,
+      "byteLength": 9216,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Jenny_JennyBelle_NSFWBreasts.dmx_JennyBelle_NSFWBreasts.dmx_Clone_.bin",
+      "byteLength": 147432
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/JennyBelle_SkinPrivates_dec10.png"
+    },
+    {
+      "uri": "textures/JennyBelle_Skin_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

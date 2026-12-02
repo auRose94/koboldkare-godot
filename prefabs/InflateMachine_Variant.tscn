@@ -1,0 +1,35 @@
+[gd_scene format=3 load_steps=5]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 2.17, 1)
+[sub_resource type="BoxShape3D" id="sh2"]
+size = Vector3(1.46901, 3.62898, 1)
+
+[node name="InflateMachine_Variant" type="Node3D"]
+
+[node name="AnimationStation" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AnimationStation" type="Node3D" parent="AnimationStation"]
+ script = ExtResource("1")
+[node name="Tip" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, -0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.5143, 0.0343)
+[node name="Pump" type="RigidBody3D" parent="."]
+transform = Transform3D(0.9219, 0.0000, 0.0000, -0.0000, -0.0000, 0.9219, 0.0000, -0.2490, -0.0000, -1.7480, 0.4040, -0.0410)
+[node name="BoxCollider" type="StaticBody3D" parent="Pump"]
+[node name="CollisionShape3D" parent="Pump/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="PumpBack" type="Node3D" parent="."]
+transform = Transform3D(0.9219, 0.0000, 0.0000, -0.0000, -0.0000, 0.9219, 0.0000, -0.0863, -0.0000, -1.7480, 0.4040, 0.9580)
+[node name="BoxCollider" type="StaticBody3D" parent="PumpBack"]
+[node name="CollisionShape3D" parent="PumpBack/BoxCollider"]
+ shape = SubResource("sh2")
+[node name="FluidRoot" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -3.1880, -0.1670, 0.3644)
+[node name="GenericFluidDisplay" type="Node3D" parent="FluidRoot"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "61db655c0a4fe504a829f0aba20d72cf"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7567880875446406241}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "61db655c0a4fe504a829f0aba20d72cf", "m_Name": {}, "m_EditorClassIdentifier": {}, "container": {"fileID": 3473630937541108734}, "targetRenderer": {"fileID": 1058901932654900708}, "targetTransform": {"fileID": 3743357838710475507}, "scaleDirection": Vector3(0, 1, 0)}
+[node name="Cylinder__1_" type="Node3D" parent="FluidRoot"]
+transform = Transform3D(0.8000, 0.0000, -0.0000, 0.0000, 0.6000, -0.0000, -0.0000, -0.0000, 0.8000, 0.0000, 0.6000, -0.0000)

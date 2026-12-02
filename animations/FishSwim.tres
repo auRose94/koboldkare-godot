@@ -1,0 +1,26 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 1
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:Bone")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, -0.00135263, 2.03027e-06, -0.00150098, 0.999998)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D:Bone.001")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, -0.0168394, -0.0018214, 0.105984, 0.994224, 0.333333, 1, -0.0169019, 0.0010998, -0.0664651, 0.997645, 0.5, 1, -0.0169019, 0.0010998, -0.0664651, 0.997645, 0.833333, 1, -0.0168397, -0.00181913, 0.105849, 0.994238, 1, 1, -0.0168394, -0.0018214, 0.105984, 0.994224)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton3D:Bone.002")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, -0, 0.176758, 0.984254, 0.5, 1, -0, -0, -0.126571, 0.991958, 1, 1, 0, -0, 0.176758, 0.984254)

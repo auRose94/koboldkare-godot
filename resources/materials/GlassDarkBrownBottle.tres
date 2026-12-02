@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bskvujoloqxod"]
+
+[resource]
+resource_name = "GlassDarkBrownBottle"
+transparency = 1
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.15094337, 0.0690637, 0.084275566, 0.50980395)
+metallic = 0.44
+roughness = 0.43
+metadata/extras = {
+"unityMaterial": "GlassDarkBrownBottle",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

@@ -1,0 +1,700 @@
+[gd_scene load_steps=12]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Background.69fe8680a9.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_server.81accc921d.png" id="tex_2"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/InputFieldBackground.73ba702920.png" id="tex_3"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/UISprite.0f1a7f34a7.png" id="tex_4"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Checkmark.792899d55e.png" id="tex_5"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/DropdownArrow.dca1d2be45.png" id="tex_6"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/UIMask.7c5e440e83.png" id="tex_7"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_save.fdc3b1f0f0.png" id="tex_8"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Knob.ab3aa6628d.png" id="tex_9"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_stop.5341e69d6e.png" id="tex_10"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_checkmark.e0be75262b.png" id="tex_11"]
+
+[node name="Container" type="Node"]
+
+[node name="Container" type="CanvasLayer" parent="."]
+
+; unity scripts: GraphicRaycaster, ContentSizeFitter
+[node name="Container" type="VBoxContainer" parent="Container"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = BoxContainer.ALIGNMENT_BEGIN
+mouse_filter = 1
+self_modulate = Color(0, 0, 0, 0.8)
+
+[node name="_Background" type="TextureRect" parent="Container/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+self_modulate = Color(0, 0, 0, 0.8)
+
+[node name="TopPanel" type="TextureRect" parent="Container/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+
+[node name="Icon" type="TextureRect" parent="Container/Container/TopPanel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0
+anchor_bottom = 0
+offset_left = 10
+offset_top = 10
+offset_right = 60
+offset_bottom = 60
+pivot_offset = Vector2(0, 0)
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Title" type="Label" parent="Container/Container/TopPanel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 71.4
+offset_top = 51.75
+offset_right = -10
+offset_bottom = 31.75
+pivot_offset = Vector2(-0, 0)
+mouse_filter = 2
+text = "Create custom game"
+theme_override_font_sizes_normal = 54
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: ContentSizeFitter
+[node name="OptionsDisplay" type="VBoxContainer" parent="Container/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = BoxContainer.ALIGNMENT_BEGIN
+theme_override_constants/separation = 10
+mouse_filter = 1
+
+[node name="InputFieldRow" type="Control" parent="Container/Container/OptionsDisplay"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/OptionsDisplay/InputFieldRow"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+text = "Room Name:"
+theme_override_font_sizes_normal = 28
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+; unity scripts: TMP_InputField, SteamPopupText
+[node name="InputField__TMP_" type="TextureRect" parent="Container/Container/OptionsDisplay/InputFieldRow"]
+anchor_left = 0.5
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+; unity scripts: RectMask2D
+[node name="Text_Area" type="Control" parent="Container/Container/OptionsDisplay/InputFieldRow/InputField__TMP_"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 7
+offset_right = -10
+offset_bottom = -6
+mouse_filter = 2
+
+; unity scripts: LayoutElement, TextRTLFixer
+[node name="Placeholder" type="Label" parent="Container/Container/OptionsDisplay/InputFieldRow/InputField__TMP_/Text_Area"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+text = "Enter name..."
+theme_override_font_sizes_normal = 14
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: TextRTLFixer
+[node name="Text" type="Label" parent="Container/Container/OptionsDisplay/InputFieldRow/InputField__TMP_/Text_Area"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+text = "MyGame​"
+theme_override_font_sizes_normal = 14
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+[node name="InputFieldRow__1_" type="Control" parent="Container/Container/OptionsDisplay"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/OptionsDisplay/InputFieldRow__1_"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = -39.37
+offset_bottom = 0
+pivot_offset = Vector2(-0, 16)
+mouse_filter = 2
+text = "Private:"
+theme_override_font_sizes_normal = 28
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+; unity scripts: Toggle
+[node name="Toggle" type="Control" parent="Container/Container/OptionsDisplay/InputFieldRow__1_"]
+anchor_left = 1
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = -30
+offset_top = -10
+offset_right = -10
+offset_bottom = 10
+pivot_offset = Vector2(20, 10)
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="Container/Container/OptionsDisplay/InputFieldRow__1_/Toggle"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0
+anchor_bottom = 0
+offset_left = 0
+offset_top = 0
+offset_right = 20
+offset_bottom = 20
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+[node name="Checkmark" type="TextureRect" parent="Container/Container/OptionsDisplay/InputFieldRow__1_/Toggle/Background"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -10
+offset_top = -10
+offset_right = 10
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_5")
+expand_mode = 1
+
+[node name="LoadFromSave" type="Control" parent="Container/Container/OptionsDisplay"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+visible = false
+mouse_filter = 2
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/OptionsDisplay/LoadFromSave"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.5
+anchor_bottom = 1
+offset_left = 144.5
+offset_top = 0
+offset_right = 144.5
+offset_bottom = 0
+pivot_offset = Vector2(0, 16)
+mouse_filter = 2
+text = "Load"
+theme_override_font_sizes_normal = 28
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+; unity scripts: TMP_Dropdown
+[node name="Dropdown" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave"]
+anchor_left = 0.5
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -144.5
+offset_top = 0
+offset_right = -144.5
+offset_bottom = 0
+pivot_offset = Vector2(289, 16)
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+; unity scripts: TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 7
+offset_right = -25
+offset_bottom = -6
+mouse_filter = 2
+text = "Option A"
+theme_override_font_sizes_normal = 14
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+[node name="Arrow" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown"]
+anchor_left = 1
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = -25
+offset_top = -10
+offset_right = -5
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_6")
+expand_mode = 1
+
+; unity scripts: ScrollRect
+[node name="Template" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown"]
+anchor_left = 0
+anchor_top = 1
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = -2
+offset_right = 0
+offset_bottom = 148
+pivot_offset = Vector2(144.5, 0)
+visible = false
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+; unity scripts: Mask
+[node name="Viewport" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 144.5
+offset_top = 75
+offset_right = 127.5
+offset_bottom = 75
+pivot_offset = Vector2(0, 0)
+mouse_filter = 0
+texture = ExtResource("tex_7")
+expand_mode = 1
+
+[node name="Content" type="Control" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 28
+pivot_offset = Vector2(136, 0)
+mouse_filter = 2
+
+; unity scripts: Toggle
+[node name="Item" type="Control" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport/Content"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 1
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = -10
+offset_right = 0
+offset_bottom = 10
+mouse_filter = 2
+
+[node name="Item_Background" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport/Content/Item"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+self_modulate = Color(0.961, 0.961, 0.961, 1)
+
+[node name="Item_Icon" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport/Content/Item"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = -10
+offset_right = 20
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_8")
+expand_mode = 1
+self_modulate = Color(0.245, 0.245, 0.245, 1)
+
+[node name="Item_Checkmark" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport/Content/Item"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 0
+offset_top = -10
+offset_right = 20
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_5")
+expand_mode = 1
+
+; unity scripts: TextRTLFixer
+[node name="Item_Label" type="Label" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Viewport/Content/Item"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 20
+offset_top = 2
+offset_right = -10
+offset_bottom = -1
+mouse_filter = 2
+text = "Option A"
+theme_override_font_sizes_normal = 14
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+; unity scripts: Scrollbar
+[node name="Scrollbar" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template"]
+anchor_left = 1
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -20
+offset_top = 75
+offset_right = 0
+offset_bottom = 75
+pivot_offset = Vector2(20, 0)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+[node name="Sliding_Area" type="Control" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Scrollbar"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 10
+offset_right = -10
+offset_bottom = -10
+mouse_filter = 2
+
+[node name="Handle" type="TextureRect" parent="Container/Container/OptionsDisplay/LoadFromSave/Dropdown/Template/Scrollbar/Sliding_Area"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -10
+offset_top = -10
+offset_right = 10
+offset_bottom = 10
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+[node name="SliderPrefab__1_" type="Control" parent="Container/Container/OptionsDisplay"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+
+; unity scripts: Slider
+[node name="Slider" type="Control" parent="Container/Container/OptionsDisplay/SliderPrefab__1_"]
+anchor_left = 0
+anchor_top = 1
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = -20
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 0
+anchor_top = 0.25
+anchor_right = 1
+anchor_bottom = 0.75
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+; unity scripts: TextRTLFixer
+[node name="Min" type="Label" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0
+anchor_bottom = 0
+offset_left = 0
+offset_top = -40
+offset_right = 200
+offset_bottom = 0
+pivot_offset = Vector2(0, 40)
+mouse_filter = 2
+text = "2"
+theme_override_font_sizes_normal = 36
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: TextRTLFixer
+[node name="Max" type="Label" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 1
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = -200
+offset_top = -40
+offset_right = 0
+offset_bottom = 0
+pivot_offset = Vector2(200, 40)
+mouse_filter = 2
+text = "16"
+theme_override_font_sizes_normal = 36
+theme_override_font_alignment_horizontal = 2
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 0
+offset_top = -40
+offset_right = 0
+offset_bottom = 0
+pivot_offset = Vector2(0, 40)
+mouse_filter = 2
+text = "Max Players"
+theme_override_font_sizes_normal = 36
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+
+[node name="Fill_Area" type="Control" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 0
+anchor_top = 0.25
+anchor_right = 1
+anchor_bottom = 0.75
+offset_left = 5
+offset_top = 0
+offset_right = -15
+offset_bottom = 0
+mouse_filter = 2
+
+[node name="Fill" type="TextureRect" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider/Fill_Area"]
+anchor_left = 0
+anchor_top = 1
+anchor_right = 0
+anchor_bottom = 1
+offset_left = -5
+offset_top = 0
+offset_right = 5
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_4")
+expand_mode = 1
+
+[node name="Handle_Slide_Area" type="Control" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 10
+offset_top = 0
+offset_right = -10
+offset_bottom = 0
+mouse_filter = 2
+
+[node name="Handle" type="TextureRect" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider/Handle_Slide_Area"]
+anchor_left = 0
+anchor_top = 1
+anchor_right = 0
+anchor_bottom = 1
+offset_left = -10
+offset_top = 0
+offset_right = 10
+offset_bottom = 0
+mouse_filter = 0
+texture = ExtResource("tex_9")
+expand_mode = 1
+
+[node name="Panel" type="TextureRect" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider/Handle_Slide_Area/Handle"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -98.15
+offset_top = -71.25
+offset_right = 98.15
+offset_bottom = -22.15
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0, 0, 0, 0.8)
+
+; unity scripts: SliderAmountDisplay, TextRTLFixer
+[node name="Amount" type="Label" parent="Container/Container/OptionsDisplay/SliderPrefab__1_/Slider/Handle_Slide_Area/Handle/Panel"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100
+offset_top = -25.5
+offset_right = 100
+offset_bottom = 24.5
+mouse_filter = 2
+text = "32"
+theme_override_font_sizes_normal = 36
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+
+[node name="BottomPanel" type="HBoxContainer" parent="Container/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = BoxContainer.ALIGNMENT_BEGIN
+theme_override_constants/separation = 26
+mouse_filter = 1
+
+; unity scripts: ButtonMouseOver, ActionButtonListener
+[node name="CancelButton" type="Button" parent="Container/Container/BottomPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+flat = true
+self_modulate = Color(1, 0.491, 0.467, 0.298)
+
+[node name="_Graphic" type="TextureRect" parent="Container/Container/BottomPanel/CancelButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 0.491, 0.467, 0.298)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/BottomPanel/CancelButton"]
+anchor_left = 0.15
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 16
+offset_top = 8
+offset_right = -16
+offset_bottom = -8
+mouse_filter = 2
+text = "Cancel\n"
+theme_override_font_sizes_normal = 32
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+[node name="Icon" type="TextureRect" parent="Container/Container/BottomPanel/CancelButton"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.15
+anchor_bottom = 1
+offset_left = 4
+offset_top = 8
+offset_right = -4
+offset_bottom = -8
+mouse_filter = 2
+texture = ExtResource("tex_10")
+expand_mode = 1
+
+; unity scripts: ButtonMouseOver, CreateRoomOnPress, StealFocus
+[node name="OkayButton" type="Button" parent="Container/Container/BottomPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+flat = true
+self_modulate = Color(0.467, 0.706, 1, 0.298)
+
+[node name="_Graphic" type="TextureRect" parent="Container/Container/BottomPanel/OkayButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.467, 0.706, 1, 0.298)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="Container/Container/BottomPanel/OkayButton"]
+anchor_left = 0.15
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 16
+offset_top = 8
+offset_right = -16
+offset_bottom = -8
+mouse_filter = 2
+text = "Okay"
+theme_override_font_sizes_normal = 32
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+[node name="Icon" type="TextureRect" parent="Container/Container/BottomPanel/OkayButton"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.15
+anchor_bottom = 1
+offset_left = 4
+offset_top = 8
+offset_right = -4
+offset_bottom = -8
+mouse_filter = 2
+texture = ExtResource("tex_11")
+expand_mode = 1
+

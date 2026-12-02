@@ -1,0 +1,360 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "TaperedDick/TaperedDildoDisplay/TaperedMesh",
+      "sourceObjectInstanceId": 35606,
+      "sourceMeshInstanceId": 35612,
+      "sourceMeshName": "TaperedMesh",
+      "sourceMeshVertexCount": 2071,
+      "sourceBoundsCenter": {
+        "x": 0.0002285211,
+        "y": -0.002234153,
+        "z": 0.1846592
+      },
+      "sourceBoundsSize": {
+        "x": 0.2185774,
+        "y": 0.3382429,
+        "z": 0.7936142
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        1,
+        1.027088e-09,
+        2.834387e-08,
+        0,
+        2.834387e-08,
+        -0.07237834,
+        -0.9973773,
+        0,
+        1.027088e-09,
+        0.9973772,
+        -0.07237834,
+        0,
+        9.77525e-09,
+        0.09180433,
+        -0.08172972,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9996035,
+        0.02807887,
+        0.002062036,
+        0,
+        0.0003535692,
+        0.0607148,
+        -0.9981552,
+        0,
+        -0.02815226,
+        0.9977602,
+        0.0606808,
+        0,
+        4.930809e-05,
+        -0.07218724,
+        -0.06313046,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Dick.001",
+      "matrix": [
+        0.9999999,
+        1.835781e-08,
+        -2.55669e-09,
+        0,
+        -1.841716e-08,
+        1,
+        -6.599947e-07,
+        0,
+        4.292721e-09,
+        6.577212e-07,
+        0.9999999,
+        0,
+        -4.497916e-11,
+        0.1071665,
+        -2.543593e-10,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Dick.002",
+      "matrix": [
+        1,
+        -2.327891e-11,
+        -2.205275e-09,
+        0,
+        4.046833e-11,
+        1,
+        2.683358e-10,
+        0,
+        -4.801805e-09,
+        1.205701e-09,
+        0.9999999,
+        0,
+        -1.407431e-10,
+        0.1071664,
+        -2.435216e-09,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Dick.003",
+      "matrix": [
+        0.9999999,
+        -2.040748e-11,
+        -3.433682e-10,
+        0,
+        1.383541e-13,
+        1,
+        2.689944e-10,
+        0,
+        -1.445777e-09,
+        2.739914e-10,
+        0.9999999,
+        0,
+        -1.668249e-10,
+        0.1071665,
+        -3.463739e-09,
+        1
+      ]
+    },
+    {
+      "name": "TaperedMesh",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TaperedMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "TaperedDildo",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC3",
+      "min": [
+        -0.07426304,
+        -0.4118993,
+        -0.1025276
+      ],
+      "max": [
+        0.07426304,
+        0.1492398,
+        0.06732538
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 2071,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 2071,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 8400,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 5,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 24852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24852,
+      "byteLength": 24852,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 49704,
+      "byteLength": 16568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 66272,
+      "byteLength": 16568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 82840,
+      "byteLength": 33136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115976,
+      "byteLength": 16568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 132544,
+      "byteLength": 33136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 165680,
+      "byteLength": 16800,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 182480,
+      "byteLength": 320,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "TaperedDick_TaperedMesh_TaperedMesh.bin",
+      "byteLength": 182800
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TaperedDildo_low_TaperedDick_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/TaperedDildo_low_TaperedDick_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "TaperedMesh_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

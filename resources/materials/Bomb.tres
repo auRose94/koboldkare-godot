@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/fuse_dissolver.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/3aed5f5e9ee67cdd1623c1d0c2daa266b0689d37.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/5c02b078876146fb3fbfcfde5fe6024fae0202d5.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/e855619463c9d63570c9ff404cee01393b6edc3f.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/49194e01042984a8bfb9b760a5cbaa917889c63c.png" id="5_tex"]
+
+[resource]
+resource_name = "Bomb"
+shader = ExtResource("1_shader")
+shader_parameter/_NoiseScale = 3.0
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_PlaneOffset = 30.0
+shader_parameter/_NormalMap = ExtResource("3_tex")
+shader_parameter/_EmissionMap = ExtResource("4_tex")
+shader_parameter/_MetallicSmoothnessMap = ExtResource("5_tex")
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_NormalMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_EmissionMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MetallicSmoothnessMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

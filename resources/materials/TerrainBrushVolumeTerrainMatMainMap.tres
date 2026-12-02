@@ -1,0 +1,33 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d1qq463gond3"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/terrain_brushed_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/2185dad20e1da5b855defd24bce50c298bbf1186.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/f6e0d32b5195b0b7548f381479c42aaddf308715.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/a326b8dab262059986c145b7565850f5ca4f4c38.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/1b81be1f13f5c685c9959c45c02587dcf71fb1c3.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/1fdf5c506f3eb9eaddb6a8dd73115fa369f979ba.png" id="6_tex"]
+[ext_resource type="Texture2D" path="res://textures/a75f58873e95c0d73a898a3f1c01b5baf040b340.png" id="7_tex"]
+[ext_resource type="Texture2D" path="res://textures/36552d7e6c931121cc0e14f2ffd2852de0afc44a.png" id="8_tex"]
+[ext_resource type="Texture2D" path="res://textures/8514dab7e77dc4aaa63f1528427114e77e88dfc0.png" id="9_tex"]
+[ext_resource type="Texture2D" path="res://textures/2c314b90f07da355b22f27a29bed92ccc5546250.png" id="10_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="11_tex"]
+
+[resource]
+resource_name = "TerrainBrushVolumeTerrainMatMainMap"
+shader = ExtResource("1_shader")
+shader_parameter/_TerrainBlendMap = ExtResource("2_tex")
+shader_parameter/_ColorALight = Vector4(0.43921572, 0.5137255, 0.2784314, 0.0)
+shader_parameter/_ColorADark = Vector4(0.2627451, 0.39607847, 0.18823531, 0.0)
+shader_parameter/_BaseColorMapA = ExtResource("3_tex")
+shader_parameter/_BumpMapA = ExtResource("4_tex")
+shader_parameter/_SmoothnessA = ExtResource("5_tex")
+shader_parameter/_Height = ExtResource("6_tex")
+shader_parameter/_ColorBLight = Vector4(0.6132076, 0.5773596, 0.4830454, 0.0)
+shader_parameter/_ColorBDark = Vector4(0.44339612, 0.40581456, 0.2990832, 0.0)
+shader_parameter/_BaseColorMapB = ExtResource("7_tex")
+shader_parameter/_BumpMapB = ExtResource("8_tex")
+shader_parameter/_SmoothnessB = ExtResource("9_tex")
+shader_parameter/_HeightB = ExtResource("10_tex")
+shader_parameter/_Tiling = 0.19
+shader_parameter/_HeightBlendSmoothing = 0.182
+shader_parameter/_DecalColorMap = ExtResource("11_tex")

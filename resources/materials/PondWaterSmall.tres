@@ -1,0 +1,37 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c3uxysi4dqjsy"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/water_stream.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/e90c45e36fb655b55e2ee340ca40ff5731b729ae.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/a81971351329194694b26f7169f557193ccaa3ed.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/436dacbfd09220de6bb7dd5a9965f32903b5652b.png" id="6_tex"]
+
+[resource]
+resource_name = "PondWaterSmall"
+shader = ExtResource("1_shader")
+shader_parameter/depth_texture = ExtResource("2_tex")
+shader_parameter/screen_texture = ExtResource("3_tex")
+shader_parameter/_WaterNormal = ExtResource("4_tex")
+shader_parameter/_NormalScale = 0.02
+shader_parameter/_DeepColor = Vector4(0.0, 0.1574858, 0.38679248, 0.0)
+shader_parameter/_ShalowColor = Vector4(1.0, 1.0, 1.0, 0.0)
+shader_parameter/_WaterDepth = 1.62
+shader_parameter/_WaterFalloff = -2.0
+shader_parameter/_WaterSpecular = 0.05
+shader_parameter/_WaterSmoothness = 0.89
+shader_parameter/_Distortion = 0.08
+shader_parameter/_FoamDepth = 1.05
+shader_parameter/_FoamFalloff = -35.96
+shader_parameter/_FoamSpecular = 0.0
+shader_parameter/_FoamSmoothness = 0.2
+shader_parameter/_WaveWobble = 0.0
+shader_parameter/_WobbleSpeed = Vector4(-0.1, 0.01, 0.0, 0.0)
+shader_parameter/_WaterSpeed1 = Vector4(-0.015, 0.1, 0.0, 0.0)
+shader_parameter/_WaterSpeed2 = Vector4(0.12, 0.01, 0.0, 0.0)
+shader_parameter/_WavesMask = ExtResource("5_tex")
+shader_parameter/_WhiteWash = ExtResource("6_tex")
+shader_parameter/_WhiteWashSpeed = Vector4(0.0, 0.01, 0.0, 0.0)
+shader_parameter/_WaterNormal_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_WavesMask_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_WhiteWash_ST = Vector4(1.0, 1.0, 0.0, 0.0)

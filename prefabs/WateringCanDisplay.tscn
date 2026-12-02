@@ -1,0 +1,12 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="WateringCanDisplay" type="Node3D"]
+
+[node name="WateringCanDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -1.0000, 0.0000, 1.0000, 0.0003, 0.0000, 0.0000, 0.0701)
+[node name="WateringCan" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="WateringCanLOD1" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="WateringCanCollision" type="Node3D" parent="WateringCanDisplay"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.0701, -0.0000)

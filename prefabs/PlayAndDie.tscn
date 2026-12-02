@@ -1,0 +1,9 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/PlaySoundAndDie.gd" id="1"]
+
+[node name="PlayAndDie" type="Node3D"]
+
+[node name="PlayAndDie" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="PlaySoundAndDie" type="Node3D" parent="PlayAndDie"]
+ script = ExtResource("1")

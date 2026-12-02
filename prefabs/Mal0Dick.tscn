@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Mal0Dick" type="Node3D"]
+[node name="Mal0Dicks" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Armature" type="Node3D" parent="Mal0Dicks"]
+transform = Transform3D(100.0000, 0.0000, -0.0000, 0.0000, 100.0000, -0.0000, -0.0000, -0.0000, 100.0000, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="Mal0Dicks/Armature"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0090, 0.0010)
+[node name="BallsRoot" type="Node3D" parent="Mal0Dicks/Armature/Hips"]
+transform = Transform3D(-1.1989, -0.2659, -0.6102, 0.4133, -1.2828, -0.2530, -0.5217, -0.4051, 1.2014, 0.0000, -0.0010, -0.0010)
+[node name="Balls_L" type="Node3D" parent="Mal0Dicks/Armature/Hips/BallsRoot"]
+transform = Transform3D(-0.9388, -0.2400, 0.2388, -0.2559, 0.9659, -0.0374, -0.2217, -0.0964, -0.9683, 0.0000, 0.0010, -0.0000)
+[node name="Balls_R" type="Node3D" parent="Mal0Dicks/Armature/Hips/BallsRoot"]
+transform = Transform3D(-0.7748, -0.0725, 0.6269, -0.0632, 0.9973, 0.0372, -0.6279, -0.0108, -0.7773, 0.0000, 0.0010, -0.0000)
+[node name="Dick" type="Node3D" parent="Mal0Dicks/Armature/Hips"]
+transform = Transform3D(1.0834, 0.0035, 0.0350, -0.0353, 0.1383, 1.0688, -0.0013, -0.8533, 0.1734, 0.0000, -0.0010, -0.0010)
+[node name="Dick_end" type="Node3D" parent="Mal0Dicks/Armature/Hips/Dick"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0040, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="Mal0Dicks/Armature"]
+transform = Transform3D(1.0110, -0.0002, 0.0040, -0.0002, 1.0055, 0.1050, -0.0040, -0.1050, 1.0055, 0.0000, 0.0090, -0.0000)
+[node name="JiggleMiddle" type="Node3D" parent="Mal0Dicks/Armature/JiggleRoot"]
+transform = Transform3D(1.0000, -0.0001, 0.0020, -0.0001, 0.9977, 0.0679, -0.0020, -0.0679, 0.9977, 0.0000, 0.0000, -0.0010)
+[node name="JiggleTip" type="Node3D" parent="Mal0Dicks/Armature/JiggleRoot/JiggleMiddle"]
+transform = Transform3D(1.0000, -0.0001, 0.0020, -0.0001, 0.9980, 0.0639, -0.0020, -0.0639, 0.9980, 0.0000, 0.0000, -0.0030)
+[node name="Mal0___Cock" type="Node3D" parent="Mal0Dicks"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Mal0___Knot" type="Node3D" parent="Mal0Dicks"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

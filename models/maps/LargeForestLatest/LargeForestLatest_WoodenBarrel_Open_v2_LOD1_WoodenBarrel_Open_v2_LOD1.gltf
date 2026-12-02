@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stuffs/SecondArea/WoodenBarrel_Open_v2/WoodenBarrel_Open_v2_LOD1",
+      "sourceObjectInstanceId": 601124,
+      "sourceMeshInstanceId": 600650,
+      "sourceMeshName": "WoodenBarrel_Open_v2_LOD1",
+      "sourceMeshVertexCount": 1036,
+      "sourceBoundsCenter": {
+        "x": 570.2104,
+        "y": 41.73589,
+        "z": 422.4501
+      },
+      "sourceBoundsSize": {
+        "x": 0.6455078,
+        "y": 0.8123055,
+        "z": 0.6357727
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "WoodenBarrel_Open_v2_LOD1-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "WoodenBarrel_Open_v2_LOD1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "parquet_wood",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1036,
+      "type": "VEC3",
+      "min": [
+        -0.04829939,
+        -0.06373763,
+        -0.03524074
+      ],
+      "max": [
+        0.04829939,
+        0.05781185,
+        0.05989517
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1036,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1036,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1036,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1036,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 2088,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12432,
+      "byteLength": 12432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24864,
+      "byteLength": 8288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33152,
+      "byteLength": 8288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41440,
+      "byteLength": 16576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 58016,
+      "byteLength": 4176,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_WoodenBarrel_Open_v2_LOD1_WoodenBarrel_Open_v2_LOD1.bin",
+      "byteLength": 62192
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Parquet_Ipe_-_normal_dec23.png"
+    },
+    {
+      "uri": "textures/Parquet_Ipe_-_mask_dec22.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="WedgeApartments" type="Node3D"]
+
+[node name="WedgeApartments" type="Node3D" parent="."]
+transform = Transform3D(-0.9875, -0.0000, 0.1576, 0.0000, 1.0000, 0.0000, -0.1576, -0.0000, -0.9875, -266.0922, 39.9405, 278.0000)
+[node name="Brick" type="Node3D" parent="WedgeApartments"]
+transform = Transform3D(0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 1.0000, -0.0000, -0.0000, 4.6228, 18.3835, -3.9311)
+[node name="Glass" type="Node3D" parent="WedgeApartments"]
+transform = Transform3D(0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 1.0000, -0.0000, -0.0000, 4.6228, 18.3835, -3.9311)
+[node name="Paint" type="Node3D" parent="WedgeApartments"]
+transform = Transform3D(0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 1.0000, -0.0000, -0.0000, 4.6228, 18.3835, -3.9311)
+[node name="DarkMetal" type="Node3D" parent="WedgeApartments"]
+transform = Transform3D(0.0000, 1.0000, 0.0000, -0.0000, -0.0000, 1.0000, 1.0000, -0.0000, -0.0000, 4.6228, 18.3835, -3.9311)

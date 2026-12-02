@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://badym4ouj1vas"]
+
+[resource]
+resource_name = "GlassTintedOpaque"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0

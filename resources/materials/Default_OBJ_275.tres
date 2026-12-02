@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://tj6b771jjyh"]
+
+[resource]
+resource_name = "Default_OBJ_275"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Default OBJ.275",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

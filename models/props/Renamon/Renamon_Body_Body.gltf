@@ -1,0 +1,220 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Renamon/Rena/Body",
+      "sourceObjectInstanceId": 257742,
+      "sourceMeshInstanceId": -10986,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 19000,
+      "sourceBoundsCenter": {
+        "x": -2.980232e-08,
+        "y": 0.0620169,
+        "z": -0.2695322
+      },
+      "sourceBoundsSize": {
+        "x": 1.808198,
+        "y": 1.932881,
+        "z": 1.170635
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 4,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "RenaMat",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "RenaEyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 19000,
+      "type": "VEC3",
+      "min": [
+        -0.8954161,
+        -0.001550671,
+        -0.1978743
+      ],
+      "max": [
+        0.8954161,
+        1.821321,
+        0.644937
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 19000,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 19000,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 19000,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 67038,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 5760,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 228000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 228000,
+      "byteLength": 228000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 456000,
+      "byteLength": 152000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 608000,
+      "byteLength": 152000,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 760000,
+      "byteLength": 134076,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 894076,
+      "byteLength": 11520,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Renamon_Body_Body.bin",
+      "byteLength": 905596
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/diffuse7_dec1.png"
+    },
+    {
+      "uri": "textures/normal_dec2.png"
+    },
+    {
+      "uri": "textures/KoboldEye_OpenGLNormal_dec4.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

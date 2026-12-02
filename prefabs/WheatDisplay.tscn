@@ -1,0 +1,14 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="WheatDisplay" type="Node3D"]
+
+[node name="WheatDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -0.1821, -0.0000)
+[node name="SeedbagCollider" type="Node3D" parent="WheatDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SeedBag" type="Node3D" parent="WheatDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="SeedBagLabel" type="Node3D" parent="WheatDisplay/SeedBag"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Quad" type="Node3D" parent="WheatDisplay/SeedBag/SeedBagLabel"]
+transform = Transform3D(-0.1004, -0.0000, 0.0000, -0.0000, -0.0000, -0.1004, 0.0000, -0.1004, 0.0000, 0.0319, -0.1202, -0.1001)

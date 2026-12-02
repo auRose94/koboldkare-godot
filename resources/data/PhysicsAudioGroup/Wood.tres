@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Wood", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.06, "surfaceType": 0, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 17, "impactSounds": ["a5db829917916be40aa005a574b39463", "4b99bf04647b8484d910c3929718f141", "cf7d793fc3bd15540a9115d5a0d3d107", "69e63cf1e33b01642b7e5310e64510a6"], "scrapeSound": "758ff6ceaefe009478bf2818c77a5c20"}, {"impactType": 1, "isSortedByImpactVelocity": 1, "minImpactMagnitude": 0, "maxImpactMagnitude": 17, "impactSounds": ["a5db829917916be40aa005a574b39463", "4b99bf04647b8484d910c3929718f141", "cf7d793fc3bd15540a9115d5a0d3d107"], "scrapeSound": "758ff6ceaefe009478bf2818c77a5c20"}, {"impactType": 2, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0.5, "maxImpactMagnitude": 10, "impactSounds": ["463ec847025b7b2449814ac42ec11bde", "a9a969016ece6734fad421da679ac0ab", "26cc6df80f15d9c47833be98690b06d3", "d85f00cdf4b5f9f4c852c66daad255b5", "b1974b810f4a6104388bbd507e23abcd", "48f72d7035b3a63409a90046f38ca15d"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["31d69dae40750484580ed4bcc0b5c269"]}

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "AudioPack"
+unity_guid = "2d6f9b7d146f27a4198eefc8b2871596"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2d6f9b7d146f27a4198eefc8b2871596", "m_Name": "InflaterSlosh", "m_EditorClassIdentifier": {}, "clips": ["35d77e71471b4464abb8bb9b570d65a5", "6f2695b6871ae774b967575fe1704c37", "1f95bb06375c278449adfe078c65749d", "1acbb2c95f58e9c45b17bfe692495a67", "0f3b1955120711a4ca8f021e2428e3aa", "d15ce526e70c0e742bb93e00602a3a6c", "b075ce0de03497a49a9c11ab1220323a", "7ae035afe79c88b4ba59f962163fd756", "2c46e4d994b11cf428b99d13b30e4c2b", "489dfd2998ccf7e469ee4281c7012032", "3e25ea1477bd6454ea219b6de4d2eda6", "20aa54d6d3ddb8e4181268ecf48b807f", "9d208b35618297843bbec916f03a20b9", "4cf636f38083eae42b028dbb627ebf33", "6827c498cc8a21c41b0f3329135d07a1", "639c29334a2124841b04744096722aa0", "bd432539f819cd44bac5d78929deff6d", "d975d29703d76a64f905ee664dc194a2", "4fb866ccf440814469fa055b9787e0a1", "1eacd9ddb2ffacb45b3af7debb1d353f", "2a5b5852728636a46944e997a7162605", "9c3aa61a18c669a458737983213ecb86"], "volume": 0.4, "group": "bc155dfdccec1be4780029a8bd542de5"}

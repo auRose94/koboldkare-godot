@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Trough" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(1.8910, 0.0000, -0.0000, 0.0000, 1.8910, -0.0000, -0.0000, -0.0000, 1.8910, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="TroughDisplay" type="Node3D" parent="."]
+transform = Transform3D(0.0002, -0.0000, 0.7998, 0.0000, 0.8000, 0.0000, -0.7998, -0.0000, 0.0002, 0.0000, 0.0000, -0.0000)
+[node name="Trough" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="TroughCollider" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="TroughLOD1" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="TroughWater" type="Node3D" parent="TroughDisplay"]
+transform = Transform3D(0.9000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.8997, 0.0003, 0.0000, -0.2470, -0.0000)
+[node name="Forward" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.9394, 0.3428, -0.0000, -0.3428, 0.9394, 0.0000, 0.3760, -0.0000)
+[node name="Center" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

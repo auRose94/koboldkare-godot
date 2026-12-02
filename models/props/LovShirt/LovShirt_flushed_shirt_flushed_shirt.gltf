@@ -1,0 +1,191 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "LovShirt/LovShirt/flushed_shirt",
+      "sourceObjectInstanceId": 209540,
+      "sourceMeshInstanceId": -10854,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 8197,
+      "sourceBoundsCenter": {
+        "x": 0.01102495,
+        "y": 0.2342542,
+        "z": 0.01736769
+      },
+      "sourceBoundsSize": {
+        "x": 0.7378704,
+        "y": 0.9558659,
+        "z": 0.9222259
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "flushed_shirt-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "LovShirt",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 8197,
+      "type": "VEC3",
+      "min": [
+        -0.2948997,
+        -0.4809029,
+        -1.822205
+      ],
+      "max": [
+        0.2958778,
+        0.08691067,
+        -1.413775
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 8197,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 8197,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 8197,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 8197,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 38952,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 98364,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 98364,
+      "byteLength": 98364,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 196728,
+      "byteLength": 65576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 262304,
+      "byteLength": 65576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 327880,
+      "byteLength": 131152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 459032,
+      "byteLength": 77904,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LovShirt_flushed_shirt_flushed_shirt.bin",
+      "byteLength": 536936
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/flushshirt_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/flushshirt_Normal_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

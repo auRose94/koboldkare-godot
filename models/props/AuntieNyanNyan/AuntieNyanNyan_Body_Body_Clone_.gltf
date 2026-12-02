@@ -1,0 +1,282 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "AuntieNyanNyan/AuntieNyanNyan/Body",
+      "sourceObjectInstanceId": 45882,
+      "sourceMeshInstanceId": -11346,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 33364,
+      "sourceBoundsCenter": {
+        "x": -1.192093e-07,
+        "y": 1.219617,
+        "z": -0.6172664
+      },
+      "sourceBoundsSize": {
+        "x": 1.648908,
+        "y": 2.640325,
+        "z": 2.362098
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 8,
+          "material": 2
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Head",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Material.001",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC3",
+      "min": [
+        -0.8175078,
+        -0.3495674,
+        -2.510194
+      ],
+      "max": [
+        0.8175076,
+        1.798315,
+        -0.007613901
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 33364,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 121824,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 14544,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 11388,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 400368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 400368,
+      "byteLength": 400368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 800736,
+      "byteLength": 266912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1067648,
+      "byteLength": 266912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1334560,
+      "byteLength": 266912,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1601472,
+      "byteLength": 533824,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2135296,
+      "byteLength": 243648,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2378944,
+      "byteLength": 29088,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2408032,
+      "byteLength": 22776,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "AuntieNyanNyan_Body_Body_Clone_.bin",
+      "byteLength": 2430808
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Body_Base_Color_dec1.png"
+    },
+    {
+      "uri": "textures/Head_Base_Color_dec2.png"
+    },
+    {
+      "uri": "textures/Hair_Base_Color_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

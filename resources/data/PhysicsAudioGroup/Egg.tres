@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PhysicsAudioGroup"
+unity_guid = "6a19e1e6b5e3d9d448dfe506af226871"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "6a19e1e6b5e3d9d448dfe506af226871", "m_Name": "Egg", "m_EditorClassIdentifier": {}, "minScrapeSpeed": 0.06, "surfaceType": 0, "impactGroups": [{"impactType": 0, "isSortedByImpactVelocity": 0, "minImpactMagnitude": 0, "maxImpactMagnitude": 20, "impactSounds": ["75fd6691034e05f459470795daca275c", "e05ce071f2170074fb8d3b639357556a"], "scrapeSound": {"fileID": 0}}], "associatedMaterials": ["2750c8ff1429dc34b803a7b46788dec5"]}

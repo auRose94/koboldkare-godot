@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="WheatPlant" type="Node3D"]
+
+[node name="WheatPlant" type="Node3D" parent="."]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, -0.0000, -100.0000, 0.0000, 100.0000, -0.0000, -163.3866, 17.0253, -292.4131)

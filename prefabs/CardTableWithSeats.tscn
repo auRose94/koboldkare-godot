@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="CardTableWithSeats" type="Node3D"]
+
+[node name="CardTableWithSeats" type="Node3D" parent="."]
+transform = Transform3D(100.0000, -0.0000, -0.0000, 0.0000, 0.0349, -100.0000, 0.0000, 100.0000, 0.0349, 136.8950, -9.9600, -187.8279)

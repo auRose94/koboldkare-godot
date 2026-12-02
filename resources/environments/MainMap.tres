@@ -1,0 +1,14 @@
+[gd_resource type="Environment" format=3 uid="uid://cewycendo3gvj"]
+
+[resource]
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.33
+tonemap_mode = 2
+ssr_enabled = true
+ssao_enabled = true
+ssil_enabled = true
+sdfgi_enabled = true
+sdfgi_min_cell_size = 4.8828125
+fog_enabled = true
+fog_light_color = Color(0.469, 0.564, 0.655, 1)
+fog_density = 0.002

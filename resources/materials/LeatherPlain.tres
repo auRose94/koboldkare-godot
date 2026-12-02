@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dh7p1k17ljy2k"]
+
+[resource]
+resource_name = "LeatherPlain"
+cull_mode = 2
+roughness = 0.842
+metadata/extras = {
+"unityMaterial": "LeatherPlain",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

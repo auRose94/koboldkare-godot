@@ -1,0 +1,17 @@
+[gd_scene format=3 load_steps=1]
+[sub_resource type="Environment" id="env_ambient"]
+background_mode = 1
+background_color = Color(0.212, 0.227, 0.259, 1)
+
+[node name="PossumScene" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+ environment = SubResource("env_ambient")
+
+[node name="Main_Camera" type="Camera3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 1.0000, 10.0000)
+[node name="Camera" type="Camera3D" parent="Main_Camera"]
+[node name="Directional_Light" type="Light" parent="."]
+transform = Transform3D(0.6016, -0.7961, 0.0656, -0.0749, 0.0256, 0.9969, -0.7953, -0.6046, -0.0442, 0.6750, 1.4170, -0.0000)
+[node name="Light" type="Light" parent="Directional_Light"]
+ light_color = Color(1, 0.956863, 0.839216, 1)

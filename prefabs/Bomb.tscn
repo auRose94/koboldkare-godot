@@ -1,0 +1,28 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/BombDisplay.tscn" id="2"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 0.5
+
+[node name="Bomb" type="Node3D"]
+
+[node name="Bomb" type="RigidBody3D" parent="."]
+transform = Transform3D(0.9977, 0.0672, -0.0000, -0.0672, 0.9977, 0.0000, 0.0000, -0.0000, 1.0000, -23.6900, 1.8400, -7.6100)
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="SphereCollider" type="StaticBody3D" parent="Bomb"]
+[node name="CollisionShape3D" parent="Bomb/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Bomb"]
+ script = ExtResource("1")
+[node name="Sparks" type="Node3D" parent="Bomb"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 1.1000, -0.0000)
+[node name="BombDisplay" parent="Bomb" instance=ExtResource("2")]

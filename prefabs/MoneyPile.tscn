@@ -1,0 +1,39 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/ItemTeardrop.tscn" id="2"]
+
+[node name="MoneyPile" type="Node3D"]
+
+[node name="MoneyPile" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -67.1700, 24.6000, 793.9700)
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "1ff2077553cbfbc45a23c26746bb92dd", "m_Name": {}, "m_EditorClassIdentifier": {}, "rendererMaterialPairs": [{"renderer": {"fileID": 2609969115042982999}, "pickedUpMaterial": "950c2a83aa746e34eae3e1b00ad210f5", "defaultMaterial": "950c2a83aa746e34eae3e1b00ad210f5"}, {"renderer": {"fileID": 1752427625854868034}, "pickedUpMaterial": "950c2a83aa746e34eae3e1b00ad210f5", "defaultMaterial": "950c2a83aa746e34eae3e1b00ad210f5"}, {"renderer": {"fileID": 3182588596132946260}, "pickedUpMaterial": "950c2a83aa746e34eae3e1b00ad210f5", "defaultMaterial": "950c2a83aa746e34eae3e1b00ad210f5"}, {"renderer": {"fileID": 3182588596132946260}, "pickedUpMaterial": "950c2a83aa746e34eae3e1b00ad210f5", "defaultMaterial": "950c2a83aa746e34eae3e1b00ad210f5"}], "renderers": [{"{fileID": "2609969115042982999}"}, {"{fileID": "1752427625854868034}"}, {"{fileID": "3182588596132946260}"}, {"{fileID": "273061148016876232}"}], "center": {"fileID": 5605572581541272125}}
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "854866c53b3ff0c42b32f9f915dfa65d", "m_Name": {}, "m_EditorClassIdentifier": {}, "maxVolume": 1}
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 1, "observableSearch": 2, "ObservedComponents": [{"{fileID": "8795059523513391437}"}, {"{fileID": "188009489783193485}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "45caef756d51fc541879f1250aca7fb2", "m_Name": {}, "m_EditorClassIdentifier": {}, "displays": [{"{fileID": "4555537691089767810}"}, {"{fileID": "239011649255029655}"}, {"{fileID": "3975041329898520705}"}, {"{fileID": "115095109597542463}"}], "moneyMap": {"serializedVersion": 2, "m_Curve": [{"serializedVersion": 3, "time": 0, "value": 0, "inSlope": 0, "outSlope": 0, "tangentMode": 0, "weightedMode": 0, "inWeight": 0, "outWeight": 0}, {"serializedVersion": 3, "time": 1, "value": 1, "inSlope": 2, "outSlope": 2, "tangentMode": 0, "weightedMode": 0, "inWeight": 0, "outWeight": 0}], "m_PreInfinity": 2, "m_PostInfinity": 2, "m_RotationOrder": 4}, "useSprite": "e9dff82264b70634f89d563e2897391b"}
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "854866c53b3ff0c42b32f9f915dfa65d", "m_Name": {}, "m_EditorClassIdentifier": {}, "maxVolume": 1}
+[node name="GenericGrabbable" type="Node3D" parent="MoneyPile"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "1ff2077553cbfbc45a23c26746bb92dd"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 5605572581541272102}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "5b29fbdda1620fa47982e9b15067bd06", "m_Name": {}, "m_EditorClassIdentifier": {}}
+[node name="ItemTeardrop" parent="MoneyPile" instance=ExtResource("2")]

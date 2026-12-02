@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cihm2qe8ejasc"]
+
+[resource]
+resource_name = "Material_001"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Material.001",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

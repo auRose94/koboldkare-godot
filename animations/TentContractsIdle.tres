@@ -1,0 +1,19 @@
+[gd_resource type="Animation" format=3]
+
+[resource]
+length = 8
+loop_mode = 1
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton3D:BuyBodySwapMachine")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 1.4, -22.2, -1.2, 4, 1, 1.4, 29.9, -1.2, 8, 1, 1.4, -22.2, -1.2)
+tracks/1/type = "position_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton3D:BuyDeliveryNetwork")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, -2.1, 18.8, -2.4, 4, 1, -2.1, -22.3, -2.4, 8, 1, -2.1, 18.8, -2.4)

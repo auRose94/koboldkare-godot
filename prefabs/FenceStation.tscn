@@ -1,0 +1,25 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="FenceStation" type="Node3D"]
+
+[node name="FenceStation" type="Node3D" parent="."]
+transform = Transform3D(-0.2448, -0.0000, 0.9696, 0.0000, 1.0000, 0.0000, -0.9696, -0.0000, -0.2448, -173.3520, 17.7180, -284.7340)
+[node name="PhotonView" type="Node3D" parent="FenceStation"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="FenceStation"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="FenceStation"]
+[node name="CollisionShape3D" parent="FenceStation/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="FenceStation1" type="Node3D" parent="FenceStation"]
+transform = Transform3D(-0.9391, -0.3102, -0.1479, -0.1431, -0.0384, 0.9890, -0.3124, 0.9499, -0.0084, 0.1060, 0.3290, 0.0310)
+[node name="AnimationStation" type="Node3D" parent="FenceStation/FenceStation1"]
+ script = ExtResource("2")
+[node name="FenceStation2" type="Node3D" parent="FenceStation"]
+transform = Transform3D(-0.9981, 0.0587, 0.0178, 0.0576, 0.9967, -0.0579, -0.0211, -0.0568, -0.9982, -0.0160, -0.6550, 0.2310)
+[node name="AnimationStation" type="Node3D" parent="FenceStation/FenceStation2"]
+ script = ExtResource("2")

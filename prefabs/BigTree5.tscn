@@ -1,0 +1,26 @@
+[gd_scene format=3 load_steps=6]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_New_Mtree_LOD2_New_Mtree_LOD2.gltf" id="1"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_New_Mtree_LOD3_New_Mtree_LOD3.gltf" id="2"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_New_Mtree_LOD0_New_Mtree_LOD0.gltf" id="3"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_New_Mtree_LOD4_New_Mtree_LOD4.gltf" id="4"]
+[ext_resource type="PackedScene" path="res://maps/construct/construct_New_Mtree_LOD1_New_Mtree_LOD1.gltf" id="5"]
+
+[node name="BigTree5" type="Node3D"]
+
+[node name="BigTree5" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD2" type="Node3D" parent="BigTree5"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD2_mesh" parent="BigTree5/New_Mtree_LOD2" instance=ExtResource("1")]
+[node name="New_Mtree_LOD3" type="Node3D" parent="BigTree5"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD3_mesh" parent="BigTree5/New_Mtree_LOD3" instance=ExtResource("2")]
+[node name="New_Mtree_LOD0" type="Node3D" parent="BigTree5"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD0_mesh" parent="BigTree5/New_Mtree_LOD0" instance=ExtResource("3")]
+[node name="New_Mtree_LOD4" type="Node3D" parent="BigTree5"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD4_mesh" parent="BigTree5/New_Mtree_LOD4" instance=ExtResource("4")]
+[node name="New_Mtree_LOD1" type="Node3D" parent="BigTree5"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="New_Mtree_LOD1_mesh" parent="BigTree5/New_Mtree_LOD1" instance=ExtResource("5")]

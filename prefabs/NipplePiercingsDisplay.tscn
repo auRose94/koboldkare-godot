@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="NipplePiercingsDisplay" type="Node3D"]
+
+[node name="NipplePiercingsDisplay" type="Node3D" parent="."]
+transform = Transform3D(2.0000, 0.0000, -0.0000, 0.0000, 2.0000, -0.0000, -0.0000, -0.0000, 2.0000, 0.0000, 0.0000, -0.0000)
+[node name="Cube" type="Node3D" parent="NipplePiercingsDisplay"]
+transform = Transform3D(0.1500, 0.0000, -0.0000, 0.0000, 0.0178, -0.0000, -0.0000, -0.0000, 0.1500, 0.0000, 0.0000, -0.0000)

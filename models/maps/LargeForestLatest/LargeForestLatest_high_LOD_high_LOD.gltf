@@ -1,0 +1,456 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Stuffs/Kobold (1)/KoboldModel/Armature/Hips/DickAttachPoint/Raael'sPenis(Clone)/butt_bold_dingy/high LOD",
+      "sourceObjectInstanceId": -73340,
+      "sourceMeshInstanceId": 257202,
+      "sourceMeshName": "high LOD",
+      "sourceMeshVertexCount": 31692,
+      "sourceBoundsCenter": {
+        "x": 197.827,
+        "y": 59.84859,
+        "z": 175.6802
+      },
+      "sourceBoundsSize": {
+        "x": 0.5415133,
+        "y": 0.5426037,
+        "z": 0.905197
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        9
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        1,
+        0.0003655926,
+        -2.50439e-05,
+        0,
+        -1.81899e-12,
+        -0.06834205,
+        -0.9976621,
+        0,
+        -0.0003664494,
+        0.9976619,
+        -0.06834205,
+        0,
+        5.456969e-12,
+        0.04973758,
+        -0.00692311,
+        1
+      ],
+      "children": [
+        1,
+        6
+      ]
+    },
+    {
+      "name": "penis1",
+      "matrix": [
+        0.9999998,
+        -2.377949e-07,
+        -0.0003664656,
+        0,
+        -0.0003655925,
+        0.06834194,
+        -0.9976617,
+        0,
+        2.528222e-05,
+        0.9976619,
+        0.06834194,
+        0,
+        -7.180492e-05,
+        -0.02719443,
+        -0.1959478,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "penis2",
+      "matrix": [
+        1,
+        1.1378e-11,
+        2.383603e-07,
+        0,
+        -1.125214e-11,
+        1,
+        -5.280542e-07,
+        0,
+        -2.383604e-07,
+        5.280544e-07,
+        1,
+        0,
+        -1.945383e-11,
+        0.0828336,
+        2.555918e-08,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "penis3",
+      "matrix": [
+        1,
+        -3.950225e-18,
+        2.842071e-14,
+        0,
+        2.936369e-18,
+        1,
+        5.645068e-07,
+        0,
+        -2.84206e-14,
+        -5.645069e-07,
+        1,
+        0,
+        -3.071808e-12,
+        0.1055871,
+        -1.616597e-08,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "penis4",
+      "matrix": [
+        1,
+        -5.347439e-19,
+        -1.058092e-18,
+        0,
+        -3.256345e-19,
+        1,
+        5.933421e-07,
+        0,
+        1.032062e-18,
+        -5.933422e-07,
+        1,
+        0,
+        -3.914334e-12,
+        0.1345443,
+        2.019324e-08,
+        1
+      ],
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "penis5",
+      "matrix": [
+        1,
+        -1.414647e-13,
+        -2.384186e-07,
+        0,
+        1.19998e-18,
+        1,
+        -5.933421e-07,
+        0,
+        2.384186e-07,
+        5.933422e-07,
+        1,
+        0,
+        -2.926187e-12,
+        0.1004557,
+        -1.623224e-08,
+        1
+      ]
+    },
+    {
+      "name": "balljoint",
+      "matrix": [
+        0.0002661888,
+        -0.6871457,
+        0.7265196,
+        0,
+        -0.0002520216,
+        -0.7265195,
+        -0.6871456,
+        0,
+        1,
+        -1.88133e-07,
+        -0.0003665671,
+        0,
+        -3.903105e-05,
+        -0.09860273,
+        -0.1065115,
+        1
+      ],
+      "children": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "L ball",
+      "matrix": [
+        0.8671151,
+        0.470495,
+        -0.1635421,
+        0,
+        -0.4966403,
+        0.8418173,
+        -0.2114051,
+        0,
+        0.03820754,
+        0.2645343,
+        0.9636193,
+        0,
+        2.02817e-08,
+        0.07184619,
+        -0.04999996,
+        1
+      ]
+    },
+    {
+      "name": "R ball",
+      "matrix": [
+        -0.8671151,
+        -0.4704952,
+        -0.1635427,
+        0,
+        -0.4966405,
+        0.841817,
+        0.2114052,
+        0,
+        0.03820797,
+        0.2645347,
+        -0.9636192,
+        0,
+        3.687735e-08,
+        0.07184617,
+        0.05000001,
+        1
+      ]
+    },
+    {
+      "name": "high LOD",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "high LOD",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Raaels penis D (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC3",
+      "min": [
+        -0.1157226,
+        -0.6851979,
+        -0.05147275
+      ],
+      "max": [
+        0.1157226,
+        0.06207237,
+        0.2517044
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 31692,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 31692,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 116832,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 9,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 380304,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 380304,
+      "byteLength": 380304,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 760608,
+      "byteLength": 253536,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1014144,
+      "byteLength": 253536,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1267680,
+      "byteLength": 507072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1774752,
+      "byteLength": 253536,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2028288,
+      "byteLength": 507072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2535360,
+      "byteLength": 233664,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2769024,
+      "byteLength": 576,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_high_LOD_high_LOD.bin",
+      "byteLength": 2769600
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/butt_bold_texture_dec254.png"
+    },
+    {
+      "uri": "textures/butt_bold_normal_map_dec255.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "high LOD_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

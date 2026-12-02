@@ -1,0 +1,19 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="FluidOutputNew" type="Node3D"]
+
+[node name="FluidOutputNew" type="Node3D" parent="."]
+transform = Transform3D(7.3770, 0.0000, -0.0000, 0.0000, -3.9999, 6.1985, -0.0000, -6.1985, -3.9999, 0.0000, 0.2390, 0.8350)
+[node name="MeshFlipbookDisplay" type="Node3D" parent="FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "05995933e42ef334bac262f5c1a0ec77"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4618134681551609977}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "05995933e42ef334bac262f5c1a0ec77", "m_Name": {}, "m_EditorClassIdentifier": {}, "meshFlipbookData": "908f641d307e2c44c9074884f5de23fb"}
+[node name="MeshFlipbookDisplay" type="Node3D" parent="FluidOutputNew"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "05995933e42ef334bac262f5c1a0ec77"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4618134681551609977}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "66adc8666425fae46a64be42f3c76e11", "m_Name": {}, "m_EditorClassIdentifier": {}, "localRootForward": Vector3(0, -1, 0), "localRootUp": Vector3(0, 0, 1), "localRootRight": Vector3(1, 0, 0), "rootBone": {"fileID": 1539078815767390631}, "targetRenderers": [{"renderer": {"fileID": 4274595427072518775}, "mask": -1}], "fluidLength": 5, "decalProjector": "0aedd8bc1c4736945999458791d86fe5", "decalProjectorSubtractive": "4728c092756adc6498992724834605ef", "splatter": {"fileID": 8835921756005040661}, "splatterSounds": "9002d9716d671ce4791acbdd2ae02ec3", "waterSpraySound": "c412be3f061972c4a9cc6b651b38b5cb", "waterRadiusCollision": 0.25, "body": {"fileID": 0}}
+[node name="Splatter" type="Node3D" parent="FluidOutputNew"]
+transform = Transform3D(0.1356, 0.0000, 0.0000, -0.0000, -0.1139, 0.0735, -0.0000, -0.0735, -0.1139, 0.0000, -0.0049, -0.0444)

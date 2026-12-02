@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Onahole/OnaholeDisplay",
+      "sourceObjectInstanceId": 10726,
+      "sourceMeshInstanceId": -10932,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 1514,
+      "sourceBoundsCenter": {
+        "x": 0,
+        "y": -3.223078e-10,
+        "z": -0.002703713
+      },
+      "sourceBoundsSize": {
+        "x": 0.4896855,
+        "y": 0.4896854,
+        "z": 0.6223453
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "OnaholeDisplay-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Seethrough",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3618724,
+          0.4061199,
+          0.7169812,
+          0.5019608
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.33
+      },
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1514,
+      "type": "VEC3",
+      "min": [
+        -0.2402857,
+        -0.5059193,
+        -0.2402857
+      ],
+      "max": [
+        0.2402857,
+        0.5128638,
+        0.2402857
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1514,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1514,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1514,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1514,
+      "type": "VEC4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18168,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18168,
+      "byteLength": 18168,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36336,
+      "byteLength": 12112,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48448,
+      "byteLength": 12112,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60560,
+      "byteLength": 24224,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Onahole_OnaholeDisplay_Cube.bin",
+      "byteLength": 84784
+    }
+  ]
+}

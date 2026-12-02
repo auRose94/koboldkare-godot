@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://gj8weecd86n1"]
+
+[resource]
+resource_name = "PlayerHomeWindowSunburst"
+cull_mode = 2
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "PlayerHomeWindowSunburst",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

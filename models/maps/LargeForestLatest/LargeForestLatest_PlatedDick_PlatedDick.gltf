@@ -1,0 +1,356 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/stations/Smexy/Stations/secondlayer/CrochRide/CrochRide/PlatedDick/PlatedDick/PlatedDick",
+      "sourceObjectInstanceId": 605954,
+      "sourceMeshInstanceId": 600596,
+      "sourceMeshName": "PlatedDick",
+      "sourceMeshVertexCount": 1572,
+      "sourceBoundsCenter": {
+        "x": 221.8915,
+        "y": 59.55751,
+        "z": 323.0401
+      },
+      "sourceBoundsSize": {
+        "x": 0.382843,
+        "y": 0.8237228,
+        "z": 0.4453735
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        5
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Hips",
+      "matrix": [
+        0.9999997,
+        -0.0007430746,
+        5.100836e-05,
+        0,
+        1.05847e-07,
+        -0.06834207,
+        -0.9976621,
+        0,
+        0.0007448232,
+        0.9976616,
+        -0.06834205,
+        0,
+        -1.579611e-08,
+        0.09183043,
+        -0.9254001,
+        1
+      ],
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Dick",
+      "matrix": [
+        0.9999997,
+        -0.0007424296,
+        0.0006862506,
+        0,
+        0.0007425294,
+        0.0786681,
+        -0.9969007,
+        0,
+        0.0006861427,
+        0.9969004,
+        0.0786686,
+        0,
+        7.267259e-05,
+        -0.07727703,
+        -0.09755377,
+        1
+      ]
+    },
+    {
+      "name": "BallJoint",
+      "matrix": [
+        0.999999,
+        -0.0002017732,
+        0.001461864,
+        0,
+        0.0002022658,
+        -0.9625192,
+        -0.2712129,
+        0,
+        0.001461794,
+        0.2712124,
+        -0.9625171,
+        0,
+        0.0001100488,
+        -0.1284789,
+        -0.1477283,
+        1
+      ],
+      "children": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Ball.L",
+      "matrix": [
+        0.9999991,
+        2.147889e-07,
+        0.001489853,
+        0,
+        -2.146957e-07,
+        1,
+        -1.181583e-07,
+        0,
+        -0.001489848,
+        5.902709e-08,
+        0.9999987,
+        0,
+        -0.05195086,
+        0.09774631,
+        0.0004211137,
+        1
+      ]
+    },
+    {
+      "name": "Ball.R",
+      "matrix": [
+        1,
+        4.305774e-08,
+        -1.64814e-08,
+        0,
+        -4.305957e-08,
+        1,
+        -1.326158e-07,
+        0,
+        1.656548e-08,
+        7.384804e-08,
+        0.9999999,
+        0,
+        0.05195016,
+        0.09774632,
+        0.000498497,
+        1
+      ]
+    },
+    {
+      "name": "PlatedDick",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "PlatedDick",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "PlatedDick",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC3",
+      "min": [
+        -0.1078855,
+        -0.5985378,
+        -0.9380092
+      ],
+      "max": [
+        0.1078855,
+        0.1317107,
+        -0.6229151
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 1572,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 1572,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 4320,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 5,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18864,
+      "byteLength": 18864,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37728,
+      "byteLength": 12576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50304,
+      "byteLength": 12576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 62880,
+      "byteLength": 25152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 88032,
+      "byteLength": 12576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 100608,
+      "byteLength": 25152,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 125760,
+      "byteLength": 8640,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 134400,
+      "byteLength": 320,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_PlatedDick_PlatedDick.bin",
+      "byteLength": 134720
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/PlatedDick_low_PlatedDick_AlbedoTransparency_dec15.png"
+    },
+    {
+      "uri": "textures/PlatedDick_low_PlatedDick_Normal_dec17.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "PlatedDick_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

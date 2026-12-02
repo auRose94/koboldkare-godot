@@ -1,0 +1,170 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "motel/PolyShape (22)",
+      "sourceObjectInstanceId": 333598,
+      "sourceMeshInstanceId": 322426,
+      "sourceMeshName": "pb_Mesh-1228010(Clone)(Clone)",
+      "sourceMeshVertexCount": 487,
+      "sourceBoundsCenter": {
+        "x": -303.0014,
+        "y": 4.477338,
+        "z": 129.6962
+      },
+      "sourceBoundsSize": {
+        "x": 30.03073,
+        "y": 0.0340786,
+        "z": 37.16067
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (22)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-1228010(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "fade",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.76,
+        "roughnessFactor": 0.5,
+        "emissiveFactor": [
+          3.067205,
+          0,
+          0.2993592
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 487,
+      "type": "VEC3",
+      "min": [
+        -26.19003,
+        -9.23001,
+        -0.1000782
+      ],
+      "max": [
+        0.3248254,
+        23.58005,
+        -0.06999353
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 487,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 487,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 487,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 487,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 876,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5844,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5844,
+      "byteLength": 5844,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11688,
+      "byteLength": 3896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15584,
+      "byteLength": 3896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19480,
+      "byteLength": 7792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27272,
+      "byteLength": 1752,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Overpass69_PolyShape__22__pb_Mesh-1228010_Clone__Clone_.bin",
+      "byteLength": 29024
+    }
+  ]
+}

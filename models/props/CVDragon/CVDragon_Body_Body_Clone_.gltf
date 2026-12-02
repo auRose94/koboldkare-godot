@@ -1,0 +1,248 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CVDragon/CVDragon/Body",
+      "sourceObjectInstanceId": 67932,
+      "sourceMeshInstanceId": -11710,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 31090,
+      "sourceBoundsCenter": {
+        "x": -9.237933e-07,
+        "y": 0.526599,
+        "z": -1.666264
+      },
+      "sourceBoundsSize": {
+        "x": 2.671121,
+        "y": 4.059674,
+        "z": 5.840976
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DragonBody",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5527864,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Eyes",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC3",
+      "min": [
+        -1.325948,
+        -0.6841979,
+        -2.317591
+      ],
+      "max": [
+        1.325948,
+        4.476357,
+        0.00497778
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 31090,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 119346,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 5760,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 373080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 373080,
+      "byteLength": 373080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 746160,
+      "byteLength": 248720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 994880,
+      "byteLength": 248720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1243600,
+      "byteLength": 248720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1492320,
+      "byteLength": 497440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1989760,
+      "byteLength": 238692,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2228452,
+      "byteLength": 11520,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "CVDragon_Body_Body_Clone_.bin",
+      "byteLength": 2239972
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/DragonTexure_dec1.png"
+    },
+    {
+      "uri": "textures/DragonNormals_dec3.png"
+    },
+    {
+      "uri": "textures/KoboldEye_OpenGLNormal_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

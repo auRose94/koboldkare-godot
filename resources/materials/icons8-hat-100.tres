@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://brpnekq0alhsb"]
+
+[ext_resource type="Texture2D" uid="uid://q33aewv0381n" path="res://textures/0dd493d1491c02128ddcecc0dee288219bb8734a.png" id="1_iscw0"]
+
+[resource]
+resource_name = "icons8-hat-100"
+transparency = 2
+alpha_scissor_threshold = 0.7
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_iscw0")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "icons8-hat-100",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

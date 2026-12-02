@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2sthp5gk5r8g"]
+
+[resource]
+resource_name = "tinted_glass"
+cull_mode = 2
+roughness = 0.15
+metadata/extras = {
+"unityMaterial": "tinted_glass",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

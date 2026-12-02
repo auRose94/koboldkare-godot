@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dslsm1coqml80"]
+
+[ext_resource type="Texture2D" uid="uid://cy6wce2tachai" path="res://textures/e7678a8d72d2082e49518c597e35cbbf5f23e30f.png" id="1_7hcwl"]
+
+[resource]
+resource_name = "icons8-eggplant-100"
+transparency = 2
+alpha_scissor_threshold = 0.7
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_7hcwl")
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "icons8-eggplant-100",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

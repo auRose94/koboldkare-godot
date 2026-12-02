@@ -1,0 +1,29 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="WaterStreamWaterfall" type="Node3D"]
+
+[node name="WaterStreamWaterfall" type="Node3D" parent="."]
+transform = Transform3D(-0.2588, 0.0000, -0.9659, 0.0000, 1.0000, -0.0000, 0.9659, -0.0000, -0.2588, 3.4800, 9.3900, -2.5700)
+[node name="WaterStream__1_" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(3.0488, 0.1591, 0.0052, -0.0000, 0.0123, -0.9998, -0.8169, 0.5936, 0.0194, -5.0220, -9.6100, -27.6402)
+[node name="Audio_Source" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(0.9659, -0.0000, 0.2588, 0.0000, 1.0000, 0.0000, -0.2588, -0.0000, 0.9659, 0.1200, -7.6500, -8.3400)
+[node name="AmbienceAudio" type="Node3D" parent="WaterStreamWaterfall/Audio_Source"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "c904f963ce8722447893b41359ef6aab"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 1437078633971756642}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "c904f963ce8722447893b41359ef6aab", "m_Name": {}, "m_EditorClassIdentifier": {}, "shouldInterruptMusic": 0}
+[node name="WaterStream" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Waterfall" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(-0.8498, -0.0000, -0.0000, -0.0000, -0.0000, -1.0000, -0.0000, 1.0000, -0.0000, -0.0000, -0.0600, 0.0000)
+[node name="Waterfall" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Brook" type="Node3D" parent="WaterStreamWaterfall"]
+transform = Transform3D(0.6830, -0.6830, 0.2588, 0.7071, 0.7071, -0.0000, -0.1830, 0.1830, 0.9659, 1.4800, -7.3200, -8.7000)
+[node name="AmbienceAudio" type="Node3D" parent="WaterStreamWaterfall/Brook"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "c904f963ce8722447893b41359ef6aab"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 7844338092910286426}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "c904f963ce8722447893b41359ef6aab", "m_Name": {}, "m_EditorClassIdentifier": {}, "shouldInterruptMusic": 0}

@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/dick.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/db8b68d82c2b7af235d9bf577c4e8e612c5ee5de.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/e3fceacec72ea7a74fc8f218f4d6b300a080ea90.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/b5c19dcdef0604a57da595de2e225879015aa2a6.png" id="5_tex"]
+
+[resource]
+resource_name = "PlatedDick"
+shader = ExtResource("1_shader")
+shader_parameter/_StartClip = 0.0
+shader_parameter/_EndClip = 0.0
+shader_parameter/_SquashStretchCorrection = 1.0
+shader_parameter/_DistanceToHole = 0.0
+shader_parameter/_DickWorldLength = 1.0
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_BumpMap = ExtResource("5_tex")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.0, 0.5, 0.5, 0.5)
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

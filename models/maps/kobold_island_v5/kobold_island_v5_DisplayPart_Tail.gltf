@@ -1,0 +1,178 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "1AllMyMain/1GamePrefabs/KoboldShops (1)/Purchasable (24)/Display/DisplayPart",
+      "sourceObjectInstanceId": -44460,
+      "sourceMeshInstanceId": 106934,
+      "sourceMeshName": "Tail",
+      "sourceMeshVertexCount": 5143,
+      "sourceBoundsCenter": {
+        "x": 18.53394,
+        "y": -1.787143,
+        "z": 64.82457
+      },
+      "sourceBoundsSize": {
+        "x": 1.382732,
+        "y": 0.2942376,
+        "z": 0.3591643
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Tail",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Deuz_body2Side(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 5143,
+      "type": "VEC3",
+      "min": [
+        -0.1567286,
+        0.9242524,
+        0.1993432
+      ],
+      "max": [
+        0.1466057,
+        1.21849,
+        1.373662
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 5143,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 5143,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 5143,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 8964,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 61716,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 61716,
+      "byteLength": 61716,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 123432,
+      "byteLength": 41144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 164576,
+      "byteLength": 82288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 246864,
+      "byteLength": 17928,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kobold_island_v5_DisplayPart_Tail.bin",
+      "byteLength": 264792
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TwoEars_Paint_Body_AlbedoTransparency_dec316.png"
+    },
+    {
+      "uri": "textures/TwoEars_Paint_Body_Normal_dec317.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

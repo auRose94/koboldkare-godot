@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b2gw6forbx7di"]
+
+[resource]
+resource_name = "MyTreeBark"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.5937676, 0.48713154, 0.43293178, 1)
+roughness = 0.889
+metadata/extras = {
+"unityMaterial": "MyTreeBark",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

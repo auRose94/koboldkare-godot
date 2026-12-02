@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://3jb2v1fs837p"]
+
+[ext_resource type="Shader" uid="uid://du2yqwoynlujm" path="res://KoboldKare/Shaders/foliage.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" uid="uid://cp0tdnuvthkqv" path="res://textures/6bdd16dfe54c8eaffbf743211ee80d12741b016b.png" id="2_tex"]
+
+[resource]
+resource_name = "Foliage"
+render_priority = 0
+shader = ExtResource("1_shader")
+shader_parameter/_BaseColorMap = ExtResource("2_tex")
+shader_parameter/_AlphaClip = 0.5
+shader_parameter/_BaseColorMap_ST = Vector4(1, 1, 0, 0)
+shader_parameter/_ColorBoost = Color(1.25, 1.25, 1.15, 1)

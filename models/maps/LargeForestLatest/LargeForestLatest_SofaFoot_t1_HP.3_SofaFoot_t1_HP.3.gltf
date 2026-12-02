@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/stations/Smexy/Stations/secondlayer/LoungueChair/Chaise_HP_t1/SofaFoot_t1_HP.3",
+      "sourceObjectInstanceId": 604094,
+      "sourceMeshInstanceId": 600696,
+      "sourceMeshName": "SofaFoot_t1_HP.3",
+      "sourceMeshVertexCount": 26,
+      "sourceBoundsCenter": {
+        "x": 137.532,
+        "y": 59.28735,
+        "z": 237.4014
+      },
+      "sourceBoundsSize": {
+        "x": 0.164032,
+        "y": 0.119709,
+        "z": 0.164032
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "SofaFoot_t1_HP.3-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SofaFoot_t1_HP.3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Wood",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.4199903,
+          0.1776025,
+          0.02364161,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.7352941
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 26,
+      "type": "VEC3",
+      "min": [
+        0.2448046,
+        -0.541311,
+        -1.05546
+      ],
+      "max": [
+        0.3645148,
+        -0.4216007,
+        -0.9357501
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 26,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 26,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 26,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 66,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 312,
+      "byteLength": 312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 624,
+      "byteLength": 208,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 832,
+      "byteLength": 416,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1248,
+      "byteLength": 132,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_SofaFoot_t1_HP.3_SofaFoot_t1_HP.3.bin",
+      "byteLength": 1380
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="Lightning" type="Node3D"]
+
+[node name="Lightning" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, 8.3000)
+[node name="node" type="Node3D" parent="Lightning"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "cdafc37f32b176349b1684c4455b98e9"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 3943474332033452073}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "cdafc37f32b176349b1684c4455b98e9", "m_Name": {}, "m_EditorClassIdentifier": {}, "m_ExecuteInEditor": 1, "m_Bindings": [{"{fileID": "3943474332033452072}"}], "m_VisualEffect": {"fileID": 3943474332033452245}}
+[node name="node" type="Node3D" parent="Lightning"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "cdafc37f32b176349b1684c4455b98e9"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 3943474332033452073}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "0aced9b4eba4d7645a05712c9ac166a3", "m_Name": {}, "m_EditorClassIdentifier": {}, "PositionMapProperty": {"m_Name": "PositionMap"}, "PositionCountProperty": {"m_Name": "PositionCount"}, "Targets": [{"{fileID": "3943474331431220470}"}, {"{fileID": "3943474330334178109}"}, {"{fileID": "3943474331341136193}"}, {"{fileID": "3943474331295492392}"}, {"{fileID": "3943474331527568072}"}, {"{fileID": "3943474332086869946}"}, {"{fileID": "3943474330257974794}"}, {"{fileID": "3943474332068204090}"}], "EveryFrame": 0}
+[node name="Lighting_P6" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 2.8120, 3.1500, 0.1000)
+[node name="Lighting_P1" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 13.4100, 0.1500)
+[node name="Lighting_P3" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.1190, 8.4400, -0.1700)
+[node name="Lighting_P2" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.9500, 11.2259, 1.1638)
+[node name="Lighting_P0" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 16.1200, 1.5800)
+[node name="Lighting_P4" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.2100, 7.2700, 0.4000)
+[node name="Lighting_P7" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.2200, 0.0900, -0.4000)
+[node name="Lighting_P5" type="Node3D" parent="Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.4100, 5.2900, -0.5800)

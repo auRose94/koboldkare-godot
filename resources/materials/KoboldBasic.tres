@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/kobold_basic.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/8f9334a85a6bb68226c214288689a9bf79fb6fca.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/820888ce8cbb3e4ce4482e123705fae71e0105c4.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/f8a1aa0e72a00ed88d0514244596e004b1170760.png" id="5_tex"]
+
+[resource]
+resource_name = "KoboldBasic"
+shader = ExtResource("1_shader")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.0, 0.5, 0.5, 0.5)
+shader_parameter/_BaseColorMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_NormalMap = ExtResource("5_tex")
+shader_parameter/_BaseColorMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_NormalMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

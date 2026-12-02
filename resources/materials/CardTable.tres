@@ -1,0 +1,26 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkeigw6xuisfr"]
+
+[ext_resource type="Texture2D" uid="uid://c5krtdoqfh7qo" path="res://textures/69b680f2c3d54c402778774061391fe95839f1c6.png" id="1_258uy"]
+[ext_resource type="Texture2D" uid="uid://c8dxs01ic8uwt" path="res://textures/11eb1bca3c7e0789a4fd32fd8f93bef2f49fc141.png" id="2_h0mtn"]
+[ext_resource type="Texture2D" uid="uid://dmgxr7vgkfb5d" path="res://textures/37d4cbf66cf720329db9a68030aede784f85b9a4.png" id="3_c6ed0"]
+
+[resource]
+resource_name = "CardTable"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_258uy")
+metallic_texture = ExtResource("2_h0mtn")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_h0mtn")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_c6ed0")
+metadata/extras = {
+"unityMaterial": "CardTable",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

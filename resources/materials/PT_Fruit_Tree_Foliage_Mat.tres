@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bp7bbhlnphjvl"]
+
+[ext_resource type="Texture2D" uid="uid://cyuso3lq2705q" path="res://textures/640b1fbb6fba0e30d87a567c12566904b0a5feae.png" id="1_7smkt"]
+
+[resource]
+resource_name = "PT_Fruit_Tree_Foliage_Mat"
+transparency = 2
+alpha_scissor_threshold = 0.499
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.6274484, 0.85595924, 0.971323, 1)
+albedo_texture = ExtResource("1_7smkt")
+metadata/extras = {
+"unityMaterial": "PT_Fruit_Tree_Foliage_Mat",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

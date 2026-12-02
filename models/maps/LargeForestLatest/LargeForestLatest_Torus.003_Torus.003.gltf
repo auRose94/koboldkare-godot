@@ -1,0 +1,144 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stuffs/SecondArea/LeatherChair/Torus.003",
+      "sourceObjectInstanceId": 601126,
+      "sourceMeshInstanceId": 600652,
+      "sourceMeshName": "Torus.003",
+      "sourceMeshVertexCount": 2647,
+      "sourceBoundsCenter": {
+        "x": 562.7355,
+        "y": 41.67292,
+        "z": 418.7837
+      },
+      "sourceBoundsSize": {
+        "x": 0.48102,
+        "y": 0.6861629,
+        "z": 0.4810381
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Torus.003-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Torus.003",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Greybox",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2647,
+      "type": "VEC3",
+      "min": [
+        -0.02698379,
+        -0.01987721,
+        -0.03615703
+      ],
+      "max": [
+        0.02645346,
+        0.03817729,
+        0.01633782
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2647,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2647,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 10368,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 31764,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31764,
+      "byteLength": 31764,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63528,
+      "byteLength": 42352,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 105880,
+      "byteLength": 20736,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_Torus.003_Torus.003.bin",
+      "byteLength": 126616
+    }
+  ]
+}

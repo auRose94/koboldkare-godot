@@ -1,0 +1,168 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "1AllMyMain/1GamePrefabs/KoboldShops/Purchasable (24)/Display/DisplayPart",
+      "sourceObjectInstanceId": -44328,
+      "sourceMeshInstanceId": 224980,
+      "sourceMeshName": "Hands",
+      "sourceMeshVertexCount": 4590,
+      "sourceBoundsCenter": {
+        "x": 18.99053,
+        "y": -1.842432,
+        "z": 73.07149
+      },
+      "sourceBoundsSize": {
+        "x": 1.340282,
+        "y": 0.1929725,
+        "z": 0.2343607
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DisplayPart-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Hands",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "NT_Main(Clone)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4590,
+      "type": "VEC3",
+      "min": [
+        -0.6670195,
+        0.9295972,
+        -0.1544129
+      ],
+      "max": [
+        0.6670196,
+        1.12257,
+        0.02554402
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4590,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4590,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4590,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 22188,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 55080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55080,
+      "byteLength": 55080,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110160,
+      "byteLength": 36720,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 146880,
+      "byteLength": 73440,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 220320,
+      "byteLength": 44376,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kobold_island_v5_DisplayPart_Hands.bin",
+      "byteLength": 264696
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Tasque_Manager_Texture_dec254.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

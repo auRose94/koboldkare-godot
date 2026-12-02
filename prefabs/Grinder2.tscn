@@ -1,0 +1,38 @@
+[gd_scene format=3 load_steps=6]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/GrinderManager.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/FluidOutputNew.tscn" id="3"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(0.764462, 0.474784, 0.653789)
+[sub_resource type="BoxShape3D" id="sh2"]
+size = Vector3(0.957502, 1.78604, 1.61507)
+
+[node name="Grinder2" type="Node3D"]
+
+[node name="Grinder2" type="Node3D" parent="."]
+transform = Transform3D(0.0393, 0.0000, -0.9992, 0.0000, 1.0000, -0.0000, 0.9992, -0.0000, 0.0393, -26.8100, 0.4600, -21.9400)
+[node name="GrinderManager" type="Node3D" parent="Grinder2"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="Grinder2"]
+[node name="CollisionShape3D" parent="Grinder2/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="GrinderManager" type="Node3D" parent="Grinder2"]
+ script = ExtResource("1")
+[node name="GrinderManager" type="Node3D" parent="Grinder2"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="Grinder2"]
+[node name="CollisionShape3D" parent="Grinder2/BoxCollider"]
+ shape = SubResource("sh2")
+[node name="GrinderSound" type="Node3D" parent="Grinder2"]
+transform = Transform3D(0.8260, 0.0000, -0.0000, 0.0000, 0.8260, -0.0000, -0.0000, -0.0000, 0.8260, -0.4200, 1.2200, -0.2000)
+[node name="GrinderCylinder2" type="Node3D" parent="Grinder2"]
+transform = Transform3D(0.6608, -0.0000, -0.0000, 0.0000, -0.0000, -0.6608, 0.0000, 0.6608, -0.0000, -0.7650, 1.2770, -0.0348)
+[node name="GrinderFrame" type="Node3D" parent="Grinder2"]
+transform = Transform3D(0.6608, -0.0000, -0.0000, 0.0000, -0.0000, -0.6608, 0.0000, 0.6608, -0.0000, -0.1425, -0.0025, -0.0678)
+[node name="GrinderCylinder" type="Node3D" parent="Grinder2"]
+transform = Transform3D(0.6608, -0.0000, -0.0000, 0.0000, -0.0000, -0.6608, 0.0000, 0.6608, -0.0000, -0.1197, 1.2770, -0.0348)
+[node name="AnimationStation" type="Node3D" parent="Grinder2"]
+transform = Transform3D(-0.1398, 0.0000, -0.9902, 0.0000, 1.0000, -0.0000, 0.9902, -0.0000, -0.1398, -1.1900, 0.0260, -2.0700)
+[node name="AnimationStation" type="Node3D" parent="Grinder2/AnimationStation"]
+ script = ExtResource("2")
+[node name="FluidOutputNew" parent="Grinder2" instance=ExtResource("3")]

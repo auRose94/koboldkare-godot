@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://60aga0cw02t5"]
+
+[resource]
+resource_name = "submesh_10"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0

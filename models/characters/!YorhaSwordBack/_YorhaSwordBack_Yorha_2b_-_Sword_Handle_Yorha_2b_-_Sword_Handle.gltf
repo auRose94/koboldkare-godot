@@ -1,0 +1,405 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "!YorhaSwordBack/Yorha 2b - Sword Handle",
+      "sourceObjectInstanceId": 301804,
+      "sourceMeshInstanceId": -9898,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 4230,
+      "sourceBoundsCenter": {
+        "x": 0,
+        "y": 0.2088347,
+        "z": -2.980232e-08
+      },
+      "sourceBoundsSize": {
+        "x": 0.1278555,
+        "y": 0.4389534,
+        "z": 0.2287022
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        8
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "handle",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6.123234e-17,
+        -1,
+        0,
+        0,
+        1,
+        6.123234e-17,
+        0,
+        0,
+        1.557104e-17,
+        -0.2542944,
+        1
+      ],
+      "children": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "name": "blade1",
+      "matrix": [
+        1,
+        -4.763674e-09,
+        -2.383709e-07,
+        0,
+        8.881784e-16,
+        0.9998004,
+        -0.0199803,
+        0,
+        2.384185e-07,
+        0.0199803,
+        0.9998004,
+        0,
+        0,
+        0.1763808,
+        -2.637125e-17,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "blade2",
+      "matrix": [
+        1,
+        7.654177e-09,
+        1.228823e-10,
+        0,
+        -7.654177e-09,
+        0.9994845,
+        0.03210395,
+        0,
+        1.229391e-10,
+        -0.03210396,
+        0.9994845,
+        0,
+        -4.348063e-16,
+        0.2507954,
+        -9.349663e-10,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "blade3",
+      "matrix": [
+        1,
+        1.322115e-08,
+        3.668295e-10,
+        0,
+        -1.322115e-08,
+        0.9984613,
+        0.05545352,
+        0,
+        3.66858e-10,
+        -0.05545353,
+        0.9984614,
+        0,
+        2.037109e-15,
+        0.2507637,
+        -8.334857e-09,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "blade4",
+      "matrix": [
+        1,
+        2.217837e-08,
+        1.033761e-09,
+        0,
+        -2.217836e-08,
+        0.9956639,
+        0.09302283,
+        0,
+        1.033817e-09,
+        -0.09302285,
+        0.9956639,
+        0,
+        -2.120925e-15,
+        0.2513194,
+        8.037928e-09,
+        1
+      ]
+    },
+    {
+      "name": "swordring1",
+      "matrix": [
+        1,
+        -3.376388e-07,
+        2.964454e-07,
+        0,
+        1.005989e-08,
+        -0.6427885,
+        -0.7660438,
+        0,
+        4.491978e-07,
+        0.7660437,
+        -0.6427885,
+        0,
+        1.578121e-10,
+        -0.2104782,
+        -0.00169926,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "swordring2",
+      "matrix": [
+        1,
+        -3.252657e-08,
+        -9.232267e-10,
+        0,
+        3.237564e-08,
+        0.9974033,
+        -0.07201617,
+        0,
+        3.263225e-09,
+        0.07201605,
+        0.9974034,
+        0,
+        -1.165938e-09,
+        0.02488752,
+        0.0008230492,
+        1
+      ]
+    },
+    {
+      "name": "ring",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        4.180604e-08,
+        0.2460147,
+        2.431787e-09,
+        1
+      ]
+    },
+    {
+      "name": "Yorha 2b - Sword Handle",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Suit",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.8585786,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC3",
+      "min": [
+        -0.06392775,
+        -0.1143511,
+        -0.4283114
+      ],
+      "max": [
+        0.06392775,
+        0.1143511,
+        0.001237408
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4230,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 12744,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 8,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 50760,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50760,
+      "byteLength": 50760,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 101520,
+      "byteLength": 33840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 135360,
+      "byteLength": 33840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 169200,
+      "byteLength": 67680,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 236880,
+      "byteLength": 25488,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 262368,
+      "byteLength": 512,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "_YorhaSwordBack_Yorha_2b_-_Sword_Handle_Yorha_2b_-_Sword_Handle.bin",
+      "byteLength": 262880
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/2BSuit_BaseColor_dec1.png"
+    },
+    {
+      "uri": "textures/2BSuit_Normal_Wet_Socks_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 6,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

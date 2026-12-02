@@ -1,0 +1,363 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "TagPet/TagDisplay/CollarTag_FBX/BCTag",
+      "sourceObjectInstanceId": 54704,
+      "sourceMeshInstanceId": -11366,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 550,
+      "sourceBoundsCenter": {
+        "x": -0.00128442,
+        "y": -0.09266326,
+        "z": 0.1546799
+      },
+      "sourceBoundsSize": {
+        "x": 0.07327686,
+        "y": 0.0918728,
+        "z": 0.01793378
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CollarRoot",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.01480222,
+        0,
+        1
+      ],
+      "children": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Bell.R",
+      "matrix": [
+        -0.1492829,
+        -0.7290303,
+        0.668004,
+        0,
+        0.05891773,
+        -0.6809321,
+        -0.7299725,
+        0,
+        0.9870372,
+        -0.06961513,
+        0.1446043,
+        0,
+        0.008696763,
+        0.02486194,
+        -0.07115099,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Bell.R.001",
+      "matrix": [
+        0.9999999,
+        -4.828374e-07,
+        1.807602e-07,
+        0,
+        4.277938e-07,
+        1,
+        4.336575e-08,
+        0,
+        -2.228982e-07,
+        -4.990605e-08,
+        1,
+        0,
+        4.926712e-09,
+        0.02098399,
+        -5.337196e-09,
+        1
+      ]
+    },
+    {
+      "name": "Bell.L",
+      "matrix": [
+        -0.8547385,
+        0.5031719,
+        -0.1274379,
+        0,
+        -0.3034565,
+        -0.6835976,
+        -0.6637836,
+        0,
+        -0.4211135,
+        -0.5286894,
+        0.7369881,
+        0,
+        -0.00608452,
+        0.02560961,
+        -0.07147886,
+        1
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Bell.L.001",
+      "matrix": [
+        0.9999999,
+        -1.138761e-08,
+        2.134883e-07,
+        0,
+        -4.721886e-08,
+        0.9999999,
+        -1.705282e-07,
+        0,
+        -2.369133e-07,
+        4.247808e-07,
+        0.9999998,
+        0,
+        -3.28106e-09,
+        0.02098428,
+        2.439107e-08,
+        1
+      ]
+    },
+    {
+      "name": "CollarTag",
+      "matrix": [
+        -0.9998075,
+        0.01452048,
+        -0.01319547,
+        0,
+        -0.01452175,
+        -0.9998945,
+        0,
+        0,
+        -0.01319407,
+        0.0001916213,
+        0.9999129,
+        0,
+        0.0001076958,
+        -0.01666324,
+        -0.07733999,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "CollarTag.001",
+      "matrix": [
+        1,
+        1.025733e-08,
+        -4.023314e-07,
+        0,
+        -1.029436e-08,
+        1,
+        -9.691712e-11,
+        0,
+        4.030908e-07,
+        1.080883e-10,
+        0.9999999,
+        0,
+        -3.084608e-10,
+        0.03600447,
+        -4.803529e-09,
+        1
+      ]
+    },
+    {
+      "name": "BCTag",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tag_pet",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9058824,
+          0.8627451,
+          0.8352941,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC3",
+      "min": [
+        -0.03773133,
+        -0.1379788,
+        -0.1636468
+      ],
+      "max": [
+        0.03479756,
+        -0.04672686,
+        -0.1457131
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 550,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1428,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 7,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 6600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6600,
+      "byteLength": 6600,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13200,
+      "byteLength": 4400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17600,
+      "byteLength": 8800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26400,
+      "byteLength": 2856,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29256,
+      "byteLength": 448,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "TagPet_BCTag_BCTag.bin",
+      "byteLength": 29704
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TAGS_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 5,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

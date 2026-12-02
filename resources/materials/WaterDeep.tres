@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cr1axp6ye82sd"]
+
+[resource]
+resource_name = "WaterDeep"
+transparency = 2
+alpha_scissor_threshold = 0.499
+alpha_antialiasing_mode = 0
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.3912591, 0.5433773, 0.63304716, 0.6862745)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "WaterDeep",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

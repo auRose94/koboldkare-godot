@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1hs527migcc6"]
+
+[resource]
+resource_name = "decal_scratchesLarge"
+transparency = 1
+albedo_color = Color(0.5, 0.5, 0.5, 1)

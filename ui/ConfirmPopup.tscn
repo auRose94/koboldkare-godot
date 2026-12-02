@@ -1,0 +1,210 @@
+[gd_scene load_steps=5]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/Background.69fe8680a9.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_question.d0d0670a64.png" id="tex_2"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_stop.5341e69d6e.png" id="tex_3"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_checkmark.e0be75262b.png" id="tex_4"]
+
+[node name="ConfirmPopup" type="Node"]
+
+[node name="ConfirmPopup" type="CanvasLayer" parent="."]
+
+; unity scripts: GraphicRaycaster, Popup
+[node name="ConfirmPopup" type="Control" parent="ConfirmPopup"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: GraphicRaycaster
+[node name="Overlay" type="TextureRect" parent="ConfirmPopup/ConfirmPopup"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+self_modulate = Color(0, 0, 0, 0.902)
+
+; unity scripts: GraphicRaycaster, ContentSizeFitter
+[node name="Container" type="VBoxContainer" parent="ConfirmPopup/ConfirmPopup"]
+anchor_left = 0.25
+anchor_top = 0.25
+anchor_right = 0.75
+anchor_bottom = 0.75
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+alignment = BoxContainer.ALIGNMENT_BEGIN
+mouse_filter = 1
+self_modulate = Color(0, 0, 0, 0.8)
+
+[node name="_Background" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+self_modulate = Color(0, 0, 0, 0.8)
+
+[node name="TopPanel" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.218, 0.56, 0.981, 1)
+
+[node name="Icon" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container/TopPanel"]
+anchor_left = 0
+anchor_top = 0.5
+anchor_right = 0
+anchor_bottom = 0.5
+offset_left = 10
+offset_top = -25
+offset_right = 60
+offset_bottom = 25
+pivot_offset = Vector2(0, 25)
+mouse_filter = 0
+texture = ExtResource("tex_2")
+expand_mode = 1
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Title" type="Label" parent="ConfirmPopup/ConfirmPopup/Container/TopPanel"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 71.4
+offset_top = 51.75
+offset_right = -10
+offset_bottom = 31.75
+pivot_offset = Vector2(-0, 0)
+mouse_filter = 2
+text = "Are you sure?"
+theme_override_font_sizes_normal = 46
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: ContentSizeFitter
+[node name="OptionsDisplay" type="VBoxContainer" parent="ConfirmPopup/ConfirmPopup/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = BoxContainer.ALIGNMENT_BEGIN
+theme_override_constants/separation = 10
+mouse_filter = 1
+
+; unity scripts: TextRTLFixer
+[node name="Description" type="Label" parent="ConfirmPopup/ConfirmPopup/Container/OptionsDisplay"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+text = "This will destroy your files!"
+theme_override_font_sizes_normal = 48
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+[node name="BottomPanel" type="HBoxContainer" parent="ConfirmPopup/ConfirmPopup/Container"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = BoxContainer.ALIGNMENT_BEGIN
+theme_override_constants/separation = 26
+mouse_filter = 1
+
+; unity scripts: ButtonMouseOver, ActionButtonListener
+[node name="CancelButton" type="Button" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+flat = true
+self_modulate = Color(1, 0.491, 0.467, 0.298)
+
+[node name="_Graphic" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/CancelButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(1, 0.491, 0.467, 0.298)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/CancelButton"]
+anchor_left = 0.15
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 16
+offset_top = 8
+offset_right = -16
+offset_bottom = -8
+mouse_filter = 2
+text = "Cancel\n"
+theme_override_font_sizes_normal = 32
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+[node name="Icon" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/CancelButton"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.15
+anchor_bottom = 1
+offset_left = 4
+offset_top = 8
+offset_right = -4
+offset_bottom = -8
+mouse_filter = 2
+texture = ExtResource("tex_3")
+expand_mode = 1
+
+; unity scripts: ButtonMouseOver, CreateRoomOnPress, StealFocus
+[node name="OkayButton" type="Button" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+flat = true
+self_modulate = Color(0.467, 0.706, 1, 0.298)
+
+[node name="_Graphic" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/OkayButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_1")
+expand_mode = 1
+self_modulate = Color(0.467, 0.706, 1, 0.298)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Label" type="Label" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/OkayButton"]
+anchor_left = 0.15
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 16
+offset_top = 8
+offset_right = -16
+offset_bottom = -8
+mouse_filter = 2
+text = "Okay"
+theme_override_font_sizes_normal = 32
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 1
+
+[node name="Icon" type="TextureRect" parent="ConfirmPopup/ConfirmPopup/Container/BottomPanel/OkayButton"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 0.15
+anchor_bottom = 1
+offset_left = 4
+offset_top = 8
+offset_right = -4
+offset_bottom = -8
+mouse_filter = 2
+texture = ExtResource("tex_4")
+expand_mode = 1
+

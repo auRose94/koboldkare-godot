@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cyh1xanuyjx0y"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/19560e81467825a43f661947c64109deff459d06.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/f3aa3db7bde1d944893cda0ce5e014b1f06bb623.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/ba99106e0544e390eab8fda1d63ae8bd3ba76366.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/5b2e3ab008c8213fa9f1d55756409ce720b51e69.png" id="6_tex"]
+
+[resource]
+resource_name = "BedPBRMat"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 0.5
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

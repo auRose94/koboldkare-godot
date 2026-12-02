@@ -1,0 +1,272 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Doublesidedildo/DoubleSidedDildo/DoubleSideDildoR",
+      "sourceObjectInstanceId": 312564,
+      "sourceMeshInstanceId": 312574,
+      "sourceMeshName": "DoubleSideDildoR",
+      "sourceMeshVertexCount": 1224,
+      "sourceBoundsCenter": {
+        "x": 0.03870793,
+        "y": 0.9142669,
+        "z": -0.07921427
+      },
+      "sourceBoundsSize": {
+        "x": 0.1071932,
+        "y": 0.2235901,
+        "z": 0.3743498
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "DoubleSideDildoJointsR",
+      "matrix": [
+        2.149875e-16,
+        0.1330744,
+        0.991106,
+        0,
+        1.139485e-16,
+        -0.9911062,
+        0.1330744,
+        0,
+        1,
+        8.43257e-17,
+        -2.282391e-16,
+        0,
+        -9.926167e-24,
+        0.5509441,
+        -0.001052545,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "joint9",
+      "matrix": [
+        2.31156e-15,
+        1.017237e-16,
+        -1,
+        0,
+        -0.1330744,
+        0.991106,
+        -2.067904e-16,
+        0,
+        0.9911062,
+        0.1330744,
+        2.304538e-15,
+        0,
+        0.3225553,
+        -5.905627e-09,
+        -6.934546e-17,
+        1
+      ]
+    },
+    {
+      "name": "DoubleSideDildoR",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "DoubleSideDildoR",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 4,
+            "WEIGHTS_0": 5
+          },
+          "indices": 6,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Dildos",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1224,
+      "type": "VEC3",
+      "min": [
+        -0.05369553,
+        0.5050678,
+        -2.122826e-07
+      ],
+      "max": [
+        0.05349766,
+        0.6418984,
+        0.3385995
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1224,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1224,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1224,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1224,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 1224,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 5760,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 14688,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14688,
+      "byteLength": 14688,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29376,
+      "byteLength": 9792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 39168,
+      "byteLength": 19584,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 58752,
+      "byteLength": 9792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68544,
+      "byteLength": 19584,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 88128,
+      "byteLength": 11520,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 99648,
+      "byteLength": 128,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Doublesidedildo_DoubleSideDildoR_DoubleSideDildoR.bin",
+      "byteLength": 99776
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Dildos_DildoMat_BaseMap_dec1.png"
+    },
+    {
+      "uri": "textures/Dildos_DildoMat_Normal_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "DoubleSideDildoR_skin",
+      "inverseBindMatrices": 7,
+      "joints": [
+        0,
+        1
+      ]
+    }
+  ]
+}

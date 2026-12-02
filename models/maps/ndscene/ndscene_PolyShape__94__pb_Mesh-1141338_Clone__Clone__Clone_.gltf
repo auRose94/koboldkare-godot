@@ -1,0 +1,209 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "GameObject (48)/PolyShape (94)",
+      "sourceObjectInstanceId": 917124,
+      "sourceMeshInstanceId": 908854,
+      "sourceMeshName": "pb_Mesh-1141338(Clone)(Clone)(Clone)",
+      "sourceMeshVertexCount": 332,
+      "sourceBoundsCenter": {
+        "x": -20.27366,
+        "y": 37.082,
+        "z": 40.9971
+      },
+      "sourceBoundsSize": {
+        "x": 21.54733,
+        "y": 1.463989,
+        "z": 2.1082
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (94)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh-1141338(Clone)(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 6,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "plds",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.07547165,
+          0.07547165,
+          0.07547165,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "Glass 1",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8144975,
+          0.8066038,
+          1,
+          0.01568628
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.1397059,
+        "emissiveFactor": [
+          5,
+          4.899704,
+          3.513616
+        ]
+      },
+      "alphaMode": "BLEND",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 332,
+      "type": "VEC3",
+      "min": [
+        -2.051202,
+        -0.9949965,
+        -9.047326
+      ],
+      "max": [
+        0.05700016,
+        0.4689969,
+        12.5
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 332,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 332,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 332,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 332,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 576,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3984,
+      "byteLength": 3984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7968,
+      "byteLength": 2656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10624,
+      "byteLength": 2656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13280,
+      "byteLength": 5312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18592,
+      "byteLength": 1152,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19744,
+      "byteLength": 72,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ndscene_PolyShape__94__pb_Mesh-1141338_Clone__Clone__Clone_.bin",
+      "byteLength": 19816
+    }
+  ]
+}

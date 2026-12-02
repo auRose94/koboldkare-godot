@@ -1,0 +1,17 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+
+[node name="MuscleFloaters" type="Node3D"]
+
+[node name="MuscleFloaters" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="AudioPackPlayer" type="Node3D" parent="MuscleFloaters"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "f5ac1d929f52c594cb321fb60e07e9b9"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2105268475169688605}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "f5ac1d929f52c594cb321fb60e07e9b9", "m_Name": {}, "m_EditorClassIdentifier": {}, "pack": "a546938fd4905b74aa12e108cc151eeb"}
+[node name="AudioPackPlayer" type="Node3D" parent="MuscleFloaters"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "f5ac1d929f52c594cb321fb60e07e9b9"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 2105268475169688605}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}

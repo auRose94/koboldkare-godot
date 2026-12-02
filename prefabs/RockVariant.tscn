@@ -1,0 +1,8 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="RockVariant" type="Node3D"]
+
+[node name="RockVariant" type="Node3D" parent="."]
+transform = Transform3D(1.5869, 0.0000, -0.0000, 0.0000, 1.5869, -0.0000, -0.0000, -0.0000, 1.5869, 0.0000, 0.0000, -0.0000)
+[node name="Rock" type="Node3D" parent="RockVariant"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, -0.0000, 1.0000, -0.0000, -1.0000, -0.0000, 0.0000, -0.2500, -0.0000)

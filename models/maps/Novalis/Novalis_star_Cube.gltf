@@ -1,0 +1,146 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/StarDoors/StarDoorCasino/star",
+      "sourceObjectInstanceId": 398716,
+      "sourceMeshInstanceId": 8134,
+      "sourceMeshName": "Cube",
+      "sourceMeshVertexCount": 459,
+      "sourceBoundsCenter": {
+        "x": -124.4279,
+        "y": 43.62835,
+        "z": 390.4619
+      },
+      "sourceBoundsSize": {
+        "x": 1.251446,
+        "y": 1.09459,
+        "z": 1.480735
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "star-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "GoldDissolve (Instance)",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 459,
+      "type": "VEC3",
+      "min": [
+        -2.136065,
+        -0.4783321,
+        -2.317285
+      ],
+      "max": [
+        2.272773,
+        0.4849685,
+        1.909062
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 459,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 459,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 459,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 2016,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5508,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5508,
+      "byteLength": 5508,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11016,
+      "byteLength": 3672,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14688,
+      "byteLength": 7344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22032,
+      "byteLength": 4032,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Novalis_star_Cube.bin",
+      "byteLength": 26064
+    }
+  ]
+}

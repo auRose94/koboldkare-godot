@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "WearableEquipment"
+unity_guid = "bd92f616eb846994e99a37d339d48784"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "bd92f616eb846994e99a37d339d48784", "m_Name": "HardHat", "m_EditorClassIdentifier": {}, "sprite": "314b60a9991ab334184fff2831c8a15e", "hideInFirstPersonWhenWorn": 0, "slot": 2, "groundPrefab": {"gameObject": "8a27b56e63a6bf54f850be571ad924d6", "photonName": "HardhatEquippable"}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 35653807596163072, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "localizedDescription": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 38135240696844288, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "effectsToApply": [], "wearables": [{"wearablePrefab": "272db2d20bc00de498e317d87cb6a4a7", "attachPoint": 2, "stacks": 0, "stackOffset": Vector3(0, 0, 0)}], "references": {"version": 1}}

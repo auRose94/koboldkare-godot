@@ -1,0 +1,35 @@
+[gd_scene format=3 load_steps=4]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh2"]
+size = Vector3(1, 1, 1)
+[sub_resource type="BoxShape3D" id="sh3"]
+size = Vector3(1, 1, 1)
+
+[node name="Cauldron" type="Node3D"]
+
+[node name="Cauldron" type="Node3D" parent="."]
+transform = Transform3D(0.7430, 0.0000, 0.1023, 0.0000, 0.7500, -0.0000, -0.1023, -0.0000, 0.7430, -199.6300, 53.9950, 939.1300)
+[node name="TubWater" type="Node3D" parent="Cauldron"]
+transform = Transform3D(0.6935, 0.0000, -0.0000, 0.0000, 1.4183, -0.0000, -0.0000, -0.0000, 1.4183, 0.0000, -0.1310, -0.0000)
+[node name="DrainSound" type="Node3D" parent="Cauldron/TubWater"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Cube__1_" type="Node3D" parent="Cauldron/TubWater"]
+transform = Transform3D(1.2240, 0.0000, -0.0000, 0.0000, 0.2722, -0.0000, -0.0000, -0.0000, 0.4148, 0.0630, 0.0000, 0.1650)
+[node name="BoxCollider" type="StaticBody3D" parent="Cauldron/TubWater/Cube__1_"]
+[node name="CollisionShape3D" parent="Cauldron/TubWater/Cube__1_/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="Cube__2_" type="Node3D" parent="Cauldron/TubWater"]
+transform = Transform3D(1.2240, 0.0000, -0.0000, 0.0000, 0.2722, -0.0000, -0.0000, -0.0000, 0.4148, 0.0630, 0.0000, -0.0200)
+[node name="BoxCollider" type="StaticBody3D" parent="Cauldron/TubWater/Cube__2_"]
+[node name="CollisionShape3D" parent="Cauldron/TubWater/Cube__2_/BoxCollider"]
+ shape = SubResource("sh2")
+[node name="Cube" type="Node3D" parent="Cauldron/TubWater"]
+transform = Transform3D(1.2240, 0.0000, -0.0000, 0.0000, 0.2722, -0.0000, -0.0000, -0.0000, 0.4148, 0.0630, 0.0000, -0.1480)
+[node name="BoxCollider" type="StaticBody3D" parent="Cauldron/TubWater/Cube"]
+[node name="CollisionShape3D" parent="Cauldron/TubWater/Cube/BoxCollider"]
+ shape = SubResource("sh3")
+[node name="Cauldron_Torus" type="Node3D" parent="Cauldron"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="PotHolder_Cube_001" type="Node3D" parent="Cauldron"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

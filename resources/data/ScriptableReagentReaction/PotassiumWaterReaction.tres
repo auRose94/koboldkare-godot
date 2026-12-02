@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "ScriptableReagentReaction"
+unity_guid = "32869a6bcc471024096a008764badf8f"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "32869a6bcc471024096a008764badf8f", "m_Name": "PotassiumWaterReaction", "m_EditorClassIdentifier": {}, "reactions": [{"rid": 5882124624437706776}], "reactants": [{"reactant": "f8e23aff621a5594a84b2a269e9bb894", "coefficient": 1}, {"reactant": "8aea7d57d8982ea448cb144fbf99bcb3", "coefficient": 1}], "products": [{"reactant": "e5adf269b9ec0d340b1c41167ec79b76", "coefficient": 2}], "references": {"version": 2, "RefIds": [{"rid": 5882124624437706776, "type": {"class": "ExplosionReaction", "ns": "", "asm": "Assembly-CSharp"}, "data": {"sizzle": "4fd97e3165daac749909a0ef9780e307", "explosion": "1eb252bc61f5bf94cb2976c62bebb0eb"}}]}}

@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cr2rf2dc1yu35"]
+
+[resource]
+resource_name = "TrafficLight_Light"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+roughness = 0.5
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+metadata/extras = {
+"unityMaterial": "TrafficLight_Light",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

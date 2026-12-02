@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/dick.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/207657ac2a8003a1348cbacba2e646b19b205b84.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/0791e980ed707ee962e918cc63a12e043f0e4e4e.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/5fd218987b10c7b286b3769088a68cf7067fd314.png" id="5_tex"]
+
+[resource]
+resource_name = "KandiDickFlared"
+shader = ExtResource("1_shader")
+shader_parameter/_StartClip = 0.0
+shader_parameter/_EndClip = 0.0
+shader_parameter/_SquashStretchCorrection = 1.0
+shader_parameter/_DistanceToHole = 0.0
+shader_parameter/_DickWorldLength = 1.0
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MaskMap = ExtResource("4_tex")
+shader_parameter/_BumpMap = ExtResource("5_tex")
+shader_parameter/_HueBrightnessContrastSaturation = Vector4(0.0, 0.5019608, 0.5019608, 0.5019608)
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_MaskMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cfpx7w8iefux0"]
+
+[resource]
+resource_name = "HardHat"
+cull_mode = 2
+albedo_color = Color(0.9916599, 0.9419406, 0, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "HardHat",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

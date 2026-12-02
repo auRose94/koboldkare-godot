@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cx6i142naia0y"]
+
+[ext_resource type="Texture2D" uid="uid://bao7bjeywnxj" path="res://models/maps/mainmap/mainmap_SaleSign_SaleSign_0.png" id="1_p73ko"]
+
+[resource]
+resource_name = "ShopSalePoster"
+cull_mode = 2
+albedo_texture = ExtResource("1_p73ko")
+metadata/extras = {
+"unityMaterial": "ShopSalePoster",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

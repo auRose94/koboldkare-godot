@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bk7h7v1b22qfv"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/7813211cf7614b865f7db8dbb4de3ca086d72068.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/8f33bbe16a5f6db98bb19e5b6f061810debb3f29.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/d91a735a0684b775fda01b4caf5643bc47fde0f8.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/4bcfe428d3b5c0ebd9c77af4b75eec1c16472eae.png" id="6_tex"]
+
+[resource]
+resource_name = "EggBoxPBRMat"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 0.5
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

@@ -1,0 +1,10 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="OneWayDoor" type="Node3D"]
+
+[node name="OneWayDoor" type="Node3D" parent="."]
+transform = Transform3D(-0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, -0.0000, 52.9990, -0.1180, -63.0100)
+[node name="DoorJamb" type="Node3D" parent="OneWayDoor"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, -50.1026, 3.2417, -69.1489)
+[node name="Door" type="Node3D" parent="OneWayDoor"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 1.6750, -0.8000)

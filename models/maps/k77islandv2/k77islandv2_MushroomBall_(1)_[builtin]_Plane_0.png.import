@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://b4y24ufk3co44"
+path.bptc="res://.godot/imported/k77islandv2_MushroomBall_(1)_[builtin]_Plane_0.png-b09c6cac0c259ee6faea10f544266957.bptc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "6e993b98ea2a6ed70bc3e4add00ef7cd"
+}
+
+[deps]
+
+source_file="res://models/maps/k77islandv2/k77islandv2_MushroomBall_(1)_[builtin]_Plane_0.png"
+dest_files=["res://.godot/imported/k77islandv2_MushroomBall_(1)_[builtin]_Plane_0.png-b09c6cac0c259ee6faea10f544266957.bptc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=1
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

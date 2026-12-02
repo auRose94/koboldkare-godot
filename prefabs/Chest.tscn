@@ -1,0 +1,51 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="2"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 1.12
+
+[node name="Chest" type="Node3D"]
+
+[node name="Chest" type="Node3D" parent="."]
+transform = Transform3D(-0.7071, 0.0000, -0.7071, 0.0000, 1.0000, -0.0000, 0.7071, -0.0000, -0.7071, -125.7900, 19.3390, 779.0700)
+[node name="PhotonView" type="Node3D" parent="Chest"]
+ script = ExtResource("1")
+[node name="SphereCollider" type="StaticBody3D" parent="Chest"]
+[node name="CollisionShape3D" parent="Chest/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="BoxTop" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.6948, 0.2472, -0.0000)
+[node name="Shine" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.6948, 0.2472, -0.0000)
+[node name="Shiny" type="Node3D" parent="Chest/Shine"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.8677, -0.0000, -0.0000, -0.0000, 0.4143, -0.7200, 0.0000, 0.1830)
+[node name="GameObject" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0413, -0.0800, 0.5970)
+[node name="GenericSpawner" type="Node3D" parent="Chest/GameObject"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 6237207884395694370}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fd16e9ef3f497494fbfddce2082dfa92", "m_Name": {}, "m_EditorClassIdentifier": {}, "possibleSpawns": [{"gameObject": "9c8d68eba3f57574b9467edd5fe0ec67", "photonName": "EquineDickEquippable"}, {"gameObject": "b4dca7af97b27024791295c85687229f", "photonName": "Flask"}, {"gameObject": "e19ec61e30e580d4480bdd0fc79fb3d3", "photonName": "GlovesEquippable"}, {"gameObject": "8a27b56e63a6bf54f850be571ad924d6", "photonName": "HardhatEquippable"}, {"gameObject": "8951fb1a948fc9d4ea8da627ec9ba72d", "photonName": "HighHeelsEquippable"}, {"gameObject": "c20c66225b257bc4687f182bbc47645f", "photonName": "IceChunk"}, {"gameObject": "62f1f2d2e2495264eb99d130922d1213", "photonName": "KandiDickEquippable"}, {"gameObject": "b3cc9a25c97302d4eb8f89f2edd85aa2", "photonName": "NippleBarbellPiercingsEquippable"}, {"gameObject": "a1900d6ba02d06942a5bf1372da55eec", "photonName": "Bomb"}, {"gameObject": "7921b482c36dd4a4784f00103bdc5aaa", "photonName": "KnottedDickEquippable"}, {"gameObject": "988d54bb93eebc240bc5357a907ac80f", "photonName": "Scanner"}, {"gameObject": "22c1090591e3eb34a856a3b2c53168c2", "photonName": "SpikeCollarEquippable"}, {"gameObject": "4471a7aea07acb443aa85ca878c62a45", "photonName": "TailbagEquippable"}, {"gameObject": "5caba9854a5d73c4dbed957bf746e25c", "photonName": "TailCollarEqiuppable"}, {"gameObject": "dbac19d8567b6274c91a4e67784e6cdb", "photonName": "TaperedDickEquippable"}, {"gameObject": "cd3bcb5c1635f6746aac112a39fc63d4", "photonName": "SpikeyBraceletEquippable"}], "spawnOnLoad": 0}
+[node name="GameObject__1_" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0410, -0.0800, 0.1760)
+[node name="GenericSpawner" type="Node3D" parent="Chest/GameObject__1_"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 6300619424971774621}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fd16e9ef3f497494fbfddce2082dfa92", "m_Name": {}, "m_EditorClassIdentifier": {}, "possibleSpawns": [{"gameObject": "9c8d68eba3f57574b9467edd5fe0ec67", "photonName": "EquineDickEquippable"}, {"gameObject": "b4dca7af97b27024791295c85687229f", "photonName": "Flask"}, {"gameObject": "e19ec61e30e580d4480bdd0fc79fb3d3", "photonName": "GlovesEquippable"}, {"gameObject": "8a27b56e63a6bf54f850be571ad924d6", "photonName": "HardhatEquippable"}, {"gameObject": "8951fb1a948fc9d4ea8da627ec9ba72d", "photonName": "HighHeelsEquippable"}, {"gameObject": "c20c66225b257bc4687f182bbc47645f", "photonName": "IceChunk"}, {"gameObject": "62f1f2d2e2495264eb99d130922d1213", "photonName": "KandiDickEquippable"}, {"gameObject": "b3cc9a25c97302d4eb8f89f2edd85aa2", "photonName": "NippleBarbellPiercingsEquippable"}, {"gameObject": "a1900d6ba02d06942a5bf1372da55eec", "photonName": "Bomb"}, {"gameObject": "7921b482c36dd4a4784f00103bdc5aaa", "photonName": "KnottedDickEquippable"}, {"gameObject": "988d54bb93eebc240bc5357a907ac80f", "photonName": "Scanner"}, {"gameObject": "22c1090591e3eb34a856a3b2c53168c2", "photonName": "SpikeCollarEquippable"}, {"gameObject": "4471a7aea07acb443aa85ca878c62a45", "photonName": "TailbagEquippable"}, {"gameObject": "5caba9854a5d73c4dbed957bf746e25c", "photonName": "TailCollarEqiuppable"}, {"gameObject": "dbac19d8567b6274c91a4e67784e6cdb", "photonName": "TaperedDickEquippable"}, {"gameObject": "cd3bcb5c1635f6746aac112a39fc63d4", "photonName": "SpikeyBraceletEquippable"}], "spawnOnLoad": 0}
+[node name="GameObject__3_" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0410, -0.0800, -0.4692)
+[node name="GenericSpawner" type="Node3D" parent="Chest/GameObject__3_"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 6706929637139168387}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fd16e9ef3f497494fbfddce2082dfa92", "m_Name": {}, "m_EditorClassIdentifier": {}, "possibleSpawns": [{"gameObject": "9c8d68eba3f57574b9467edd5fe0ec67", "photonName": "EquineDickEquippable"}, {"gameObject": "b4dca7af97b27024791295c85687229f", "photonName": "Flask"}, {"gameObject": "e19ec61e30e580d4480bdd0fc79fb3d3", "photonName": "GlovesEquippable"}, {"gameObject": "8a27b56e63a6bf54f850be571ad924d6", "photonName": "HardhatEquippable"}, {"gameObject": "8951fb1a948fc9d4ea8da627ec9ba72d", "photonName": "HighHeelsEquippable"}, {"gameObject": "c20c66225b257bc4687f182bbc47645f", "photonName": "IceChunk"}, {"gameObject": "62f1f2d2e2495264eb99d130922d1213", "photonName": "KandiDickEquippable"}, {"gameObject": "b3cc9a25c97302d4eb8f89f2edd85aa2", "photonName": "NippleBarbellPiercingsEquippable"}, {"gameObject": "a1900d6ba02d06942a5bf1372da55eec", "photonName": "Bomb"}, {"gameObject": "7921b482c36dd4a4784f00103bdc5aaa", "photonName": "KnottedDickEquippable"}, {"gameObject": "988d54bb93eebc240bc5357a907ac80f", "photonName": "Scanner"}, {"gameObject": "22c1090591e3eb34a856a3b2c53168c2", "photonName": "SpikeCollarEquippable"}, {"gameObject": "4471a7aea07acb443aa85ca878c62a45", "photonName": "TailbagEquippable"}, {"gameObject": "5caba9854a5d73c4dbed957bf746e25c", "photonName": "TailCollarEqiuppable"}, {"gameObject": "dbac19d8567b6274c91a4e67784e6cdb", "photonName": "TaperedDickEquippable"}, {"gameObject": "cd3bcb5c1635f6746aac112a39fc63d4", "photonName": "SpikeyBraceletEquippable"}], "spawnOnLoad": 0}
+[node name="BoxBottom" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.6948, 0.2472, -0.0000)
+[node name="GameObject__2_" type="Node3D" parent="Chest"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0410, -0.0800, -0.1210)
+[node name="GenericSpawner" type="Node3D" parent="Chest/GameObject__2_"]
+ script = ExtResource("2")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fd16e9ef3f497494fbfddce2082dfa92"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 8982347435435373623}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fd16e9ef3f497494fbfddce2082dfa92", "m_Name": {}, "m_EditorClassIdentifier": {}, "possibleSpawns": [{"gameObject": "9c8d68eba3f57574b9467edd5fe0ec67", "photonName": "EquineDickEquippable"}, {"gameObject": "b4dca7af97b27024791295c85687229f", "photonName": "Flask"}, {"gameObject": "e19ec61e30e580d4480bdd0fc79fb3d3", "photonName": "GlovesEquippable"}, {"gameObject": "8a27b56e63a6bf54f850be571ad924d6", "photonName": "HardhatEquippable"}, {"gameObject": "8951fb1a948fc9d4ea8da627ec9ba72d", "photonName": "HighHeelsEquippable"}, {"gameObject": "c20c66225b257bc4687f182bbc47645f", "photonName": "IceChunk"}, {"gameObject": "62f1f2d2e2495264eb99d130922d1213", "photonName": "KandiDickEquippable"}, {"gameObject": "b3cc9a25c97302d4eb8f89f2edd85aa2", "photonName": "NippleBarbellPiercingsEquippable"}, {"gameObject": "a1900d6ba02d06942a5bf1372da55eec", "photonName": "Bomb"}, {"gameObject": "7921b482c36dd4a4784f00103bdc5aaa", "photonName": "KnottedDickEquippable"}, {"gameObject": "988d54bb93eebc240bc5357a907ac80f", "photonName": "Scanner"}, {"gameObject": "22c1090591e3eb34a856a3b2c53168c2", "photonName": "SpikeCollarEquippable"}, {"gameObject": "4471a7aea07acb443aa85ca878c62a45", "photonName": "TailbagEquippable"}, {"gameObject": "5caba9854a5d73c4dbed957bf746e25c", "photonName": "TailCollarEqiuppable"}, {"gameObject": "dbac19d8567b6274c91a4e67784e6cdb", "photonName": "TaperedDickEquippable"}, {"gameObject": "cd3bcb5c1635f6746aac112a39fc63d4", "photonName": "SpikeyBraceletEquippable"}], "spawnOnLoad": 0}

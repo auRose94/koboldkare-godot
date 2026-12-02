@@ -1,0 +1,170 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ThirdArea/Buildings/Kwikekobold (1)/Sign",
+      "sourceObjectInstanceId": 603502,
+      "sourceMeshInstanceId": 600624,
+      "sourceMeshName": "Sign",
+      "sourceMeshVertexCount": 832,
+      "sourceBoundsCenter": {
+        "x": 190.6953,
+        "y": 68.07179,
+        "z": 174.7503
+      },
+      "sourceBoundsSize": {
+        "x": 16.62584,
+        "y": 3.88887,
+        "z": 7.153824
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Sign-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Sign",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "GlowingRed",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7735849,
+          0.2079921,
+          0.2079921,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "emissiveFactor": [
+          1.135058,
+          0,
+          0
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 832,
+      "type": "VEC3",
+      "min": [
+        -3.30988,
+        -0.4497199,
+        0.007677644
+      ],
+      "max": [
+        3.30988,
+        1.009429,
+        0.3622573
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 832,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 832,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 832,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 832,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 3648,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 9984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9984,
+      "byteLength": 9984,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19968,
+      "byteLength": 6656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26624,
+      "byteLength": 6656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33280,
+      "byteLength": 13312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 46592,
+      "byteLength": 7296,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_Sign_Sign.bin",
+      "byteLength": 53888
+    }
+  ]
+}

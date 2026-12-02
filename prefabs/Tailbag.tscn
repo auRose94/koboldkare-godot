@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Tailbag" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(1.5510, 0.0000, -0.0000, 0.0000, 1.5510, -0.0000, -0.0000, -0.0000, 1.5510, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="TailBagDisplay" type="Node3D" parent="."]
+transform = Transform3D(0.3110, -0.0000, -0.0000, 0.0000, 0.0945, -0.2962, 0.0000, 0.2962, 0.0945, -0.0020, 0.0040, 0.0030)

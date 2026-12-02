@@ -1,0 +1,33 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/FluidOutputNew.tscn" id="2"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 1.09
+
+[node name="Blender" type="Node3D"]
+
+[node name="Blender" type="Node3D" parent="."]
+transform = Transform3D(0.0000, -1.4167, -0.0000, 0.0000, -0.0000, -1.4167, 1.4167, 0.0000, -0.0000, 12.1353, 1.6632, 0.4226)
+[node name="ElectricBlender" type="Node3D" parent="Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fe6d34433bd96c8419395cac5324132f"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4620444764763333349}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "fe6d34433bd96c8419395cac5324132f", "m_Name": {}, "m_EditorClassIdentifier": {}, "constructed": 0, "trackedConstructedObjects": [{"{fileID": "8834900377372941533}"}], "suckZone": {"fileID": 4620444764763333346}, "stream": {"fileID": 3608884092755669024}, "container": {"fileID": 4620444764763333347}, "poof": {"fileID": 4620444765372269012}, "grindSound": "6924f033ea3c7d6459c96ed38de1299b"}
+[node name="ElectricBlender" type="Node3D" parent="Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fe6d34433bd96c8419395cac5324132f"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4620444764763333349}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "1d1ffbe90fd241248a4d4f8beb243775", "m_Name": {}, "m_EditorClassIdentifier": {}, "startingMaxVolume": 3.40282e+38, "type": 0, "OnChange": {"m_PersistentCalls": {"m_Calls": []}}, "OnFilled": {"m_PersistentCalls": {"m_Calls": []}}, "OnEmpty": {"m_PersistentCalls": {"m_Calls": []}}, "startingReagents": []}
+[node name="SphereCollider" type="StaticBody3D" parent="Blender"]
+[node name="CollisionShape3D" parent="Blender/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="ElectricBlender" type="Node3D" parent="Blender"]
+ script = ExtResource("1")
+ unity_class = "MonoBehaviour"
+ unity_guid = "fe6d34433bd96c8419395cac5324132f"
+ fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 4620444764763333349}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aa584fbee541324448dd18d8409c7a41", "m_Name": {}, "m_EditorClassIdentifier": {}, "ObservedComponentsFoldoutOpen": 1, "Group": 0, "prefixField": -1, "Synchronization": 3, "OwnershipTransfer": 0, "observableSearch": 2, "ObservedComponents": [{"{fileID": "4620444764763333344}"}, {"{fileID": "4620444764763333347}"}, {"{fileID": "3608884092755669024}"}], "sceneViewId": 0, "InstantiationId": 0, "isRuntimeInstantiated": 0}
+[node name="Poof" type="Node3D" parent="Blender"]
+transform = Transform3D(1.0000, -0.0000, 0.0000, -0.0000, -0.0000, 1.0000, 0.0000, -1.0000, -0.0000, 0.0000, 0.0000, -0.8200)
+[node name="SuckLocation" type="Node3D" parent="Blender"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.8730)
+[node name="FluidOutputNew" parent="Blender" instance=ExtResource("2")]

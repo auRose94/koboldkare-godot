@@ -1,0 +1,21 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Equipment/GenericEquipment.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/ItemTeardrop.tscn" id="2"]
+
+[node name="ChestArm01" type="Node3D"]
+
+[node name="ChestArm01" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="ChestArm01"]
+ script = ExtResource("1")
+[node name="ItemTeardrop" parent="ChestArm01" instance=ExtResource("2")]

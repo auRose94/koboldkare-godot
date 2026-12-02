@@ -1,0 +1,25 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1, 1, 1)
+
+[node name="MacroInsertionStation" type="Node3D"]
+
+[node name="MacroInsertionStation" type="Node3D" parent="."]
+transform = Transform3D(0.4165, 0.0000, 0.9092, -0.0000, 1.0000, -0.0000, -0.9092, 0.0000, 0.4165, -204.0469, 17.7703, -288.5245)
+[node name="PhotonView" type="Node3D" parent="MacroInsertionStation"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="MacroInsertionStation"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="MacroInsertionStation"]
+[node name="CollisionShape3D" parent="MacroInsertionStation/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="MacroInsertionStation2" type="Node3D" parent="MacroInsertionStation"]
+transform = Transform3D(-3.0000, 0.0000, -6.0000, 0.0000, 3.0000, -0.0000, 6.0000, -0.0000, -3.0000, -0.0440, -0.6550, 0.2230)
+[node name="AnimationStation" type="Node3D" parent="MacroInsertionStation/MacroInsertionStation2"]
+ script = ExtResource("2")
+[node name="MacroInsertionStation1" type="Node3D" parent="MacroInsertionStation"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, -0.0000, 0.0000, -1.0000, -0.0000, 1.0000, 0.0000, 0.1790, -0.0430, 0.0180)
+[node name="AnimationStation" type="Node3D" parent="MacroInsertionStation/MacroInsertionStation1"]
+ script = ExtResource("2")

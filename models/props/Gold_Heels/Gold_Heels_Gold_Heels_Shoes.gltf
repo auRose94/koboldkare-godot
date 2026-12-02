@@ -1,0 +1,181 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Gold_Heels",
+      "sourceObjectInstanceId": 46682,
+      "sourceMeshInstanceId": -11866,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 2707,
+      "sourceBoundsCenter": {
+        "x": -1.490116e-08,
+        "y": -0.1061349,
+        "z": 1.125086
+      },
+      "sourceBoundsSize": {
+        "x": 0.522162,
+        "y": 0.4402678,
+        "z": 0.5973548
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Gold_Heels-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material.005",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2707,
+      "type": "VEC3",
+      "min": [
+        -403850600000000.0,
+        -903.9011,
+        -711.7964
+      ],
+      "max": [
+        2.802597e-45,
+        148.0795,
+        193.3013
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 2707,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 2707,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 2707,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 2707,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 10944,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 32484,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32484,
+      "byteLength": 32484,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 64968,
+      "byteLength": 21656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 86624,
+      "byteLength": 21656,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108280,
+      "byteLength": 43312,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 151592,
+      "byteLength": 21888,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Gold_Heels_Gold_Heels_Shoes.bin",
+      "byteLength": 173480
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Shoes_Base_Color_dec1.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

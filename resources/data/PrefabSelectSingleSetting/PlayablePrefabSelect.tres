@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "PrefabSelectSingleSetting"
+unity_guid = "aecf4a316be583a439dc7cbd925581ab"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "aecf4a316be583a439dc7cbd925581ab", "m_Name": "PlayablePrefabSelect", "m_EditorClassIdentifier": {}, "localizedName": {"m_TableReference": {"m_TableCollectionName": "GUID:7b0547fe1d039e3448e29797d2fc4463"}, "m_TableEntryReference": {"m_KeyId": 516095004716, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "group": "6489b155b99595a46a9b437ff1f744c1", "defaultValue": 0, "dropdownOptions": ["Kobold"], "database": "35066fb21452d9c4fb642d6e941f2847", "references": {"version": 2, "RefIds": []}}

@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/Farm Mechanics/PumpStation (3)/InflateMachine (2)/NurbsCurve",
+      "sourceObjectInstanceId": 730304,
+      "sourceMeshInstanceId": 27744,
+      "sourceMeshName": "NurbsCurve",
+      "sourceMeshVertexCount": 675,
+      "sourceBoundsCenter": {
+        "x": -145.5107,
+        "y": 17.83712,
+        "z": 283.0771
+      },
+      "sourceBoundsSize": {
+        "x": 3.132917,
+        "y": 1.094312,
+        "z": 1.197544
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "NurbsCurve-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "NurbsCurve",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pipes",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 675,
+      "type": "VEC3",
+      "min": [
+        -3.044479,
+        0.4988866,
+        -0.9077285
+      ],
+      "max": [
+        0.08150925,
+        1.683785,
+        0.1710409
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 675,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 675,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 675,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 3360,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 8100,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8100,
+      "byteLength": 8100,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16200,
+      "byteLength": 5400,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21600,
+      "byteLength": 10800,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32400,
+      "byteLength": 6720,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap___NurbsCurve_NurbsCurve.bin",
+      "byteLength": 39120
+    }
+  ]
+}

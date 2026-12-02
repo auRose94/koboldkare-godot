@@ -1,0 +1,10 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="SeedBag" type="Node3D"]
+
+[node name="SeedBag" type="Node3D" parent="."]
+transform = Transform3D(0.0000, -1.0000, 0.0000, -0.0000, -0.0000, -1.0000, 1.0000, 0.0000, -0.0000, 33.6123, 3.5086, -439.9781)
+[node name="BagContentsQuad" type="Node3D" parent="SeedBag"]
+transform = Transform3D(-0.0804, -0.0000, 0.0000, -0.0000, 0.0000, -0.0804, 0.0000, -0.0804, -0.0000, 0.0296, -0.1182, -0.1034)
+[node name="SeedBagLabel" type="Node3D" parent="SeedBag"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

@@ -1,0 +1,17 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Creature.gd" id="1"]
+[sub_resource type="CapsuleShape3D" id="sh1"]
+radius = 0.5
+height = 4.33
+
+[node name="Fish" type="Node3D"]
+
+[node name="Fish" type="RigidBody3D" parent="."]
+transform = Transform3D(0.4520, 0.0000, -0.0000, 0.0000, 0.4520, -0.0000, -0.0000, -0.0000, 0.4520, 0.0000, 0.0000, -0.0000)
+[node name="CapsuleCollider" type="StaticBody3D" parent="Fish"]
+[node name="CollisionShape3D" parent="Fish/CapsuleCollider"]
+ shape = SubResource("sh1")
+[node name="Creature" type="Node3D" parent="Fish"]
+ script = ExtResource("1")
+[node name="Creature" type="Node3D" parent="Fish"]
+ script = ExtResource("1")

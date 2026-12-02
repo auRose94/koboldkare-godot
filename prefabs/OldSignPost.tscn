@@ -1,0 +1,11 @@
+[gd_scene format=3 load_steps=2]
+[sub_resource type="ConcavePolygonShape3D" id="sh1"]
+data = PackedVector3Array()
+
+[node name="OldSignPost" type="Node3D"]
+
+[node name="OldSignPost" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="OldSignPost"]
+[node name="CollisionShape3D" parent="OldSignPost/MeshCollider"]
+ shape = SubResource("sh1")

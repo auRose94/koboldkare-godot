@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cgqpnelwlc4w7"]
+
+[ext_resource type="Texture2D" uid="uid://pn3c1tu2cr6a" path="res://textures/723c3123f94b8405f36445444b38b9c44d35c970.png" id="1_bb"]
+
+[resource]
+resource_name = "Modified_Treebillboard"
+transparency = 2
+alpha_scissor_threshold = 0.499
+alpha_antialiasing_mode = 0
+cull_mode = 2
+albedo_texture = ExtResource("1_bb")
+metadata/extras = {
+"unityMaterial": "Modified Treebillboard",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

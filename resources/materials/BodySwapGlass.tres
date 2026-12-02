@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cv8m5gi48kax7"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/nipple_pump.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/5025e99e4870eac7341cae683a37b99635e83a20.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+
+[resource]
+resource_name = "BodySwapGlass"
+shader = ExtResource("1_shader")
+shader_parameter/_Distortion = 0.01
+shader_parameter/_Matcap = ExtResource("2_tex")
+shader_parameter/_GlassColor = Vector4(0.6030829, 0.2843983, 0.7830188, 1.0)
+shader_parameter/screen_texture = ExtResource("3_tex")

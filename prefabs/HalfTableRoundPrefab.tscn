@@ -1,0 +1,6 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="HalfTableRoundPrefab" type="Node3D"]
+
+[node name="HalfTableRoundPrefab" type="Node3D" parent="."]
+transform = Transform3D(0.0214, -0.0000, 0.9998, 0.0000, 1.0000, 0.0000, -0.9998, 0.0000, 0.0214, 3.1854, 0.0000, 10.0049)

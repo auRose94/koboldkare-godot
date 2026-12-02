@@ -1,0 +1,7 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://1j25br5exqrv" path="res://KoboldKare/Scripts/Settings/PrefabSelectSingleSetting.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+selected_prefab = ""

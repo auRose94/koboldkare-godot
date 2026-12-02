@@ -1,0 +1,340 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Stuffs/Farm/BreedingPen/KnottedDick (2)/KnottedDildoDisplay/DickMeshLod2",
+      "sourceObjectInstanceId": 608608,
+      "sourceMeshInstanceId": 32216,
+      "sourceMeshName": "DickMeshLod2",
+      "sourceMeshVertexCount": 472,
+      "sourceBoundsCenter": {
+        "x": 674.1532,
+        "y": 52.15773,
+        "z": 210.2394
+      },
+      "sourceBoundsSize": {
+        "x": 0.6167122,
+        "y": 0.5110766,
+        "z": 0.6290014
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        4
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Dick",
+      "matrix": [
+        0.999603,
+        2.409235e-05,
+        -0.02813847,
+        0,
+        0.000353541,
+        -0.9999315,
+        0.0117032,
+        0,
+        -0.02810314,
+        -0.01169472,
+        -0.998358,
+        0,
+        -7.950146e-06,
+        0.1730398,
+        -0.00377643,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Dick.002",
+      "matrix": [
+        0.9999999,
+        1.577233e-08,
+        3.491567e-06,
+        0,
+        -1.571657e-08,
+        0.9999999,
+        -5.599305e-07,
+        0,
+        -3.47849e-06,
+        5.55485e-07,
+        1,
+        0,
+        4.467416e-08,
+        0.1071665,
+        1.481614e-06,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Dick.001",
+      "matrix": [
+        1,
+        7.776779e-11,
+        2.322457e-08,
+        0,
+        -8.567492e-11,
+        1,
+        -1.946131e-09,
+        0,
+        -2.479165e-08,
+        1.788713e-09,
+        1,
+        0,
+        4.470727e-08,
+        0.1071665,
+        1.480466e-06,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Dick.003",
+      "matrix": [
+        1,
+        2.539996e-11,
+        -5.266631e-05,
+        0,
+        -5.165451e-12,
+        1,
+        4.571865e-09,
+        0,
+        5.253805e-05,
+        -2.901853e-09,
+        1,
+        0,
+        4.469907e-08,
+        0.1071665,
+        1.481497e-06,
+        1
+      ]
+    },
+    {
+      "name": "DickMeshLod2",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "DickMeshLod2",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "JOINTS_0": 5,
+            "WEIGHTS_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "KoboldDick",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC3",
+      "min": [
+        -0.06111461,
+        -0.2618045,
+        -0.05176955
+      ],
+      "max": [
+        0.06111461,
+        0.1521335,
+        0.05550492
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 472,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 472,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 1476,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 4,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5664,
+      "byteLength": 5664,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11328,
+      "byteLength": 3776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15104,
+      "byteLength": 3776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18880,
+      "byteLength": 7552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26432,
+      "byteLength": 3776,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30208,
+      "byteLength": 7552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37760,
+      "byteLength": 2952,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 40712,
+      "byteLength": 256,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "LargeForestLatest_DickMeshLod2_DickMeshLod2.bin",
+      "byteLength": 40968
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/dick_low_Dick.001_BaseMap_dec176.png"
+    },
+    {
+      "uri": "textures/dick_low_Dick.001_Normal_dec178.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "DickMeshLod2_skin",
+      "inverseBindMatrices": 8,
+      "joints": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

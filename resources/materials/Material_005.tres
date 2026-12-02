@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://beoki8agtsh0r"]
+
+[resource]
+resource_name = "Material_005"
+cull_mode = 2
+albedo_color = Color(0.6467463, 0.5029943, 0.9063318, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Material.005",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

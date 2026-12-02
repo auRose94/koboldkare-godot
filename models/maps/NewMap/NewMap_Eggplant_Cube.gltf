@@ -1,0 +1,144 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "CityRegion/Shops/Casino/Structure/CasinoInterior/BackBarCloset/DoubleLocker (1)/Eggplant",
+      "sourceObjectInstanceId": 315562,
+      "sourceMeshInstanceId": 29860,
+      "sourceMeshName": "Cube",
+      "sourceMeshVertexCount": 180,
+      "sourceBoundsCenter": {
+        "x": 36.8834,
+        "y": 5.106715,
+        "z": 525.2383
+      },
+      "sourceBoundsSize": {
+        "x": 0.4760624,
+        "y": 0.2898154,
+        "z": 0.5036473
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Eggplant-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DarkExteriorPaint",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1847765,
+          0.1355019,
+          0.2735848,
+          1
+        ],
+        "metallicFactor": 0.14,
+        "roughnessFactor": 1,
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 180,
+      "type": "VEC3",
+      "min": [
+        -0.574494,
+        -1.034177,
+        -1.088664
+      ],
+      "max": [
+        0.574494,
+        1.556895,
+        0.5105599
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 180,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 180,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 1008,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2160,
+      "byteLength": 2160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4320,
+      "byteLength": 2880,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7200,
+      "byteLength": 2016,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "NewMap_Eggplant_Cube.bin",
+      "byteLength": 9216
+    }
+  ]
+}

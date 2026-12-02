@@ -1,0 +1,61 @@
+[gd_scene format=3 load_steps=6]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/BrainSwapperMachine.gd" id="1"]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="2"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/MonoBehaviourContainer.gd" id="3"]
+[sub_resource type="BoxShape3D" id="sh1"]
+size = Vector3(1.53654, 4.31963, 3.83521)
+[sub_resource type="ConcavePolygonShape3D" id="sh2"]
+data = PackedVector3Array()
+
+[node name="BrainSwapStation" type="Node3D"]
+
+[node name="BrainSwapStation" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="BrainSwapStation"]
+[node name="CollisionShape3D" parent="BrainSwapStation/BoxCollider"]
+ shape = SubResource("sh1")
+[node name="BrainSwapperMachine" type="Node3D" parent="BrainSwapStation"]
+ script = ExtResource("1")
+[node name="BrainSwapperMachine" type="Node3D" parent="BrainSwapStation"]
+ script = ExtResource("1")
+[node name="AnimationStation" type="Node3D" parent="BrainSwapStation"]
+transform = Transform3D(0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.1230, 0.4370, 1.0020)
+[node name="AnimationStation" type="Node3D" parent="BrainSwapStation/AnimationStation"]
+ script = ExtResource("2")
+[node name="AnimationStation__1_" type="Node3D" parent="BrainSwapStation"]
+transform = Transform3D(0.0000, 0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 1.0000, -0.0000, 0.0000, 0.1230, 0.4310, -1.0140)
+[node name="AnimationStation" type="Node3D" parent="BrainSwapStation/AnimationStation__1_"]
+ script = ExtResource("2")
+[node name="brainSwapper" type="Node3D" parent="BrainSwapStation"]
+transform = Transform3D(-0.0000, -1.0000, -0.0000, -0.0000, -0.0000, -1.0000, 1.0000, -0.0000, -0.0000, 0.0000, 1.4000, -0.0000)
+[node name="MeshCollider" type="StaticBody3D" parent="BrainSwapStation/brainSwapper"]
+[node name="CollisionShape3D" parent="BrainSwapStation/brainSwapper/MeshCollider"]
+ shape = SubResource("sh2")
+[node name="Lightning" type="Node3D" parent="BrainSwapStation"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.4700, 3.6440, 1.5320)
+[node name="VFXPropertyBinder" type="Node3D" parent="BrainSwapStation/Lightning"]
+ script = ExtResource("3")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:VFXPropertyBinder"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": -2793488828926580690}, "m_Name": "", "m_ExecuteInEditor": 1, "m_Bindings": [{"m_FileID": 0, "m_PathID": 36073}], "m_VisualEffect": {"m_FileID": 0, "m_PathID": 34549}, "_unityClass": "VFXPropertyBinder"}
+[node name="VFXPropertyBinder" type="Node3D" parent="BrainSwapStation/Lightning"]
+ script = ExtResource("3")
+ unity_class = "MonoBehaviour"
+ unity_guid = "name:VFXPropertyBinder"
+ fields = {"m_Enabled": 1, "m_Script": {"m_FileID": 1, "m_PathID": 7106508149562562208}, "m_Name": "", "PositionMapProperty": {"m_Name": "PositionMap"}, "PositionCountProperty": {"m_Name": "PositionCount"}, "Targets": [{"m_FileID": 0, "m_PathID": 5048}, {"m_FileID": 0, "m_PathID": 5046}, {"m_FileID": 0, "m_PathID": 5051}, {"m_FileID": 0, "m_PathID": 5050}, {"m_FileID": 0, "m_PathID": 5049}, {"m_FileID": 0, "m_PathID": 5054}, {"m_FileID": 0, "m_PathID": 5047}, {"m_FileID": 0, "m_PathID": 5053}], "EveryFrame": 0, "_unityClass": "VFXMultiplePositionBinder"}
+[node name="Lighting_P1" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.6800, 2.2700, -3.3900)
+[node name="Lighting_P6" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.1300, 3.6800, 1.9600)
+[node name="Lighting_P0" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.0350, 1.0600, -2.9570)
+[node name="Lighting_P4" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -1.6400, 5.1200, -2.5300)
+[node name="Lighting_P3" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -1.8100, 3.2400, -5.9200)
+[node name="Lighting_P2" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.5900, 1.7500, -5.0600)
+[node name="Lighting_P7" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0190, 1.0550, 0.0050)
+[node name="Lighting_P5" type="Node3D" parent="BrainSwapStation/Lightning"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 1.5900, 3.6700, 0.4300)

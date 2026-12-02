@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cv6m3b27xe2x6"]
+
+[resource]
+resource_name = "GlowingRed"
+cull_mode = 2
+metallic = 1.0

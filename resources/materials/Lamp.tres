@@ -1,0 +1,32 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://l7rvpbq37ise"]
+
+[ext_resource type="Texture2D" uid="uid://cpoxwxugiapf8" path="res://textures/80117444c4ebc009a4ec31719d7334e1f131356e.png" id="1_wfl1v"]
+[ext_resource type="Texture2D" uid="uid://dthu2pwhtbbp0" path="res://textures/7e380eaaf9751ee3dcc240d4a9540511ada1720b.png" id="2_0uxx1"]
+[ext_resource type="Texture2D" uid="uid://b6xcan7v173q" path="res://textures/9475ae02438b163c98918822ff99f44b0a7186d6.png" id="3_2bbhc"]
+[ext_resource type="Texture2D" uid="uid://bsv60ufia7g" path="res://textures/dc3d25a0ac86b358518aa81336ae77bcbaaa624a.png" id="4_ul1e0"]
+
+[resource]
+resource_name = "Lamp"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.67682093, 0.66513723, 0.59585094, 1)
+albedo_texture = ExtResource("1_wfl1v")
+metallic_texture = ExtResource("3_2bbhc")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("3_2bbhc")
+roughness_texture_channel = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_operator = 1
+emission_texture = ExtResource("2_0uxx1")
+normal_enabled = true
+normal_texture = ExtResource("4_ul1e0")
+metadata/extras = {
+"unityMaterial": "Lamp",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

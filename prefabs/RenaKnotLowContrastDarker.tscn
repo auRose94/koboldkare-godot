@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://../../../../../home/rose/kodot-kare/Output/models/maps/LargeForestLatest/LargeForestLatest_RenaKnotDick_RenaKnotDick.gltf" id="1"]
+
+[node name="RenaKnotLowContrastDarker" type="Node3D"]
+[node name="RenaKnot" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="dickrig" type="Node3D" parent="RenaKnot"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0003, -0.9997, 0.0000, 0.9997, 0.0003, 0.0000, 0.0000, -0.0000)
+[node name="Hips" type="Node3D" parent="RenaKnot/dickrig"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.0003, 0.9997, -0.0000, -0.9997, 0.0003, 0.0000, 0.0000, -1.0000)
+[node name="Balls" type="Node3D" parent="RenaKnot/dickrig/Hips"]
+transform = Transform3D(1.2331, -0.1717, -0.0022, -0.1708, -1.2301, 0.1124, -0.0177, -0.1110, -1.2419, 0.0000, -0.1640, -0.0630)
+[node name="Ball.L" type="Node3D" parent="RenaKnot/dickrig/Hips/Balls"]
+transform = Transform3D(0.9866, 0.1560, 0.0486, -0.1587, 0.9857, 0.0563, -0.0391, -0.0632, 0.9972, -0.0200, 0.0750, 0.0010)
+[node name="Ball.R" type="Node3D" parent="RenaKnot/dickrig/Hips/Balls"]
+transform = Transform3D(0.9951, 0.0949, -0.0288, -0.0928, 0.9934, 0.0674, 0.0350, -0.0644, 0.9973, 0.0390, 0.0670, 0.0010)
+[node name="Dick_Base" type="Node3D" parent="RenaKnot/dickrig/Hips"]
+transform = Transform3D(-0.9278, 0.0000, -0.0000, 0.0000, 0.0669, -0.9249, -0.0000, -0.8272, -0.0747, 0.0000, -0.1170, -0.1220)
+[node name="Dick_Base_end" type="Node3D" parent="RenaKnot/dickrig/Hips/Dick_Base"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.4230, -0.0000)
+[node name="JiggleRoot" type="Node3D" parent="RenaKnot/dickrig/Hips"]
+transform = Transform3D(1.0000, -0.0001, 0.0020, -0.0001, 0.9983, 0.0580, -0.0020, -0.0580, 0.9983, 0.0000, -0.1200, -0.1360)
+[node name="JiggleKnotTip" type="Node3D" parent="RenaKnot/dickrig/Hips/JiggleRoot"]
+transform = Transform3D(1.0000, -0.0001, 0.0020, -0.0001, 0.9974, 0.0719, -0.0020, -0.0719, 0.9974, 0.0000, 0.0060, -0.1420)
+[node name="RenaKnotDick" type="Node3D" parent="RenaKnot"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 0.9500, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="RenaKnotDick_mesh" parent="RenaKnot/RenaKnotDick" instance=ExtResource("1")]

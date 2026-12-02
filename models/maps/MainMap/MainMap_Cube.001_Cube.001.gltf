@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Mechanics/Farm Mechanics/PumpStation/InflateMachine/Cube.001",
+      "sourceObjectInstanceId": 672026,
+      "sourceMeshInstanceId": 27772,
+      "sourceMeshName": "Cube.001",
+      "sourceMeshVertexCount": 578,
+      "sourceBoundsCenter": {
+        "x": -254.5158,
+        "y": 11.41011,
+        "z": 300.9629
+      },
+      "sourceBoundsSize": {
+        "x": 3.129602,
+        "y": 1.086157,
+        "z": 1.270869
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Cube.001-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Chrome",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.509434,
+          0.509434,
+          0.509434,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 578,
+      "type": "VEC3",
+      "min": [
+        -2.974412,
+        -0.05230651,
+        -0.9334818
+      ],
+      "max": [
+        0.1480967,
+        1.205969,
+        0.136857
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 578,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 578,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 578,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 1572,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 6936,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6936,
+      "byteLength": 6936,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13872,
+      "byteLength": 4624,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18496,
+      "byteLength": 9248,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27744,
+      "byteLength": 3144,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "MainMap_Cube.001_Cube.001.bin",
+      "byteLength": 30888
+    }
+  ]
+}

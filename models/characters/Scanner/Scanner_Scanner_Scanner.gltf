@@ -1,0 +1,262 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Scanner/ScannerDisplay/Scanner",
+      "sourceObjectInstanceId": 35544,
+      "sourceMeshInstanceId": -11262,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3290,
+      "sourceBoundsCenter": {
+        "x": -18.19,
+        "y": 2.897985,
+        "z": 9.751782
+      },
+      "sourceBoundsSize": {
+        "x": 0.5964884,
+        "y": 0.5089833,
+        "z": 0.748524
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        2
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Base",
+      "matrix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        6.123234e-17,
+        -1,
+        0,
+        0,
+        1,
+        6.123234e-17,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "Hinge",
+      "matrix": [
+        -1,
+        -8.742277e-08,
+        -2.871076e-21,
+        0,
+        -1.552941e-21,
+        1.770233e-14,
+        -0.9999999,
+        0,
+        8.742279e-08,
+        -0.9999999,
+        -1.770233e-14,
+        0,
+        -3.552714e-15,
+        0.4740928,
+        0.4058306,
+        1
+      ]
+    },
+    {
+      "name": "Scanner",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Scanner",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3290,
+      "type": "VEC3",
+      "min": [
+        -0.2982442,
+        -0.4424039,
+        -0.2706676
+      ],
+      "max": [
+        0.2982442,
+        0.3061201,
+        0.2383159
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3290,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3290,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3290,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 12018,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 39480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 39480,
+      "byteLength": 39480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 78960,
+      "byteLength": 26320,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 105280,
+      "byteLength": 52640,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 157920,
+      "byteLength": 24036,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 181956,
+      "byteLength": 128,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Scanner_Scanner_Scanner.bin",
+      "byteLength": 182084
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Scanner_KK_001_Scanner_Material_AlbedoTransparency_dec1.png"
+    },
+    {
+      "uri": "textures/Scanner_KK_001_Scanner_Material_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/Scanner_KK_001_Scanner_Material_MetallicSmoothness_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 5,
+      "joints": [
+        0,
+        1
+      ]
+    }
+  ]
+}

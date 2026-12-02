@@ -1,0 +1,148 @@
+[gd_scene format=3 load_steps=17]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/OnPlayerEnter.gd" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/Launchpad.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://prefabs/WaterVolume.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://prefabs/MoneyFloater.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://prefabs/WaterStreamWaterfall.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://prefabs/SpeechText.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://prefabs/CirclePoof.tscn" id="8"]
+[sub_resource type="SphereShape3D" id="sh1"]
+radius = 78.45
+[sub_resource type="SphereShape3D" id="sh2"]
+radius = 100
+[sub_resource type="BoxShape3D" id="sh3"]
+size = Vector3(1, 4.36791, 1)
+[sub_resource type="BoxShape3D" id="sh4"]
+size = Vector3(931.176, 451.308, 956.599)
+[sub_resource type="SphereShape3D" id="sh5"]
+radius = 80
+[sub_resource type="SphereShape3D" id="sh6"]
+radius = 80
+[sub_resource type="BoxShape3D" id="sh7"]
+size = Vector3(931.176, 451.308, 956.599)
+[sub_resource type="BoxShape3D" id="sh8"]
+size = Vector3(0.803603, 1.89689, 1.34734)
+
+[node name="CaveStuff" type="Node3D"]
+
+[node name="BuyBodySwapMachine" type="Node3D" parent="."]
+transform = Transform3D(49.9993, -0.0000, -0.2705, -0.0000, 50.0000, -0.0000, 0.2705, 0.0000, 49.9993, 1.4000, 1.8000, -1.2000)
+[node name="PhotonView" type="Node3D" parent="BuyBodySwapMachine"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="BuyBodySwapMachine"]
+ script = ExtResource("1")
+[node name="Quad__1_" type="Node3D" parent="BuyBodySwapMachine"]
+transform = Transform3D(0.7371, 0.0000, -0.0000, 0.0000, 0.7371, -0.0000, -0.0000, -0.0000, 0.7371, 0.2380, -0.1290, 0.0990)
+[node name="BuyDeliveryNetwork" type="Node3D" parent="."]
+transform = Transform3D(49.9993, -0.0000, -0.2705, -0.0000, 50.0000, -0.0000, 0.2705, 0.0000, 49.9993, -2.1000, 4.0000, -2.4000)
+[node name="PhotonView" type="Node3D" parent="BuyDeliveryNetwork"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="BuyDeliveryNetwork"]
+ script = ExtResource("1")
+[node name="Quad__1_" type="Node3D" parent="BuyDeliveryNetwork"]
+transform = Transform3D(0.7371, 0.0000, -0.0000, 0.0000, 0.7371, -0.0000, -0.0000, -0.0000, 0.7371, 0.2380, -0.1290, 0.0990)
+[node name="Quad__3_" type="Node3D" parent="."]
+transform = Transform3D(40.0741, 0.6855, -0.6631, 0.6976, -2.0622, 40.0263, 0.6503, -40.0265, -2.0735, 0.0100, 2.3300, -0.0000)
+[node name="CaveStuff" type="Node3D" parent="."]
+transform = Transform3D(0.5657, -0.0000, 0.2001, 0.0000, 0.6000, 0.0000, -0.2001, -0.0000, 0.5657, 376.0000, 196.0000, 190.0000)
+[node name="Reflection_Probe__11_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -190.0300, -294.1700, -657.5800)
+[node name="Reflection_Probe__10_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -609.6000, -306.1000, -563.4000)
+[node name="ClownTentMusic" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(0.5558, 0.0057, -0.3885, -0.0154, 0.6779, -0.0121, 0.3883, 0.0188, 0.5557, -336.0398, -425.9900, -431.7186)
+[node name="SphereCollider" type="StaticBody3D" parent="CaveStuff/ClownTentMusic"]
+[node name="CollisionShape3D" parent="CaveStuff/ClownTentMusic/SphereCollider"]
+ shape = SubResource("sh1")
+[node name="OnPlayerEnter" type="Node3D" parent="CaveStuff/ClownTentMusic"]
+ script = ExtResource("2")
+[node name="GameObject" type="Node3D" parent="CaveStuff/ClownTentMusic"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Reflection_Probe__9_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -342.8100, -388.0000, -476.3700)
+[node name="Rocks" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="Pillars" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CaveWaterfallRiver__2_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -311.3128, -429.5590, -510.4402)
+[node name="OnPlayerEnter" type="Node3D" parent="CaveStuff/CaveWaterfallRiver__2_"]
+ script = ExtResource("2")
+[node name="SphereCollider" type="StaticBody3D" parent="CaveStuff/CaveWaterfallRiver__2_"]
+[node name="CollisionShape3D" parent="CaveStuff/CaveWaterfallRiver__2_/SphereCollider"]
+ shape = SubResource("sh2")
+[node name="Reflection_Probe__13_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -590.5000, -365.3000, -252.6000)
+[node name="KoboldDispenser" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(0.9622, -0.0000, 1.3609, 0.0000, 1.6667, 0.0000, -1.3609, -0.0000, 0.9622, -313.2336, -425.1500, -471.4124)
+[node name="DispenseHandle" type="Node3D" parent="CaveStuff/KoboldDispenser"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.0200, 0.8320, 3.1100)
+[node name="PhotonView" type="Node3D" parent="CaveStuff/KoboldDispenser/DispenseHandle"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="CaveStuff/KoboldDispenser/DispenseHandle"]
+ script = ExtResource("1")
+[node name="BoxCollider" type="StaticBody3D" parent="CaveStuff/KoboldDispenser/DispenseHandle"]
+[node name="CollisionShape3D" parent="CaveStuff/KoboldDispenser/DispenseHandle/BoxCollider"]
+ shape = SubResource("sh3")
+[node name="Reflection_Probe__12_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -390.8000, -266.8000, -505.7000)
+[node name="Crystals" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CaveReverb" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(0.9041, -0.0000, 0.4274, 0.0000, 1.0000, 0.0000, -0.4274, -0.0000, 0.9041, -440.0000, -453.0000, -157.0000)
+[node name="Mushrooms" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CaveVolume" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(0.9041, -0.0000, 0.4274, 0.0000, 1.0000, 0.0000, -0.4274, -0.0000, 0.9041, -440.0000, -453.0000, -157.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="CaveStuff/CaveVolume"]
+[node name="CollisionShape3D" parent="CaveStuff/CaveVolume/BoxCollider"]
+ shape = SubResource("sh4")
+[node name="OnPlayerEnter" type="Node3D" parent="CaveStuff/CaveVolume"]
+ script = ExtResource("2")
+[node name="CaveWaterfallRiver" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -375.6326, -313.6167, -678.5053)
+[node name="SphereCollider" type="StaticBody3D" parent="CaveStuff/CaveWaterfallRiver"]
+[node name="CollisionShape3D" parent="CaveStuff/CaveWaterfallRiver/SphereCollider"]
+ shape = SubResource("sh5")
+[node name="OnPlayerEnter" type="Node3D" parent="CaveStuff/CaveWaterfallRiver"]
+ script = ExtResource("2")
+[node name="Reflection_Probe__8_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -333.2000, -285.2700, -711.1000)
+[node name="Reflection_Probe__7_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -294.3148, -253.2833, -826.7933)
+[node name="CaveWaterfallRiver__1_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.5713, 0.0000, -0.5558, 0.0000, 1.6667, -0.0000, 0.5558, -0.0000, 1.5713, -372.3790, -376.3333, -574.0947)
+[node name="OnPlayerEnter" type="Node3D" parent="CaveStuff/CaveWaterfallRiver__1_"]
+ script = ExtResource("2")
+[node name="SphereCollider" type="StaticBody3D" parent="CaveStuff/CaveWaterfallRiver__1_"]
+[node name="CollisionShape3D" parent="CaveStuff/CaveWaterfallRiver__1_/SphereCollider"]
+ shape = SubResource("sh6")
+[node name="Woodplanks" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="CaveVolume__1_" type="Node3D" parent="CaveStuff"]
+transform = Transform3D(0.9041, -0.0000, 0.4274, 0.0000, 1.0000, 0.0000, -0.4274, -0.0000, 0.9041, -440.0000, -453.0000, -157.0000)
+[node name="BoxCollider" type="StaticBody3D" parent="CaveStuff/CaveVolume__1_"]
+[node name="CollisionShape3D" parent="CaveStuff/CaveVolume__1_/BoxCollider"]
+ shape = SubResource("sh7")
+[node name="DispenseSettingsHandle" type="Node3D" parent="."]
+transform = Transform3D(0.8704, -0.0000, -0.0000, 0.0000, -0.0000, -0.8704, 0.0000, 0.8704, -0.0000, -1.4365, 1.0831, -0.1934)
+[node name="BoxCollider" type="StaticBody3D" parent="DispenseSettingsHandle"]
+[node name="CollisionShape3D" parent="DispenseSettingsHandle/BoxCollider"]
+ shape = SubResource("sh8")
+[node name="PhotonView" type="Node3D" parent="DispenseSettingsHandle"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="DispenseSettingsHandle"]
+ script = ExtResource("1")
+[node name="CaveInvestigateArea" type="Node3D" parent="."]
+transform = Transform3D(105.3923, 0.0000, -0.0000, 0.0000, 105.3923, -0.0000, -0.0000, -0.0000, 105.3923, 0.0000, 0.0000, -0.0000)
+[node name="Launchpad__2_" parent="CaveStuff" instance=ExtResource("3")]
+[node name="WaterVolume__4_" parent="." instance=ExtResource("4")]
+[node name="MoneyFloater" parent="BuyDeliveryNetwork" instance=ExtResource("5")]
+[node name="WaterStreamWaterfall__1_" parent="CaveStuff" instance=ExtResource("6")]
+[node name="WaterVolume__3_" parent="." instance=ExtResource("4")]
+[node name="WaterVolume__2_" parent="." instance=ExtResource("4")]
+[node name="MoneyFloater" parent="CaveStuff/KoboldDispenser/DispenseHandle" instance=ExtResource("5")]
+[node name="SpeechText" parent="." instance=ExtResource("7")]
+[node name="MoneyFloater" parent="BuyBodySwapMachine" instance=ExtResource("5")]
+[node name="CirclePoof" parent="CaveStuff/KoboldDispenser" instance=ExtResource("8")]

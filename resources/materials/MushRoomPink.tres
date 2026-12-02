@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cwsrt27gcelet"]
+
+[resource]
+resource_name = "MushRoomPink"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 0.7743867, 0.9714764, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "MushRoomPink",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

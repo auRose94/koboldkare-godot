@@ -1,0 +1,521 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "ToyBox/ToyBox/ToyBox",
+      "sourceObjectInstanceId": 308766,
+      "sourceMeshInstanceId": -11426,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 488,
+      "sourceBoundsCenter": {
+        "x": -0.00572741,
+        "y": 60.01479,
+        "z": -0.0009528399
+      },
+      "sourceBoundsSize": {
+        "x": 1.02379,
+        "y": 1.025897,
+        "z": 1.022896
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        13
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "joint1",
+      "matrix": [
+        0.9999821,
+        0,
+        0.005987917,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.005987917,
+        0,
+        0.9999821,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "children": [
+        1,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "name": "joint2",
+      "matrix": [
+        0.7113281,
+        0,
+        0.7028599,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.7028599,
+        0,
+        0.7113281,
+        0,
+        -0.4999999,
+        0,
+        -6.286314e-09,
+        1
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "joint3",
+      "matrix": [
+        0.7028343,
+        0,
+        -0.7113536,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0.7113535,
+        0,
+        0.7028344,
+        0,
+        -0.004999989,
+        1,
+        2.713572e-08,
+        1
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "joint4",
+      "matrix": [
+        0.9999819,
+        0,
+        0.006023988,
+        0,
+        0,
+        1,
+        0,
+        0,
+        -0.006023988,
+        0,
+        0.9999819,
+        0,
+        -0.5,
+        0,
+        4.298523e-10,
+        1
+      ]
+    },
+    {
+      "name": "joint8",
+      "matrix": [
+        0.7028599,
+        -8.881784e-16,
+        -0.7113281,
+        0,
+        -1.059961e-08,
+        -1,
+        -1.047343e-08,
+        0,
+        -0.7113281,
+        1.490116e-08,
+        -0.7028599,
+        0,
+        0.4999637,
+        0,
+        -8.78744e-09,
+        1
+      ],
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "joint3",
+      "matrix": [
+        0.7028343,
+        -1.418702e-15,
+        -0.7113536,
+        0,
+        -1.947244e-08,
+        1,
+        -1.923924e-08,
+        0,
+        0.7113535,
+        2.737379e-08,
+        0.7028344,
+        0,
+        0.005000282,
+        -1,
+        -3.443586e-07,
+        1
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "joint4",
+      "matrix": [
+        0.9999819,
+        1.517294e-23,
+        0.006023988,
+        0,
+        2.005253e-10,
+        1,
+        -3.328717e-08,
+        0,
+        -0.006023988,
+        3.328777e-08,
+        0.9999819,
+        0,
+        0.5000011,
+        -1.069729e-08,
+        1.048354e-08,
+        1
+      ]
+    },
+    {
+      "name": "joint9",
+      "matrix": [
+        0.7028599,
+        -8.881784e-16,
+        -0.7113281,
+        0,
+        -1.059961e-08,
+        -1,
+        -1.047343e-08,
+        0,
+        -0.7113281,
+        1.490116e-08,
+        -0.7028599,
+        0,
+        6.938228e-08,
+        -8.881784e-16,
+        -0.4999999,
+        1
+      ],
+      "children": [
+        8
+      ]
+    },
+    {
+      "name": "joint3",
+      "matrix": [
+        0.7028343,
+        -1.418702e-15,
+        -0.7113536,
+        0,
+        -1.947244e-08,
+        1,
+        -1.923924e-08,
+        0,
+        0.7113535,
+        2.737379e-08,
+        0.7028344,
+        0,
+        0.005000289,
+        -1,
+        -2.276307e-07,
+        1
+      ],
+      "children": [
+        9
+      ]
+    },
+    {
+      "name": "joint4",
+      "matrix": [
+        0.9999819,
+        1.512913e-23,
+        0.006023988,
+        0,
+        2.005253e-10,
+        1,
+        -3.328717e-08,
+        0,
+        -0.006023988,
+        3.328777e-08,
+        0.9999819,
+        0,
+        -5.818588e-10,
+        4.260673e-08,
+        0.4999999,
+        1
+      ]
+    },
+    {
+      "name": "joint13",
+      "matrix": [
+        -0.7113281,
+        8.881784e-16,
+        -0.7028599,
+        0,
+        1.047343e-08,
+        1,
+        -1.059962e-08,
+        0,
+        0.7028599,
+        -1.490116e-08,
+        -0.7113281,
+        0,
+        0.005987838,
+        0,
+        0.4999644,
+        1
+      ],
+      "children": [
+        11
+      ]
+    },
+    {
+      "name": "joint3",
+      "matrix": [
+        0.7028343,
+        -5.305235e-16,
+        -0.7113536,
+        0,
+        -1.835973e-08,
+        1,
+        -1.813985e-08,
+        0,
+        0.7113535,
+        2.580957e-08,
+        0.7028344,
+        0,
+        -0.004999953,
+        1,
+        6.51436e-07,
+        1
+      ],
+      "children": [
+        12
+      ]
+    },
+    {
+      "name": "joint4",
+      "matrix": [
+        0.9999819,
+        1.51754e-22,
+        0.006023988,
+        0,
+        1.79529e-10,
+        1,
+        -2.980181e-08,
+        0,
+        -0.006023988,
+        2.980235e-08,
+        0.9999819,
+        0,
+        -1.917753e-08,
+        -4.417657e-08,
+        -0.499996,
+        1
+      ]
+    },
+    {
+      "name": "ToyBox",
+      "mesh": 0,
+      "skin": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ToyBoxMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 488,
+      "type": "VEC3",
+      "min": [
+        -0.5175585,
+        0.001836866,
+        -0.5104951
+      ],
+      "max": [
+        0.5061517,
+        1.024086,
+        0.5123371
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 488,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 488,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 488,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 804,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 13,
+      "type": "MAT4"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5856,
+      "byteLength": 5856,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11712,
+      "byteLength": 3904,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15616,
+      "byteLength": 7808,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23424,
+      "byteLength": 1608,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25032,
+      "byteLength": 832,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ToyBox_ToyBox_ToyBox.bin",
+      "byteLength": 25864
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/ToyBox_BardboardBoxMat_Normal_dec3.png"
+    },
+    {
+      "uri": "textures/ToyBox_BardboardBoxMat_MaskMap_dec2.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "skins": [
+    {
+      "name": "_skin",
+      "inverseBindMatrices": 5,
+      "joints": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ]
+}

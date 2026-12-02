@@ -1,0 +1,13 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+
+[node name="ExplosionDontSave" type="Node3D"]
+
+[node name="ExplosionDontSave" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -14.9193, 11.1566, -15.1697)
+[node name="PhotonView" type="Node3D" parent="ExplosionDontSave"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="ExplosionDontSave"]
+ script = ExtResource("1")
+[node name="Sphere" type="Node3D" parent="ExplosionDontSave"]
+transform = Transform3D(4.0000, 0.0000, -0.0000, 0.0000, -0.0000, 4.0000, -0.0000, -4.0000, -0.0000, 0.0000, 0.0000, -0.0000)

@@ -1,0 +1,124 @@
+[gd_scene load_steps=3]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/ico_disconnect.b3f6a3342d.png" id="tex_1"]
+[ext_resource type="Texture2D" path="res://ui_v2/textures/UISprite.0f1a7f34a7.png" id="tex_2"]
+
+[node name="DisconnectPopup" type="Node"]
+
+[node name="DisconnectPopup" type="CanvasLayer" parent="."]
+
+; unity scripts: GraphicRaycaster, Popup
+[node name="DisconnectPopup" type="Control" parent="DisconnectPopup"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+; unity scripts: GraphicRaycaster
+[node name="Overlay" type="TextureRect" parent="DisconnectPopup/DisconnectPopup"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = 0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 0
+self_modulate = Color(0, 0, 0, 0.804)
+
+; unity scripts: GraphicRaycaster
+[node name="Container" type="TextureRect" parent="DisconnectPopup/DisconnectPopup"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -256
+offset_top = -197.25
+offset_right = 256
+offset_bottom = 197.25
+mouse_filter = 0
+self_modulate = Color(0, 0, 0, 0.8)
+
+[node name="Icon" type="TextureRect" parent="DisconnectPopup/DisconnectPopup/Container"]
+anchor_left = 0.5
+anchor_top = 0
+anchor_right = 0.5
+anchor_bottom = 0
+offset_left = -32
+offset_top = 10
+offset_right = 32
+offset_bottom = 74
+pivot_offset = Vector2(32, 0)
+mouse_filter = 0
+texture = ExtResource("tex_1")
+expand_mode = 1
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Title" type="Label" parent="DisconnectPopup/DisconnectPopup/Container"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 8
+offset_top = 80.9
+offset_right = -8
+offset_bottom = 120.9
+mouse_filter = 2
+text = "Left Room"
+theme_override_font_sizes_normal = 29
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Message" type="Label" parent="DisconnectPopup/DisconnectPopup/Container"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 0
+offset_left = 20
+offset_top = 130.95
+offset_right = -20
+offset_bottom = 323.05
+mouse_filter = 2
+text = "Something made you lose connection!"
+theme_override_font_sizes_normal = 48
+theme_override_font_alignment_horizontal = 0
+theme_override_font_alignment_vertical = 0
+
+; unity scripts: ButtonMouseOver, StealFocus
+[node name="Button" type="Button" parent="DisconnectPopup/DisconnectPopup/Container"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -84.55
+offset_top = 136.4
+offset_right = 84.55
+offset_bottom = 179.6
+mouse_filter = 0
+flat = true
+self_modulate = Color(1, 1, 1, 0)
+
+[node name="_Graphic" type="TextureRect" parent="DisconnectPopup/DisconnectPopup/Container/Button"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("tex_2")
+expand_mode = 1
+self_modulate = Color(1, 1, 1, 0)
+
+; unity scripts: LocalizeStringEvent, TextRTLFixer
+[node name="Text__TMP_" type="Label" parent="DisconnectPopup/DisconnectPopup/Container/Button"]
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+offset_left = -0
+offset_top = 0
+offset_right = 0
+offset_bottom = 0
+mouse_filter = 2
+text = "Okay"
+theme_override_font_sizes_normal = 31
+theme_override_font_alignment_horizontal = 1
+theme_override_font_alignment_vertical = 1
+

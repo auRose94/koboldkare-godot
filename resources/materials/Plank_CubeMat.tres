@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://0uo85d2vhl6p"]
+
+[resource]
+resource_name = "Plank_CubeMat"
+cull_mode = 2
+metadata/extras = {
+"unityMaterial": "Plank_CubeMat",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

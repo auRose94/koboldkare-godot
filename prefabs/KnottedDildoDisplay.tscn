@@ -1,0 +1,22 @@
+[gd_scene format=3 load_steps=1]
+
+[node name="KnottedDildoDisplay" type="Node3D"]
+
+[node name="KnottedDildoDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="DickArmature" type="Node3D" parent="KnottedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="Dick" type="Node3D" parent="KnottedDildoDisplay/DickArmature"]
+transform = Transform3D(0.9996, 0.0004, -0.0281, 0.0000, -0.9999, -0.0117, -0.0282, 0.0117, -0.9984, -0.0000, 0.1730, -0.0038)
+[node name="Dick_002" type="Node3D" parent="KnottedDildoDisplay/DickArmature/Dick"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="Dick_001" type="Node3D" parent="KnottedDildoDisplay/DickArmature/Dick/Dick_002"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 1.0000, 0.0000, 0.0000, -0.0000, 1.0000, 0.0000, 0.1072, -0.0000)
+[node name="Dick_003" type="Node3D" parent="KnottedDildoDisplay/DickArmature/Dick/Dick_002/Dick_001"]
+transform = Transform3D(1.0000, -0.0000, 0.0001, 0.0000, 1.0000, -0.0000, -0.0001, 0.0000, 1.0000, 0.0000, 0.1072, 0.0000)
+[node name="DickMeshLod1" type="Node3D" parent="KnottedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="DickMesh" type="Node3D" parent="KnottedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)
+[node name="DickMeshLod2" type="Node3D" parent="KnottedDildoDisplay"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, -0.0000, -1.0000, 0.0000, 1.0000, -0.0000, 0.0000, 0.0000, -0.0000)

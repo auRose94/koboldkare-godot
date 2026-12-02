@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[node name="Eggplant" type="Node3D"]
+[node name="Eggplant" type="Node3D" parent="."]
+transform = Transform3D(100.0000, 0.0000, -0.0000, 0.0000, 100.0000, -0.0000, -0.0000, -0.0000, 100.0000, 0.0000, 0.1730, -0.1180)
+[node name="ItemParticles" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -0.0320, 0.2180, -0.0000)
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(2.9340, 0.0000, -0.0000, 0.0000, 2.9340, -0.0000, -0.0000, -0.0000, 2.9340, 0.0010, 0.1900, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)

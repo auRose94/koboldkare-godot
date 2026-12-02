@@ -1,0 +1,174 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "♥♠♦♣/Areki/Shirt",
+      "sourceObjectInstanceId": 310538,
+      "sourceMeshInstanceId": -11274,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 3134,
+      "sourceBoundsCenter": {
+        "x": 0.02500651,
+        "y": 0.03355978,
+        "z": 0.05553842
+      },
+      "sourceBoundsSize": {
+        "x": 1.225998,
+        "y": 1.283968,
+        "z": 0.9731505
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Shirt-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ClothesMat",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": true
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3134,
+      "type": "VEC3",
+      "min": [
+        -0.3000742,
+        -0.1826133,
+        -1.270091
+      ],
+      "max": [
+        0.3006316,
+        0.1231768,
+        -0.7964012
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 3134,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 3134,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 3134,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 14556,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 37608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37608,
+      "byteLength": 37608,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75216,
+      "byteLength": 25072,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 100288,
+      "byteLength": 50144,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 150432,
+      "byteLength": 29112,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "_____Shirt_Shirt.bin",
+      "byteLength": 179544
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/TX_dec3.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

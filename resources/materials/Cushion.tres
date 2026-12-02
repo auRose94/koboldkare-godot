@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dbxghpkij148c"]
+
+[resource]
+resource_name = "Cushion"
+cull_mode = 2
+albedo_color = Color(0.48689377, 0.5933255, 0.50815743, 1)
+roughness = 0.5
+metadata/extras = {
+"unityMaterial": "Cushion",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}

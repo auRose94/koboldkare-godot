@@ -1,0 +1,197 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "venthole (1)/PolyShape (71)",
+      "sourceObjectInstanceId": 641884,
+      "sourceMeshInstanceId": 640984,
+      "sourceMeshName": "pb_Mesh188606(Clone)(Clone)(Clone)(Clone)",
+      "sourceMeshVertexCount": 392,
+      "sourceBoundsCenter": {
+        "x": -179.087,
+        "y": 473.4054,
+        "z": 314.9511
+      },
+      "sourceBoundsSize": {
+        "x": 13.30385,
+        "y": 1.237213,
+        "z": 16.2301
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "PolyShape (71)-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "pb_Mesh188606(Clone)(Clone)(Clone)(Clone)",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 4,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ceramic_tiles 3",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3773585,
+          0.3773585,
+          0.3773585,
+          1
+        ],
+        "metallicFactor": 1,
+        "roughnessFactor": 1,
+        "normalTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 392,
+      "type": "VEC3",
+      "min": [
+        2.926114,
+        -0.907196,
+        -8.500148
+      ],
+      "max": [
+        11.55452,
+        0.3300171,
+        2.603381
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 392,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 392,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 392,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 392,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 801,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4704,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4704,
+      "byteLength": 4704,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9408,
+      "byteLength": 3136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12544,
+      "byteLength": 3136,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15680,
+      "byteLength": 6272,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21952,
+      "byteLength": 1602,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "stationxe_PolyShape__71__pb_Mesh188606_Clone__Clone__Clone__Clone_.bin",
+      "byteLength": 23554
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Grey_Tiles__-_normal_dec19.png"
+    },
+    {
+      "uri": "textures/Grey_Tiles__-_diffuse_1_dec18.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

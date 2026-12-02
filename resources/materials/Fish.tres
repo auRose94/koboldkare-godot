@@ -1,0 +1,25 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://qo88oh46x4lp"]
+
+[ext_resource type="Texture2D" uid="uid://d010mc3ig7b3k" path="res://textures/f55fdc53391644ed46124714e4b9cb1d8f3cc034.png" id="1_cooyi"]
+[ext_resource type="Texture2D" uid="uid://couoki2i5w0rh" path="res://textures/a6d13d7f805c97f96f8016294221ca0c957772c9.png" id="2_c5yyj"]
+[ext_resource type="Texture2D" uid="uid://bxeippbmmco32" path="res://textures/e8ddd3114ed61687add35a5c3fa7a3b05609ed47.png" id="3_l2xya"]
+
+[resource]
+resource_name = "Fish"
+cull_mode = 2
+albedo_texture = ExtResource("1_cooyi")
+metallic_texture = ExtResource("2_c5yyj")
+metallic_texture_channel = 2
+roughness = 0.15
+roughness_texture = ExtResource("2_c5yyj")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_l2xya")
+metadata/extras = {
+"unityMaterial": "Fish",
+"unityShader": "?",
+"unityShaderKind": null,
+"unityShaderSource": null,
+"unityWorkflow": "1.0"
+}
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://vrcmo6um6nt1"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/bark_urp.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/d686d03d6ef219f024699e57bda08cb1543189a8.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/fb68d37b61235e11f7b1988764a014b5f084a2f8.png" id="3_tex"]
+
+[resource]
+resource_name = "Bark"
+shader = ExtResource("1_shader")
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_MainTex = ExtResource("2_tex")
+shader_parameter/_BumpMap = ExtResource("3_tex")
+shader_parameter/_BumpScale = 1.0
+shader_parameter/_OcclusionStrength = 1.0
+shader_parameter/_Metallic = 0.0
+shader_parameter/_Glossiness = 0.264
+shader_parameter/_GlobalWindInfluence = 1.0
+shader_parameter/_MainTex_ST = Vector4(1.0, 1.0, 0.0, 0.0)
+shader_parameter/_BumpMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

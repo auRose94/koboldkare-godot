@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bx7d3amd4aa22"]
+
+[resource]
+resource_name = "Rope_Cube_004Mat"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metadata/extras = {
+"unityMaterial": "Rope_Cube.004Mat",
+"unityShader": "?",
+"unityWorkflow": "1.0"
+}

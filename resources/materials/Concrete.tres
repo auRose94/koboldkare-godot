@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cjp2io66y7pdt"]
+
+[resource]
+resource_name = "Concrete"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0

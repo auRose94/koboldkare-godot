@@ -1,0 +1,23 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/ItemTeardrop.tscn" id="2"]
+
+[node name="Ice" type="Node3D"]
+
+[node name="Ice" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -23.9000, 7.0000, -14.2000)
+[node name="PhotonView" type="Node3D" parent="Ice"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Ice"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Ice"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Ice"]
+ script = ExtResource("1")
+[node name="IceChunk" type="Node3D" parent="Ice"]
+transform = Transform3D(20.5430, -0.0000, -0.0000, 0.0000, -0.0000, -20.5430, 0.0000, 20.5430, -0.0000, -0.0200, 0.3000, -0.0000)
+[node name="ItemParticles" type="Node3D" parent="Ice"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 23.9000, -7.0000, 14.2000)
+[node name="IceAura" type="Node3D" parent="Ice"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="ItemTeardrop" parent="Ice" instance=ExtResource("2")]

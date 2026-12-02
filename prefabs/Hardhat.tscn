@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://models/characters/SuperPineapplePhase2/SuperPineapplePhase2_Cube_Cube.gltf" id="1"]
+
+[node name="Hardhat" type="Node3D"]
+[node name="ItemTeardrop" type="Node3D" parent="."]
+transform = Transform3D(1.4200, 0.0000, -0.0000, 0.0000, 1.4200, -0.0000, -0.0000, -0.0000, 1.4200, 0.0000, 0.0000, -0.0000)
+[node name="Visual_Effect" type="Node3D" parent="ItemTeardrop"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="HardhatDisplay" type="Node3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.0000, -0.0000)
+[node name="HardhatDisplay_mesh" parent="HardhatDisplay" instance=ExtResource("1")]

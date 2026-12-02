@@ -1,0 +1,23 @@
+[gd_scene format=3 load_steps=4]
+[ext_resource type="Script" path="res://KoboldKare/Scripts/Equipment/GenericEquipment.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/NipplePiercingsDisplay.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://prefabs/ItemTeardrop.tscn" id="3"]
+
+[node name="NippleBarbellPiercingsEquippable" type="Node3D"]
+
+[node name="NippleBarbellPiercingsEquippable" type="RigidBody3D" parent="."]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, -67.1700, 24.6000, 793.9700)
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="GenericEquipment" type="Node3D" parent="NippleBarbellPiercingsEquippable"]
+ script = ExtResource("1")
+[node name="NipplePiercingsDisplay" parent="NippleBarbellPiercingsEquippable" instance=ExtResource("2")]
+[node name="ItemTeardrop" parent="NippleBarbellPiercingsEquippable" instance=ExtResource("3")]

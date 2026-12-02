@@ -1,0 +1,21 @@
+[gd_scene format=3 load_steps=3]
+[ext_resource type="Script" path="res://ThirdParty/Photon/PhotonUnityNetworking/Code/PhotonView.gd" id="1"]
+[ext_resource type="PackedScene" path="res://prefabs/ItemTeardrop.tscn" id="2"]
+
+[node name="Mushroom" type="Node3D"]
+
+[node name="Mushroom" type="RigidBody3D" parent="."]
+transform = Transform3D(0.7500, 0.0000, -0.0000, 0.0000, 0.7500, -0.0000, -0.0000, -0.0000, 0.7500, 0.0000, 0.0000, -0.0000)
+[node name="PhotonView" type="Node3D" parent="Mushroom"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Mushroom"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Mushroom"]
+ script = ExtResource("1")
+[node name="PhotonView" type="Node3D" parent="Mushroom"]
+ script = ExtResource("1")
+[node name="Center" type="Node3D" parent="Mushroom"]
+transform = Transform3D(1.0000, 0.0000, -0.0000, 0.0000, 1.0000, -0.0000, -0.0000, -0.0000, 1.0000, 0.0000, 0.2890, -0.0000)
+[node name="ItemParticles" type="Node3D" parent="Mushroom/Center"]
+transform = Transform3D(1.0000, -0.0000, -0.0000, 0.0000, 0.0000, -1.0000, 0.0000, 1.0000, 0.0000, 0.0000, 0.0000, -0.0000)
+[node name="ItemTeardrop" parent="Mushroom" instance=ExtResource("2")]

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bd8x87g6e0bm3"]
+
+[resource]
+resource_name = "PlasticDark"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+metallic = 1.0

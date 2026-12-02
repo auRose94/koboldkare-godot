@@ -1,0 +1,258 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Jean/Jean/Body",
+      "sourceObjectInstanceId": 177564,
+      "sourceMeshInstanceId": -11914,
+      "sourceMeshName": "",
+      "sourceMeshVertexCount": 37910,
+      "sourceBoundsCenter": {
+        "x": 5.790591e-05,
+        "y": 0.01357788,
+        "z": 0.0420842
+      },
+      "sourceBoundsSize": {
+        "x": 1.083904,
+        "y": 1.83345,
+        "z": 0.7016835
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Body-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 6,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 5,
+            "TEXCOORD_0": 2,
+            "TEXCOORD_1": 3,
+            "TEXCOORD_2": 4
+          },
+          "indices": 7,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "body",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    },
+    {
+      "name": "details",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 2
+        },
+        "normalTexture": {
+          "index": 3
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC3",
+      "min": [
+        -0.533702,
+        -0.01496975,
+        -0.1767853
+      ],
+      "max": [
+        0.5337026,
+        1.770542,
+        0.2203347
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 37910,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 101022,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 61752,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 454920,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 454920,
+      "byteLength": 454920,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 909840,
+      "byteLength": 303280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1213120,
+      "byteLength": 303280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1516400,
+      "byteLength": 303280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1819680,
+      "byteLength": 606560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2426240,
+      "byteLength": 202044,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2628284,
+      "byteLength": 123504,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Jean_Body_Body_Clone_.bin",
+      "byteLength": 2751788
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    },
+    {
+      "sampler": 0,
+      "source": 3
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/body_Base_color_dec1.png"
+    },
+    {
+      "uri": "textures/body_Normal_OpenGL_dec3.png"
+    },
+    {
+      "uri": "textures/details_Base_color_dec4.png"
+    },
+    {
+      "uri": "textures/details_Normal_OpenGL_dec6.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

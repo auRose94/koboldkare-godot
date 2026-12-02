@@ -1,0 +1,9 @@
+[gd_scene format=3 load_steps=2]
+[ext_resource type="Script" path="res://ThirdParty/Plugins/Vilar/VilarAnimationStation/AnimationStation.gd" id="1"]
+
+[node name="OviSpot_Variant" type="Node3D"]
+
+[node name="AnimationStation" type="Node3D" parent="."]
+transform = Transform3D(1.0000, -0.0000, 0.0000, 0.0000, 0.1354, -0.9908, 0.0000, 0.9908, 0.1354, 0.0000, 0.4450, -0.0570)
+[node name="AnimationStation" type="Node3D" parent="AnimationStation"]
+ script = ExtResource("1")

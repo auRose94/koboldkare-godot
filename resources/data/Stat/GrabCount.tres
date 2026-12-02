@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="DataResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://KoboldKare/Scripts/DataResource.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+unity_class = "Stat"
+unity_guid = "2ccde46cda1a6b249a73976afb689a07"
+fields = {"m_ObjectHideFlags": 0, "m_CorrespondingSourceObject": {"fileID": 0}, "m_PrefabInstance": {"fileID": 0}, "m_PrefabAsset": {"fileID": 0}, "m_GameObject": {"fileID": 0}, "m_Enabled": 1, "m_EditorHideFlags": 0, "m_Script": "2ccde46cda1a6b249a73976afb689a07", "m_Name": "GrabCount", "m_EditorClassIdentifier": {}, "name": {"m_TableReference": {"m_TableCollectionName": {}}, "m_TableEntryReference": {"m_KeyId": 0, "m_Key": {}}, "m_FallbackState": 0, "m_WaitForCompletion": 0, "m_LocalVariables": []}, "sprite": "1e25ffc6bd4fa1342b2105a2a13535e6", "references": {"version": 1}}

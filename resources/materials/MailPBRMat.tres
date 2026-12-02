@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ccu0beqlfj4xc"]
+
+[ext_resource type="Shader" path="res://KoboldKare/Shaders/mapped_decalable.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/e9946d143102b8b0a6b351c8721b98053ee47d4a.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://textures/placeholders/black.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://textures/efb06cfaf6fdac30e36950bf473c0ebc11cbb5e2.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://textures/e975e0c964b72a45fa3920d8693d36e52d6cbc6b.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://textures/fea182952061ec0fcbf2f68a266b7ffe32f843bc.png" id="6_tex"]
+
+[resource]
+resource_name = "MailPBRMat"
+shader = ExtResource("1_shader")
+shader_parameter/_BaseMap = ExtResource("2_tex")
+shader_parameter/_DecalColorMap = ExtResource("3_tex")
+shader_parameter/_MetallicGlossMap = ExtResource("4_tex")
+shader_parameter/_OcclusionMap = ExtResource("5_tex")
+shader_parameter/_BumpMap = ExtResource("6_tex")
+shader_parameter/_Smoothness = 0.5
+shader_parameter/_Color = Vector4(1.0, 1.0, 1.0, 1.0)
+shader_parameter/_Metallic = 1.0
+shader_parameter/_BaseMap_ST = Vector4(1.0, 1.0, 0.0, 0.0)

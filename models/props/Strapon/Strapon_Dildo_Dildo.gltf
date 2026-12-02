@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "UnityMCP",
+    "extras": {
+      "sourcePath": "Strapon/Dildo",
+      "sourceObjectInstanceId": 309166,
+      "sourceMeshInstanceId": 309242,
+      "sourceMeshName": "Dildo",
+      "sourceMeshVertexCount": 1515,
+      "sourceBoundsCenter": {
+        "x": -66.96772,
+        "y": 23.72989,
+        "z": -793.7662
+      },
+      "sourceBoundsSize": {
+        "x": 0.002082989,
+        "y": 0.005868652,
+        "z": 0.001804869
+      }
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Dildo-col",
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Dildo",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TANGENT": 3,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "DildoMatAlt",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 1,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "normalTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "alphaMode": "OPAQUE",
+      "alphaCutoff": 0.5,
+      "doubleSided": false
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC3",
+      "min": [
+        -0.000866339,
+        -0.005043962,
+        -0.009624398
+      ],
+      "max": [
+        0.0008663391,
+        0.0008246899,
+        -0.007602934
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1515,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 8640,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18180,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18180,
+      "byteLength": 18180,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36360,
+      "byteLength": 12120,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48480,
+      "byteLength": 24240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72720,
+      "byteLength": 17280,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "Strapon_Dildo_Dildo.bin",
+      "byteLength": 90000
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/Dildo_Text_BaseMap_dec4.png"
+    },
+    {
+      "uri": "textures/Dildo_Text_Normal_dec6.png"
+    },
+    {
+      "uri": "textures/Dildo_Text_MaskMap_dec5.png"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://tt4jrgakjb5m"]
+
+[resource]
+resource_name = "CableRed"
+cull_mode = 2
+metallic = 1.0
